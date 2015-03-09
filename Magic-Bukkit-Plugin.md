@@ -2,7 +2,7 @@
 
 [![Introduction Video](http://img.youtube.com/vi/rTyupMUveMA/0.jpg)](http://www.youtube.com/watch?v= rTyupMUveMA)]
 
-[![Survival](https://lh3.googleusercontent.com/-8bA4yzflXr8/U1Go0tubT_I/AAAAAAAAANs/REMKOtvYlxA/w150-h47-no/Survival.png)](http://mine.elmakers.com/#books)[![Spells](https://lh4.googleusercontent.com/-qs6o6WfbK7Q/U1GzMnagfAI/AAAAAAAAAQg/My642tKzu7c/w150-h47-no/Spells.png)](http://mine.elmakers.com/#spells)[![Automata](https://lh6.googleusercontent.com/-Y4NaHIlYWA4/U1qJHwA-krI/AAAAAAAAASs/i005SO1DDbA/w150-h47-no/Automata.png)](http://dev.bukkit.org/bukkit-plugins/magic/pages/automata/)[![Wands](https://lh5.googleusercontent.com/-Dzh-TsiCngA/U1GzMut3fsI/AAAAAAAAAQk/cuCZlszzqw4/w150-h47-no/Wands.png)](http://mine.elmakers.com/#wands)
+[![Survival](https://lh3.googleusercontent.com/-8bA4yzflXr8/U1Go0tubT_I/AAAAAAAAANs/REMKOtvYlxA/w150-h47-no/Survival.png)](http://mine.elmakers.com/#books)[![Spells](https://lh4.googleusercontent.com/-qs6o6WfbK7Q/U1GzMnagfAI/AAAAAAAAAQg/My642tKzu7c/w150-h47-no/Spells.png)](http://mine.elmakers.com/#spells)[![Automata](https://lh6.googleusercontent.com/-Y4NaHIlYWA4/U1qJHwA-krI/AAAAAAAAASs/i005SO1DDbA/w150-h47-no/Automata.png)](Automata)[![Wands](https://lh5.googleusercontent.com/-Dzh-TsiCngA/U1GzMut3fsI/AAAAAAAAAQk/cuCZlszzqw4/w150-h47-no/Wands.png)](http://mine.elmakers.com/#wands)
 
 Overview
 --------
