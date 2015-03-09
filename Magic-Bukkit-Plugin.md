@@ -31,7 +31,7 @@ adding to it and upgrading it.
 
 You are welcome to come and play and try out the various aspects of
 wands and spells on any of the [example
-Servers](http://dev.bukkit.org/bukkit-plugins/magic/pages/servers/).
+servers](Servers).
 
 For more details, including how to use the various wand inventory modes,
 please see the [Magic Web Site](http://mine.elmakers.com)
@@ -44,7 +44,7 @@ For Developers
 --------------
 
 [![API](https://lh5.googleusercontent.com/-lLqzsLCtMtw/U1Gove_SzjI/AAAAAAAAAL8/pjisSqwrpnU/w150-h47-no/API.png)](http://jenkins.elmakers.com/job/MagicAPI/doxygen/)
-[![MagicLib](https://lh5.googleusercontent.com/-L-oWWjJoUC4/U1qJIF0GXpI/AAAAAAAAAS4/p4ClQZJfE4A/w150-h47-no/MagicLib.png)](MagicLib)[![EffectLib](https://lh5.googleusercontent.com/-y91AM9Kf6Yw/U3b04JgCJpI/AAAAAAAAAYQ/f1izehbweuw/w150-h47-no/EffectLib.png)](http://dev.bukkit.org/EffectLib/)
+[![MagicLib](https://lh5.googleusercontent.com/-L-oWWjJoUC4/U1qJIF0GXpI/AAAAAAAAAS4/p4ClQZJfE4A/w150-h47-no/MagicLib.png)](/elBukkit/MagicLib)[![EffectLib](https://lh5.googleusercontent.com/-y91AM9Kf6Yw/U3b04JgCJpI/AAAAAAAAAYQ/f1izehbweuw/w150-h47-no/EffectLib.png)](http://dev.bukkit.org/EffectLib/)
 
 Magic has a simple but deep API if you'd like to integrate. You can cast
 spells, create wands, or even implement your own spells and effects to
@@ -59,24 +59,19 @@ For Admins
 ----------
 
 [![Plugin
-Demo](https://lh4.googleusercontent.com/-IjEM_tFCbEw/U1Goz4OFelI/AAAAAAAAANY/kTo9ina8nNg/w150-h47-no/PluginDemo.png)](http://dev.bukkit.org/bukkit-plugins/magic/pages/servers/)
+Demo](https://lh4.googleusercontent.com/-IjEM_tFCbEw/U1Goz4OFelI/AAAAAAAAANY/kTo9ina8nNg/w150-h47-no/PluginDemo.png)](Servers)
 [![Resource
-Pack](https://lh5.googleusercontent.com/-zeuRligCEy0/U1qJI9dZc7I/AAAAAAAAATM/NIzGc3YSldU/w150-h47-no/ResourcePack.png)](http://dev.bukkit.org/bukkit-plugins/magic/pages/resource-pack/)[![Integration](https://lh5.googleusercontent.com/-9UU4gUJ6FzE/U1qJKBfKLgI/AAAAAAAAATU/nlQsPuQvGl4/w150-h47-no/Integration.png)](http://dev.bukkit.org/bukkit-plugins/magic/pages/plugin-integration/)[![Customize](https://lh3.googleusercontent.com/-qpQTns66v3g/U1GowZr8jDI/AAAAAAAAAMU/iFF45CvBst8/w150-h47-no/Customize.png)](http://dev.bukkit.org/bukkit-plugins/magic/pages/admin-instructions/)
-
-*Development builds of this project can be acquired at the provided
-continuous integration server. These builds have not been approved by
-the BukkitDev staff. Use them at your own risk.*
+Pack](https://lh5.googleusercontent.com/-zeuRligCEy0/U1qJI9dZc7I/AAAAAAAAATM/NIzGc3YSldU/w150-h47-no/ResourcePack.png)](ResourcePack)[![Integration](https://lh5.googleusercontent.com/-9UU4gUJ6FzE/U1qJKBfKLgI/AAAAAAAAATU/nlQsPuQvGl4/w150-h47-no/Integration.png)](Integration)[![Customize](https://lh3.googleusercontent.com/-qpQTns66v3g/U1GowZr8jDI/AAAAAAAAAMU/iFF45CvBst8/w150-h47-no/Customize.png)](Customization)
 
 [![Build
-Server](https://lh4.googleusercontent.com/-I4ICQZRhc_4/U1GowGewmjI/AAAAAAAAAMI/HEIiWXX7e38/w150-h47-no/BuildServer.png)](http://jenkins.elmakers.com)[![JIRA](https://lh3.googleusercontent.com/-AQi3Haczs60/U1GoygcD3uI/AAAAAAAAANE/VtmDPwrZS2c/w150-h47-no/Issues.png)](http://jira.elmakers.com/browse/MAGIC/)[![Scripting](https://lh4.googleusercontent.com/-wPNKFik7Lks/U1qJJL7vlgI/AAAAAAAAATI/g_7HunktKrA/w150-h47-no/Scripting.png)](http://dev.bukkit.org/bukkit-plugins/magic/pages/special-effects-scripted-events-progression-quests/)
+Server](https://lh4.googleusercontent.com/-I4ICQZRhc_4/U1GowGewmjI/AAAAAAAAAMI/HEIiWXX7e38/w150-h47-no/BuildServer.png)](http://jenkins.elmakers.com)[![JIRA](https://lh3.googleusercontent.com/-AQi3Haczs60/U1GoygcD3uI/AAAAAAAAANE/VtmDPwrZS2c/w150-h47-no/Issues.png)](/elBukkit/MagicPlugin/issues)[![Scripting](https://lh4.googleusercontent.com/-wPNKFik7Lks/U1qJJL7vlgI/AAAAAAAAATI/g_7HunktKrA/w150-h47-no/Scripting.png)](Scripting)
 
 ### Bugs, Features, Issues
 
-Please use [our issue tracker](http://jira.elmakers.com/browse/MAGIC/)
+Please use [our issue tracker](/elBukkit/MagicPlugin/issues)
 for all bug reports, issues, feature requests, spell ideas, etc. It is
 searchable, so you can see if your problem is already known, or maybe
-your idea already had :) Comments here are always appreciated, but might
-get lost. And please don't try to report bugs in-game.
+your idea already had :)
 
 ### Customization and the Defaults
 
@@ -85,7 +80,9 @@ wands, and all in-game text can be customized. Magic also comes with
 built-in "example" defaults which can be used - currently the "potter"
 config is the only one that's really fleshed out, but I plan on adding
 more over time. To see the HP config in action, simply add the following
-to config.yml: \<\<code\>\> example: potter \<\</code\>\>
+to config.yml:
+
+`example: potter`
 
 The default Magic experience entails:
 
@@ -161,9 +158,9 @@ to Magic. You could try to work around this (e.g. bind PowerTools to
 admin experimentation use, like if you're wanting to try out a variant
 of a spell in-game before adding it to your config. It can also be great
 in command blocks for [creating special effects and scripted
-events](special-effects-scripted-events-progression-quests).
+events](Scripting).
 
-However, the /cast command is not meant for players to use, and is
+The /cast command is not meant for players to use, and is
 potentially a destructive and powerful tool, even if limited to a subset
 of spells. Don't let players use it! Maybe mods or admins. Maybe!
 
@@ -174,16 +171,16 @@ very limiting experience.
 Additional Information
 ----------------------
 
--   [Magic Worlds](http://dev.bukkit.org/bukkit-plugins/magicworlds/), a
+-   [Magic Worlds](/elBukkit/MagicWorlds/wiki), a
     world customization plugin for Magic
--   [Automata - A new challenge for Mages](automata)
--   [The Official Magic Resource Pack](Resource%20Pack)
--   [Servers Using Magic](servers)
--   [Creating Custom Map Images](image-maps)
+-   [Automata - A new challenge for Mages](Automata)
+-   [The Official Magic Resource Pack](ResourcePack)
+-   [Servers Using Magic](Servers)
+-   [Creating Custom Map Images](ImageMaps)
 -   [Creating Special Effects and Scripted
-    Events](special-effects-scripted-events-progression-quests)
--   [Magic Web Site](magic-web-site)
--   [Plugin Integration](plugin-integration)
+    Events](Scripts)
+-   [Magic Web Site](WebSite)
+-   [Plugin Integration](Integration)
 
 Metrics Collection
 ------------------
@@ -214,4 +211,4 @@ Changelog
 ---------
 
 Full changelog can be viewed on
-[github](https://github.com/elBukkit/MagicPlugin/blob/master/CHANGELOG.md)
+[here](/elBukkit/MagicPlugin/blob/master/CHANGELOG.md)
