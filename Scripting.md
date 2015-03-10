@@ -6,7 +6,7 @@ The /castp or /cast commands can be used to cast a spell, in-game or from a comm
 
 This can be used to cast spells like boon, curse, fling, or camera on a player when the step on a pressure plate. Other spells can be used, but take care for targeted spells, the player will have some control!
 
-You can also make automated machines that cast spells, this is the basis of Magic's [[Autonoma|Autonoma]].
+You can also make automated machines that cast spells, this is the basis of Magic's [[Automata|Automata]].
 
 For detailed information on spell configuration, see here:
 
