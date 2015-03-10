@@ -1,6 +1,6 @@
 ### Installation
 
-Magic requires CraftBukkit, just place Magic.jar into the plugins
+Magic requires [Spigot](http://www.spigotmc.org) or CraftBukkit, just place Magic.jar into the plugins
 folder. This is all you need to do to experiment with spells, by default
 only ops can get wands (though anyone can cast any spells if they get
 ahold of a wand with spells!)
