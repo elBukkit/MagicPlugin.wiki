@@ -90,7 +90,7 @@ The default Magic experience entails:
 -   Players may craft wands of various strengths (blaze rod and nether
     star being the "real" recipe)
 -   Players may find wands in naturally-spawned chests (if using
-    [MagicWorlds](http://dev.bukkit.org/plugins/MagicWorlds))
+    [MagicWorlds](/elBukkit/MagicWorlds/wiki))
 -   Wands start out low-level, but can be upgraded with XP on an
     enchanting table
 -   Wands can be combined on an anvil, bought in Essentials shops,
