@@ -64,7 +64,7 @@ Demo](https://lh4.googleusercontent.com/-IjEM_tFCbEw/U1Goz4OFelI/AAAAAAAAANY/kTo
 Pack](https://lh5.googleusercontent.com/-zeuRligCEy0/U1qJI9dZc7I/AAAAAAAAATM/NIzGc3YSldU/w150-h47-no/ResourcePack.png)](ResourcePack)[![Integration](https://lh5.googleusercontent.com/-9UU4gUJ6FzE/U1qJKBfKLgI/AAAAAAAAATU/nlQsPuQvGl4/w150-h47-no/Integration.png)](Integration)[![Customize](https://lh3.googleusercontent.com/-qpQTns66v3g/U1GowZr8jDI/AAAAAAAAAMU/iFF45CvBst8/w150-h47-no/Customize.png)](Customization)
 
 [![Build
-Server](https://lh4.googleusercontent.com/-I4ICQZRhc_4/U1GowGewmjI/AAAAAAAAAMI/HEIiWXX7e38/w150-h47-no/BuildServer.png)](http://jenkins.elmakers.com)[![JIRA](https://lh3.googleusercontent.com/-AQi3Haczs60/U1GoygcD3uI/AAAAAAAAANE/VtmDPwrZS2c/w150-h47-no/Issues.png)](/elBukkit/MagicPlugin/issues)[![Scripting](https://lh4.googleusercontent.com/-wPNKFik7Lks/U1qJJL7vlgI/AAAAAAAAATI/g_7HunktKrA/w150-h47-no/Scripting.png)](Scripting)
+Server](https://lh4.googleusercontent.com/-I4ICQZRhc_4/U1GowGewmjI/AAAAAAAAAMI/HEIiWXX7e38/w150-h47-no/BuildServer.png)](http://jenkins.elmakers.com)[![JIRA](https://lh3.googleusercontent.com/-AQi3Haczs60/U1GoygcD3uI/AAAAAAAAANE/VtmDPwrZS2c/w150-h47-no/Issues.png)](/elBukkit/MagicPlugin/issues)[![Scripting](https://lh4.googleusercontent.com/-wPNKFik7Lks/U1qJJL7vlgI/AAAAAAAAATI/g_7HunktKrA/w150-h47-no/Scripting.png)](Scripting)[![Admins](https://lh6.googleusercontent.com/-4W0I9E3JEWs/U1GoveWVf5I/AAAAAAAAAME/ZbL5vR-WAU8/w150-h47-no/Admins.png)](Admins)
 
 ### Bugs, Features, Issues
 
