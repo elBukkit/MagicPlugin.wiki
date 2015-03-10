@@ -124,7 +124,7 @@ Any of the above may be disabled or modified. Some different options:
     enchanted arrows one day)
 
 For all other information on customization or admin commands, please see
-the [Admin Instructions](Admin%20Instructions) page.
+the [Admin Instructions](Admins) page.
 
 ### A Note on Permissions and Commands
 
