@@ -14,6 +14,43 @@ parameters:
 
 And [this page](Customization) for more for information on customizing Magic.
 
+
+### Permissions
+
+By default, all players have access to the wand and all spells. This can be limited using the following permission nodes:
+
+* Magic.wand.use : Player can use a wand
+* Magic.commands.spells : Player can use /spells
+* Magic.commands.wand : Player can use /wand
+* Magic.commands.wand.wand.<wandname> : Player can use /wand to get a specific wand. All wands are available by default.
+* Magic.commands.wand.add : Player can use /wand add
+* Magic.commands.wand.add.spell.<spellname> : Player may add a specific spell to a wand. All spells are allowed by default.
+* Magic.commands.wand.add.material : Player may add a material to a wand. True by default.
+* Magic.commands.wand.remove : Player can use /wand remove
+* Magic.commands.wand.name : Player can use /wand name
+* Magic.commands.wand.list : Player can use /wand list
+* Magic.commands.wand.fill : Player can use /wand fill
+* Magic.commands.wand.configure : Player can use /wand configure
+* Magic.commands.wandp : Player can use /wandp
+* Magic.commands.wandp.wand.<wandname> : Player can use /wandp to give a specific wand. All wands are available by default.
+* Magic.commands.wandp.add : Player can use /wandp add
+* Magic.commands.wandp.add.spell.<spellname> : Player may add a specific spell to a wand remotely. All spells are allowed by default.
+* Magic.commands.wandp.add.material : Player may add a material to a wand remotely. True by default.
+* Magic.commands.wandp.remove : Player can use /wand remove
+* Magic.commands.wandp.name : Player can use /wand name
+* Magic.commands.wandp.list : Player can use /wand list
+* Magic.commands.wandp.fill : Player can use /wand fill
+* Magic.commands.wandp.configure : Player can use /wand configure
+* Magic.commands.cast : Player can use /cast
+* Magic.cast.<spellname> : Player can cast a specific spell
+* Magic.protected : A player is always protected, as if by a Protection X wand
+* Magic.powered : A player is superpowered and may bypass certain restrictions (like anti-pvp areas)
+
+And also the following admin-oriented commands:
+
+* Magic.commands.magic.load : Reload spells.yml, wands.yml, config.yml and messages.yml. (And the defaults)
+* Magic.commands.magic.[save|clean|search|list| .. etc] : All commands follow the same pnode format.
+
 ### Commands
 
 The default permissions give several new commands to admins:
