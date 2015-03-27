@@ -1,7 +1,7 @@
 # Servers Using Magic
 
-* **mine.elmakers.com** : The official Magic survival server. Come here to play an evolving Survival experience with heavy Magic and RPG elements.
-* **play.potterworldmc.com** : A complete overhaul of Magic (by me) for a Harry Potter server. Wands, brooms, magic items, and more! This server has a custom texture pack with custom spell and wand icons.
+* **mine.elmakers.com** : [elMakers](http://mine.elmakers.com) : The official Magic survival server. Come here to play an evolving Survival experience with heavy Magic and RPG elements.
+* **play.potterworldmc.com** : [Potterworld](http://potterworldmc.com/) : A complete overhaul of Magic (by me) for a Harry Potter server. Wands, brooms, magic items, and more! This server has a custom texture pack with custom spell and wand icons.
 * **play.cland.cc** : CerealLand is a family-friendly server network with a mixture of servers such as Survival, PvP, Factions, mcMMO, Magic Wands, PlotMe Creative, Acid Island, SkyBlock, Hunger Games and other mini-games like Arenas, Block Hunt, Spleef and more.
 * **ecpvp.net** : EminenceCraft - PvP-oriented Factions with rank-based wands and spells.
 * **Acegaming.duckdns.org** : Acegaming!
