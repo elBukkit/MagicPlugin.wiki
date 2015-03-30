@@ -17,9 +17,25 @@ Or, you can use the following to get an existing map:
 -   id: A map id : Useful for creating a copy of an existing map (this
     can be done with /give, too)
 
+For example:
+
+```
+/cast camera url http://i.imgur.com/UUyPoDi.png
+```
+
+You can also give it a name, which will make it easier to find later, and also name the photo for you:
+
+```
+/cast camera url http://i.imgur.com/UUyPoDi.png name Daft
+````
+
+![Daft](http://i.imgur.com/udTNu8h.png)
+
 You can use "/magic list maps \<keyword\>" in-game or via the console to
 search for maps. The list will include the id's, so you can then use
 "/cast camera id \<id\>" to get a copy of a previously loaded map.
+
+![Maps](http://i.imgur.com/nhF5CzC.png)
 
 Maps are loaded on demand (both from the web and into memory), and
 cached on the server for performance. If you wish to clear this cache,
@@ -27,6 +43,10 @@ use "/magic clearcache".
 
 Using /castp from the console can help you get around the command-line
 length limitations for using longer urls.
+
+```
+castp NathanWolf camera url http://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1024px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg
+````
 
 Map URLs are saved in data/imagesmaps.yml. This file can be manually
 edited, though Magic saves to it frequently so editing while the server
