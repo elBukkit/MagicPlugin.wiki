@@ -17,7 +17,7 @@ Or, you can use the following to get an existing map:
 -   id: A map id : Useful for creating a copy of an existing map (this
     can be done with /give, too)
 
-For example:
+## Examples
 
 ```
 /cast camera url http://i.imgur.com/UUyPoDi.png
@@ -35,18 +35,11 @@ You can use "/magic list maps \<keyword\>" in-game or via the console to
 search for maps. The list will include the id's, so you can then use
 "/cast camera id \<id\>" to get a copy of a previously loaded map.
 
-![Maps](http://i.imgur.com/nhF5CzC.png)
+![Map List](http://i.imgur.com/nhF5CzC.png)
 
 Maps are loaded on demand (both from the web and into memory), and
 cached on the server for performance. If you wish to clear this cache,
 use "/magic clearcache".
-
-Using /castp from the console can help you get around the command-line
-length limitations for using longer urls.
-
-```
-castp NathanWolf camera url http://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1024px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg
-````
 
 Map URLs are saved in data/imagesmaps.yml. This file can be manually
 edited, though Magic saves to it frequently so editing while the server
@@ -55,14 +48,29 @@ by specifying a non-integer string (e.g. "new1") as the key. Magic will
 generate a new map and id for your entry on next start. Make sure to
 create a backup, YML is a fickle mistress.
 
-Other Examples
---------------
+## Cropping and Scaling
 
-![Instructional
-Signage](https://lh4.googleusercontent.com/-Afxyllo7zbw/U1qTb-9I2kI/AAAAAAAAAVA/fcGUkQTMPIQ/w854-h480-no/2014-04-25_09.51.02.png)
+Images will be auto-scaled to fit on a 128x128 map canvas by default. You can scale and crop yourself with the x, y, width and height parameters- for instance
 
-You can also set up command blocks that use "castp @p camera id \<foo\>"
+```
+/cast camera url http://i.imgur.com/UUyPoDi.png x 100 y 100 width 128 height 128
+```
+
+Will produce the following cropped image:
+
+![Cropped](http://i.imgur.com/EFieeGX.png)
+
+## Command Blocks and Console
+
+You can set up command blocks that use "castp @p camera id \<foo\>"
 to give out artwork or portraits. "castp @p camera target self" can be
 used for a photo booth.
+
+Using /castp from the console can also help you get around the chat
+length limitations for using longer urls.
+
+```
+castp NathanWolf camera url http://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1024px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg
+````
 
 ![Art!](https://lh6.googleusercontent.com/-fu_nlaitBgA/U1qTbu1tgUI/AAAAAAAAAU8/F2nakT_ZJ0o/w854-h480-no/2014-04-25_09.51.13.png)
