@@ -54,6 +54,12 @@ If you only wish to localize Magic, you can modify messages.yml and
 leave the rest alone. I'd love to add your localization to my resources
 section, if you'd share it!
 
+## Simple Customizations
+
+See the default [config.yml](https://github.com/elBukkit/MagicPlugin/blob/master/src/main/resources/config.yml) file for some examples of things admins commonly want to change. The [config.defaults.yml](https://github.com/elBukkit/MagicPlugin/blob/master/src/main/resources/defaults/config.defaults.yml) file lists all of the default settings, with explanations of each.
+
+There is also an example [spells.yml](https://github.com/elBukkit/MagicPlugin/blob/master/src/examples/customized/spells.yml) file were you can look at some of the common simple spell customizations you can make.
+
 ### Customizing Spells
 
 Magic is a configurable system, set up to let admins create their own
