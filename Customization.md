@@ -82,7 +82,7 @@ All spells have a few common properties that you might want to tweak:
     spell.
 -   cooldown - spells can only be cast so often (in seconds)
 -   range - How far a spell can target (in blocks)
--   target\_through - What a spell can target through (e.g. glass,
+-   transparent- What a spell can target through (e.g. glass,
     water)
 -   costs - A list of casting costs (items and amounts) consumed when
     the spell is cast
@@ -91,3 +91,27 @@ All spells have a few common properties that you might want to tweak:
 Detailed documentation:
 
 <https://github.com/elBukkit/MagicPlugin/blob/master/SPELLS.md>
+
+### Action System
+
+New in 4.0, spells are now transitioning to use an action-based system. You can identify "action" spells because they have an "actions" list in their configs, and no "class". For example:
+
+```
+disintegrate:
+    icon_url: http://i.imgur.com/zZKzDFS.png
+    icon: bone
+    category: combat
+    pvp_restricted: true
+    worth: 2500
+    actions:
+        cast:
+        - class: Damage
+        - class: ModifyBlock
+    # ... effects and parameters omitted for brevity
+```
+
+Action spells don't necessarily have any custom code- they are constructed from basic "Lego" blocks of behavior that I call "actions".
+
+You can see in Disintegrate, it will either do damage to entities or modify (erase) a block.
+
+For more information, see the [Action System](Actions) documentation.
