@@ -68,6 +68,18 @@ be turned off in config.yml:
 -   [Factions](http://dev.bukkit.org/bukkit-plugins/factions/) : Magic
     will respect build permissions for Factions.
 
+-   [Towny](http://palmergames.com/towny/) : Magic
+    will respect build and PVP permissions for Towny regions.
+
+-   [GriefPrevention](http://dev.bukkit.org/bukkit-plugins/grief-prevention/) : Magic
+    will respect build permissions for GriefPrevention claims.
+
+-   [Lockette](http://dev.bukkit.org/bukkit-plugins/lockette/) : Magic
+    will not allow building over a Lockette chest or door.
+
+-   [PVPManager](http://dev.bukkit.org/bukkit-plugins/pvpmanager/) : Magic
+    will not allow combat skills while PVP is disabled.
+
 <!-- -->
 
 -   [CommandBook](http://dev.bukkit.org/bukkit-plugins/commandbook/) :
@@ -86,9 +98,12 @@ be turned off in config.yml:
 
 <!-- -->
 
+-   [Vault](http://dev.bukkit.org/bukkit-plugins/vault/) :
+    Magic will use Vault block names for brushes, and Vault economy in shops.
+
 -   [Essentials](http://dev.bukkit.org/bukkit-plugins/essentials/) :
     Magic will make wand templates available for sale on signs or in
-    kits.
+    kits, and Essentials warps can be used in Recall.
 
 <!-- -->
 
