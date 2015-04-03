@@ -17,9 +17,22 @@ And [this page](Customization) for more for information on customizing Magic.
 
 ### Permissions
 
-By default, all players have access to the wand and all spells. This can be limited using the following permission nodes:
+By default, all players have access to the wand and all spells. This can be limited by negating the following permission nodes:
 
 * Magic.wand.use : Player can use a wand
+* Magic.wand.craft : Player can craft a wand
+* Magic.wand.enchant : Player can enchant a wand
+* Magic.cast.\<spellname\> : Player can cast a specific spell
+
+There are several permissions that ops have by default that will let them bypass restrictions:
+
+* Magic.bypass : The player may bypass most restriction checks.
+* Magic.bypass_build : The player may cast spells that are otherwise build-restricted
+* Magic.bypass_pvp : The player may cast spells that are otherwise PVP-restricted
+* Magic.bypass_restricted : The player may build with restricted materials
+
+By default, players have access to no commands. Magic command permissions follow the format "Magic.commands.\<command\>.\<subcommand\>". For example:
+
 * Magic.commands.spells : Player can use /spells
 * Magic.commands.wand : Player can use /wand
 * Magic.commands.wand.wand.<wandname> : Player can use /wand to get a specific wand. All wands are available by default.
@@ -36,24 +49,23 @@ By default, all players have access to the wand and all spells. This can be limi
 * Magic.commands.wandp.add : Player can use /wandp add
 * Magic.commands.wandp.add.spell.<spellname> : Player may add a specific spell to a wand remotely. All spells are allowed by default.
 * Magic.commands.wandp.add.material : Player may add a material to a wand remotely. True by default.
-* Magic.commands.wandp.remove : Player can use /wand remove
-* Magic.commands.wandp.name : Player can use /wand name
-* Magic.commands.wandp.list : Player can use /wand list
-* Magic.commands.wandp.fill : Player can use /wand fill
-* Magic.commands.wandp.configure : Player can use /wand configure
+* Magic.commands.wandp.remove : Player can use /wandp remove
+* Magic.commands.wandp.name : Player can use /wandp name
+* Magic.commands.wandp.list : Player can use /wandp list
+* Magic.commands.wandp.fill : Player can use /wandp fill
+* Magic.commands.wandp.configure : Player can use /wandp configure
 * Magic.commands.cast : Player can use /cast
-* Magic.cast.<spellname> : Player can cast a specific spell
-* Magic.protected : A player is always protected, as if by a Protection X wand
-* Magic.powered : A player is superpowered and may bypass certain restrictions (like anti-pvp areas)
 
 And also the following admin-oriented commands:
 
 * Magic.commands.magic.load : Reload spells.yml, wands.yml, config.yml and messages.yml. (And the defaults)
 * Magic.commands.magic.[save|clean|search|list| .. etc] : All commands follow the same pnode format.
 
+This list may not be complete, check [plugin.yml](https://github.com/elBukkit/MagicPlugin/blob/master/src/main/resources/plugin.yml) for a full list of permissions
+
 ### Commands
 
-The default permissions give several new commands to admins:
+The default permissions give several commands to ops:
 
 #### Wand Commands
 
@@ -87,7 +99,7 @@ The default permissions give several new commands to admins:
     holding.
 -   **/wand enchant \<xp levels\> : Add a number of XP levels to a wand,
     as if via enchanting - does not actually cost XP.**
--   **/wand enchant \<xp\> : Add all of your XP levels (consuming the
+-   **/wand enchant xp : Add all of your XP levels (consuming the
     XP) to your wand. Can be used in command blocks for a leveling
     system.**
 -   **/wandp \<player\> \<etc...\>** : Use /wand commands on a specific
