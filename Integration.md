@@ -27,18 +27,6 @@ be turned off in config.yml:
 
 <!-- -->
 
--   [WorldEdit](http://dev.bukkit.org/bukkit-plugins/worldedit/) : If
-    WorldEdit is present, Magic will enable "schematic brushes". This is
-    a special material that lets you use construction spells to build
-    some or all of a schematic. Magic comes packaged with several
-    built-in schematics that, if enabled, will be randomly added to
-    enchanted wands. Some spells (such as Wolf House) are powered by
-    schematics and won't function without WorldEdit. Magic relies on
-    WorldEdit's impressive library of schematic loading code for these
-    brushes to function.
-
-<!-- -->
-
 -   [dynmap](http://dev.bukkit.org/bukkit-plugins/dynmap/) : My favorite
     Minecraft map plugin! Magic will show the location of lost wands as
     icons on your dynmap. Magic will also show spell casts in real-time,
