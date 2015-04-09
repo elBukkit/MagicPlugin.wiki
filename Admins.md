@@ -17,12 +17,14 @@ And [this page](Customization) for more for information on customizing Magic.
 
 ### Permissions
 
-By default, all players have access to the wand and all spells. This can be limited by negating the following permission nodes:
+**By default, all players have access to the wand and all spells**. This can be limited by negating the following permission nodes:
 
 * Magic.wand.use : Player can use a wand
 * Magic.wand.craft : Player can craft a wand
 * Magic.wand.enchant : Player can enchant a wand
 * Magic.cast.\<spellname\> : Player can cast a specific spell
+
+_Use negated permissions to remove the ability to cast a spell!_
 
 There are several permissions that ops have by default that will let them bypass restrictions:
 
