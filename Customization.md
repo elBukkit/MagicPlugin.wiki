@@ -115,3 +115,7 @@ Action spells don't necessarily have any custom code- they are constructed from 
 You can see in Disintegrate, it will either do damage to entities or modify (erase) a block.
 
 For more information, see the [Action System](Actions) documentation.
+
+### Custom Icons
+
+For information on how to set up your own custom spell and wand icons, see [Custom Icons](Icons).
