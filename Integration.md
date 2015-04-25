@@ -39,6 +39,11 @@ be turned off in config.yml:
 
 <!-- -->
 
+-   [Heroes](http://dev.bukkit.org/bukkit-plugins/heroes/)
+    : Magic adds a graphical skills menu and hotbar items, as well as a skill-based wand for casters.
+
+<!-- -->
+
 -   [dtlTraders](http://dev.bukkit.org/bukkit-plugins/dtltraders/pages/dtl-traders-guide/)
     : Magic will allow selling or buying wands, spells, brushes and
     upgrades from a
@@ -133,9 +138,17 @@ Display](https://lh6.googleusercontent.com/-1TykqB5jnCY/Uxnj2yh6Z-I/AAAAAAAAAE4/
 ![Dynmap Spell Cast
 Display](https://lh3.googleusercontent.com/-B1pYsMGtT4I/Uxnj3YNGWQI/AAAAAAAAAFA/nkq4duM5KEg/w876-h631-no/Screen+Shot+2014-03-07+at+7.19.38+AM.png)
 
+### Heroes Integration
+
+Use the "/mskills" command for a graphical skills menu. You may take items out of the skills menu and place them in your hotbar for use as quick-select skills.
+
+The "hereos" wand (/wand heroes) will automatically fill with available skills, and can be used like any other wand to activate your skills.
+
+[![Heroes Integration Video](http://img.youtube.com/vi/MUSSXXSS6KM/0.jpg)](http://www.youtube.com/watch?v=MUSSXXSS6KM)]
+
 ### EffectLib Integration
 
-EffectLib allows Magic to use better special effects for its spells. See
+EffectLib is integrated into Magic for special effects for its spells. See
 this video for some examples. As always, the system is fully
 configurable, and gives you access to all of EffectLib's classes and
 properties.
