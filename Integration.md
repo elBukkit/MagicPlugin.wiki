@@ -224,5 +224,7 @@ The following plugins may interfere with Magic items, causing them to lose data:
 
 The following plugins don't necessarily have issues with Magic, but Magic items won't work when used by these plugins, unless you have a patched Spigot build.
 
+As of the most recent Spigot build, this is no longer an issue for wands and magic items. Spells and items with custom icons will still be functional, but the icons may change to steve/alex heads. I'm hoping this is resolved in a future version of Spigot!
+
 - Shopkeepers
 - StarterKit
