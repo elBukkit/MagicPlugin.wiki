@@ -29,6 +29,8 @@ spells and manage any number of spells in a single wand. A wand is meant
 to be an item you keep for the rest of your experience, constantly
 adding to it and upgrading it.
 
+Once you have a wand, you upgrade it by enchanting it on an enchanting table. For more information, see [Progression](Progression).
+
 You are welcome to come and play and try out the various aspects of
 wands and spells on any of the [example
 servers](Servers).
@@ -36,7 +38,7 @@ servers](Servers).
 For more details, including how to use the various wand inventory modes,
 please see the [Magic Web Site](http://mine.elmakers.com)
 
-There is also a list of all wands and spells on the website, with
+There is also a list of all crafting recipes, wands and spells on the website, with
 descriptions of each. Admins, see below for how to set up your own
 version of this website if you'd like.
 
