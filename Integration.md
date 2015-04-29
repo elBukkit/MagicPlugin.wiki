@@ -5,12 +5,14 @@ Other plugins may use [Magic's
 API](http://jenkins.elmakers.com/job/MagicAPI/doxygen/) to integrate for
 casting spells, creating wands, and other functionality.
 
-[![MagicWorlds](https://lh5.googleusercontent.com/-nWsjLZgXpmQ/U1GoyyHINtI/AAAAAAAAANI/mr6uQ8U6mOc/w150-h47-no/MagicWorlds.png)](/elBukkit/MagicWorlds)
+[![MagicWorlds](https://lh5.googleusercontent.com/-nWsjLZgXpmQ/U1GoyyHINtI/AAAAAAAAANI/mr6uQ8U6mOc/w150-h47-no/MagicWorlds.png)](/elBukkit/MagicWorlds/wiki)
 
 MagicWorlds is a world modification plugin. I can be used to cause Magic
 Wands to randomly generate in naturally spawned chests. MagicWorlds is
 also able to cast specific spells on entity spawn, which can be used to
 make [Automata](Automata) naturally spawn.
+
+[MagicArenas](/elBukkit/MagicArenas/wiki) is a simple yet powerful Magic-integrated area/dueling plugin. The main limitation at the moment is that there can be only one winner, it does not easily support team battles.
 
 Integration With Other Plugins
 ------------------------------
