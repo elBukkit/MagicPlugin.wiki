@@ -146,6 +146,8 @@ The "hereos" wand (/wand heroes) will automatically fill with available skills, 
 
 [![Heroes Integration Video](http://img.youtube.com/vi/MUSSXXSS6KM/0.jpg)](http://www.youtube.com/watch?v=MUSSXXSS6KM)]
 
+In order to get icons for your skills, you will need to edit your skills.yml. Put an "icon: blaze_rod" line in to use an item for an icon, or "icon-url: http://some_skin_url" to use a custom player head icon.
+
 ### EffectLib Integration
 
 EffectLib is integrated into Magic for special effects for its spells. See
