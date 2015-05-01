@@ -1,6 +1,18 @@
 ![Image Map
 Signage](https://lh5.googleusercontent.com/-QvcXC33t6K4/U1qTbWjp4dI/AAAAAAAAAU4/QIfysxqbFT4/w854-h480-no/2014-04-25_09.50.25.png)
 
+Magic includes a robust "image map" system, for putting PNG and GIF images on to Minecraft maps. You can use these maps as decorations in item frames, special collectable items, or whatever you can dream up.
+
+Using the "mmap" command, you can create, edit and remove maps:
+
+* mmap load <url> [name] [width] [height]: Load an image into a map. Will create a new map if this image hasn't been loaded before. Can load URLs, or files (relative to your MC server path)
+* mmap give [player] <map id> : Give yourself or another player a specific map
+* mmap list [filter] : List all maps, or search for specific maps by keyword/filename
+
+## The Camera Spell
+
+_Note:_ It is generally easier to use the /mmap command for dealing with maps, but I've left this section here for reference.
+
 The camera spell can be used from the command-line to decorate your
 world with images. There are a few key parameters:
 
