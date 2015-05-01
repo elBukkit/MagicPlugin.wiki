@@ -8,7 +8,7 @@ Using the "mmap" command, you can create, edit and remove maps:
 * mmap load <url> [name] [width] [height]: Load an image into a map. Will create a new map if this image hasn't been loaded before. Can load URLs, or files (relative to your MC server path)
 * mmap give [player] <map id> : Give yourself or another player a specific map
 * mmap list [filter] : List all maps, or search for specific maps by keyword/filename
-* mmap delete <map id> : Unregister a specific map id, returning it to a normal map
+* mmap remove <map id> : Unregister a specific map id, returning it to a normal map
 * mmap import [Pixelator config file] : Import images from Pixelator (You should disabled Pixelator prior to doing this!)
 
 ## The Camera Spell
