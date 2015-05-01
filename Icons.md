@@ -34,3 +34,55 @@ If you want to make your own, you can via a relatively simple process:
 6. Re-upload your own skin to restore your sense of self.
 7. Put the texture URL you recorded into your spells.yml config, under the "icon_url" property.
 
+## Advanced Skin Retrieval
+
+You may notice when going through the above routine, that your skin at skins.minecraft.net can take a long while to update. I've had this take hours, and even had it get stuck on one skin for days. This can really throw a wrench into your icon-creation plans.
+
+Fortunately, there is a way to get around this if you have a little tech know-how:
+
+1. Get your UUID, if you don't know it already: https://api.mojang.com/users/profiles/minecraft/NathanWolf
+2. Make a note of the "id" returned by the above, it never changes. It will look something like "4cb358ae719c442393c78769ce46e9c3" (no dashes and don't copy the quotes)
+3. Note that API requests are heavily limited by Mojang, don't spam these links or you will get blocked. You may need to wait a minute or two before going to the next step. 
+4. Now look up your player profile using the UUID from above: https://sessionserver.mojang.com/session/minecraft/profile/4cb358ae719c442393c78769ce46e9c3
+5. This should give you a block of JSON that looks like this:
+
+```
+{
+"id":
+"4cb358ae719c442393c78769ce46e9c3",
+"name":
+"NathanWolf",
+"properties":
+[
+  {
+    "name":
+    "textures",
+    "value":
+"eyJ0aW1lc3RhbXAiOjE0MzA0OTMyNTIwNTMsInByb2ZpbGVJZCI6IjRjYjM1OGFlNzE5YzQ0MjM5M2M3ODc2OWNlNDZlOWMzIiwicHJvZmlsZU5hbWUiOiJOYXRoYW5Xb2xmIiwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzRhNDFiMjhmNWY4YmMwNzkzNDJiMmY0OWQzYjhiNjQ5ZTg5YjYwNzU0YTNhY2JhZDY4MWNkYzg2YTUifX19"
+  }
+]
+}
+```
+
+6. Take that long blob of text in "value", all of it without the quotes, and copy+paste it to this website: https://www.base64decode.org
+
+Click "DECODE" and you should see something like this (that's right- inside the base64-encoded string in the JSON is... more JSON! GG, Mojang)
+
+```
+{"timestamp":1430493252053,"profileId":"4cb358ae719c442393c78769ce46e9c3","profileName":"NathanWolf","textures":
+{"SKIN":
+{"url":"http://textures.minecraft.net/texture/4a41b28f5f8bc079342b2f49d3b8b649e89b60754a3acbad681cdc86a5"}
+}}
+```
+
+7. Finally, you can see your new skin URL there in the "url" field. This tends to update instantly, much more quickly than the skins.mojang URL redirect.
+
+## Super-Advanced Scripted Skin Retrieval
+
+As part of the de-iconing of Minecraft 1.8.4, I wrote some scripts to mass-update all the icons in Magic. These scripts are not really "ready for prime time" yet, I will probably try to productize them more in the future.
+
+However, if you have some PHP experience and are feeling adventurous, you can check out the scripts I used here:
+
+https://github.com/elBukkit/MagicPlugin/tree/master/src/resource-pack/common/source
+
+In particular, the "uploadIcons" script will auto-upload a folder of icons and keep track of the URLs returned. It does not save your original skin for you, but I may add that as a feature in the future.
