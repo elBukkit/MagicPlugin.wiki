@@ -91,6 +91,6 @@ Steps to use these scripts:
 4. Run "php makeicons.php" to convert your 8x8 icons into skins
 5. Run "php uploadicons.php" to upload your new skins
 
-Both scripts will skin skins that exist already or are uploaded already. The image_map.yml file is used to track uploaded skins so they don't get re-uploaded.
+Both scripts will skip skins that have already been processed. The image_map.yml file is used to track uploaded skins so they don't get re-uploaded. It is also what drives my global list of textures.. so if you feel like sharing, please send me your updated YML file! :)
 
 The script will save and restore your original skin, but of course it's always a good idea to have a backup before running something like this.
