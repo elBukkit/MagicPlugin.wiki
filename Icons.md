@@ -79,10 +79,18 @@ Click "DECODE" and you should see something like this (that's right- inside the 
 
 ## Super-Advanced Scripted Skin Retrieval
 
-As part of the de-iconing of Minecraft 1.8.4, I wrote some scripts to mass-update all the icons in Magic. These scripts are not really "ready for prime time" yet, I will probably try to productize them more in the future.
-
-However, if you have some PHP experience and are feeling adventurous, you can check out the scripts I used here:
+As part of the de-iconing of Minecraft 1.8.4, I wrote some scripts to mass-update all the icons in Magic. If you have some PHP experience and are feeling adventurous, you can check out the scripts I used here:
 
 https://github.com/elBukkit/MagicPlugin/tree/master/src/resource-pack/common/source
 
-In particular, the "uploadIcons" script will auto-upload a folder of icons and keep track of the URLs returned. It does not save your original skin for you, but I may add that as a feature in the future.
+Steps to use these scripts:
+
+1. Clone the Magic repository on github
+2. Navigate to src/resource-pack/common/src
+3. Put your new icons (8x8 images) in the source_images folder
+4. Run "php makeicons.php" to convert your 8x8 icons into skins
+5. Run "php uploadicons.php" to upload your new skins
+
+Both scripts will skin skins that exist already or are uploaded already. The image_map.yml file is used to track uploaded skins so they don't get re-uploaded.
+
+The script will save and restore your original skin, but of course it's always a good idea to have a backup before running something like this.
