@@ -36,7 +36,8 @@ There are several permissions that ops have by default that will let them bypass
 By default, players have access to no commands. Magic command permissions follow the format "Magic.commands.\<command\>.\<subcommand\>". For example:
 
 * Magic.commands.spells : Player can use /spells
-* Magic.commands.wand : Player can use /wand
+* Magic.commands.wand : Player can use /wand sub-commands
+* Magic.commands.wand.create : Player can use /wand to create a wand
 * Magic.commands.wand.wand.<wandname> : Player can use /wand to get a specific wand. All wands are available by default.
 * Magic.commands.wand.add : Player can use /wand add
 * Magic.commands.wand.add.spell.<spellname> : Player may add a specific spell to a wand. All spells are allowed by default.
@@ -46,7 +47,8 @@ By default, players have access to no commands. Magic command permissions follow
 * Magic.commands.wand.list : Player can use /wand list
 * Magic.commands.wand.fill : Player can use /wand fill
 * Magic.commands.wand.configure : Player can use /wand configure
-* Magic.commands.wandp : Player can use /wandp
+* Magic.commands.wandp : Player can use /wandp sub-commands
+* Magic.commands.wandp.create : Player can give other players wands with /wandp
 * Magic.commands.wandp.wand.<wandname> : Player can use /wandp to give a specific wand. All wands are available by default.
 * Magic.commands.wandp.add : Player can use /wandp add
 * Magic.commands.wandp.add.spell.<spellname> : Player may add a specific spell to a wand remotely. All spells are allowed by default.
