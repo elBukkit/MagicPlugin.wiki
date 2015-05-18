@@ -54,9 +54,9 @@ be turned off in config.yml:
 
 <!-- -->
 
--   [Citizens](http://dev.bukkit.org/bukkit-plugins/citizens/) : Magic
+-   [Citizens](http://dev.bukkit.org/bukkit-plugins/citizens/) : Magic provides a [Magic NPC](NPC) trait for making NPCs that cast spells, as well as several built-in shops and other mechanics. Magic
     spells will ignore NPC's unless directed otherwise (e.g. the Camera
-    spell)
+    spell).
 
 <!-- -->
 
@@ -139,6 +139,14 @@ Display](https://lh6.googleusercontent.com/-1TykqB5jnCY/Uxnj2yh6Z-I/AAAAAAAAAE4/
 
 ![Dynmap Spell Cast
 Display](https://lh3.googleusercontent.com/-B1pYsMGtT4I/Uxnj3YNGWQI/AAAAAAAAAFA/nkq4duM5KEg/w876-h631-no/Screen+Shot+2014-03-07+at+7.19.38+AM.png)
+
+### Citizens Integration
+
+Magic adds a "magic" Citizens trait- do "/trait magic". Then use the "/mtrait" command to configure your NPC's magical abilities.
+
+[![Citizens Integration Video](http://img.youtube.com/vi/grpc-ti9j_Q/0.jpg)](http://www.youtube.com/watch?v=grpc-ti9j_Q)]
+
+See [Magic NPCs](NPC) for more information.
 
 ### Heroes Integration
 
