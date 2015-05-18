@@ -16,6 +16,8 @@ You can of course custom the resource pack if you want to remove any of these it
   * Night vision goggles
   * ... 4 more to come!
 * The command block, so [Automata](Automata) look a little more ominous.
+* The zombie horse sound effects, for broom riding
+* The player skull item (not the block model, the inventory item) for spell icons
 
 [![Resource Pack](http://img.youtube.com/vi/lVZfKzUvwuo/0.jpg)](http://www.youtube.com/watch?v= lVZfKzUvwuo)
 
