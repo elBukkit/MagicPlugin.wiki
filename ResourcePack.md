@@ -1,12 +1,21 @@
 ### The Official Magic Resource Pack
 
-Magic has an official resource pack that adds only two items (meaning it
-won't conflict with other resource packs):
+Magic has an official resource pack that adds several items to support magic. I have "claimed" the golden tools, wood hoe and then a few other things that vanilla survival won't notice.
 
--   A special wand item, which overrides the wood\_hoe (now the default
-    wand item in Magic)
--   The command block, so [Automata](Automata) look a little more
-    ominous.
+You can of course custom the resource pack if you want to remove any of these items, but bear in mind you may want to tweak the Magic configuration to match. For instance, the default configuration prevents crafting of any of the gold tools.
+
+* Several wand items:
+  * The wooden hoe, the default wand
+  * The golden axe, the master wand
+  * The golden hoe, the Wolf wand
+  * The golden pickaxe, the invisibility cloak
+  * The golden shovel, the broomstick
+  * The golden sword, the Master Sword
+* The monster egg blocks (only as they appear in your inventory, not the placed blocks)
+  * The architect wand
+  * Night vision goggles
+  * ... 4 more to come!
+* The command block, so [Automata](Automata) look a little more ominous.
 
 [![Resource Pack](http://img.youtube.com/vi/lVZfKzUvwuo/0.jpg)](http://www.youtube.com/watch?v= lVZfKzUvwuo)
 
@@ -18,36 +27,26 @@ to remove this in the future if the bandwidth cost ever gets too high
 file:
 
 ```
-resource-pack=<https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-RP.zip>
+resource-pack=<https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-RP-5.zip>
 ```
 
 RP's are available for the example customized configurations as well:
 
-Potter: 
-<https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-potter-RP.zip>
+* Potter: <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-potter-RP-5.zip>
+* Bending: <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-bending-RP-5.zip>
 
-Bending: 
-<https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-bending-RP.zip>
+If you are using a version of Magic prior to 5, you may need the following RPs instead:
+* <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-RP.zip>
+* <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-potter-RP.zip>
+* <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-bending-RP.zip>
+
+These RPs should be identical to the version 5 ones, except that they include an override for the zombie horse texture, used for the 2D broom texture while riding.
 
 ### Customizing
 
 You are also welcome to download the zip and modify it as you wish, it
 is provided completely free as in everything. Just unzip, modify, re-zip
 and host somewhere public.
-
-I chose to use the wood\_hoe as my default item for a few reasons:
-
--   It's rarely crafted by players
--   It's enchantable, so it won't have to get swapped out on the
-    enchantment table
--   It has no natural lore (+ Damage)
--   It won't block on right-click, which makes for wonky wand behavior
--   I dunno, it doubles as a hoe, which is handy?
-
-It's up to you what item you want to use, just make config.yml match (in
-the future I'd like to have a configurable set of crafting recipes).
-
-The default configuration also prohibits crafting of items used as wand icons, so a player will not be able to craft a wooden hoe. This is customizable, of course!
 
 ### Source
 
