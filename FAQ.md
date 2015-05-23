@@ -8,7 +8,7 @@
 
 **Q** How do players get wands and progress?
 
-**A** The default configs are survival-oriented, players craft wands and enchant them to rank up. Magic also comes with some built-in spell and wand shops, and wands and spells can be sold in dtlTraders, Shopkeepers, Essentials sign shops and possibly other shop plugins.
+**A** The default configs are survival-oriented, players craft wands and enchant them to rank up. Magic also comes with some [built-in spell and wand shops](NPC), and wands and spells can be sold in dtlTraders, Shopkeepers,[Essentials](Integration) sign shops and possibly other shop plugins.
 
 ***
 
@@ -32,7 +32,7 @@ If you are running on 1.8, it may be a plugin that is improperly saving and rest
 
 ***
 
-**Q** I'm trying to get the Automata to work, what am I doing wrong?
+**Q** I'm trying to get the [Automata](Automata) to work, what am I doing wrong?
 
 **A** You must first enable command blocks in your server.properties file. Make sure you are not standing in a Towny, Factions PreciousStones, WorldGuard or other protected area. It may be necessary to use a spell like Blob or SuperBlob to generate some "seed" material for the Automata to grow. Some configurations, like Defenders, can be tricky to get going- but if it spawns and dies (announcing, dropping loot, etc), things are probably working as intended.
 
@@ -50,7 +50,7 @@ If a player loses their wand, they lose all of their progress.
 
 **A** Because it can unbalance a server economy, be used for mega-griefing, and generally allows player a level of power not normally given to anyone but head architects or other staff with WorldEdit permissions- Engineering magic is off-limits in the default configurations. 
 
-When players reach the end of the Master path, they will be prompted to learn Rollback (the "undo" spell). If you wish, you can provide them with this spell via a spell shop- there is an "engineershop" spell built into Magic for this purpose, to be used in a Citizens NPC trait.
+When players reach the end of the Master path, they will be prompted to learn Rollback (the "undo" spell). If you wish, you can provide them with this spell via a spell shop- there is an "engineershop" spell built into Magic for this purpose, to be used in a [Citizens NPC](NPC) trait.
 
 Likewise, Architect is locked on the "Absorb" spell, and there is an "architectshop" NPC spell to allow players to unlock the final rank.
 
