@@ -26,7 +26,7 @@ If you are running on 1.8, it may be a plugin that is improperly saving and rest
 
 ***
 
-**Q** The spell icons are tiny, I can barely see them!
+**Q** The [spell icons](https://github.com/elBukkit/MagicPlugin/wiki/Icons) are tiny, I can barely see them!
 
 **A** You will need to use the [Resource Pack](ResourcePack) for the spell icons to show up properly. It modifies the appearance of the player skull when shown as an inventory icon.
 
