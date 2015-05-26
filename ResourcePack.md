@@ -30,7 +30,7 @@ to remove this in the future if the bandwidth cost ever gets too high
 file:
 
 ```
-resource-pack=<https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-RP-5.zip>
+resource-pack=https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-RP-5.zip
 ```
 
 RP's are available for the example customized configurations as well:
