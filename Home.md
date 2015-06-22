@@ -2,7 +2,7 @@
 
 [![Introduction Video](http://img.youtube.com/vi/rTyupMUveMA/0.jpg)](http://www.youtube.com/watch?v= rTyupMUveMA)]
 
-[![Survival](https://lh3.googleusercontent.com/-8bA4yzflXr8/U1Go0tubT_I/AAAAAAAAANs/REMKOtvYlxA/w150-h47-no/Survival.png)](http://mine.elmakers.com/#books)[![Spells](https://lh4.googleusercontent.com/-qs6o6WfbK7Q/U1GzMnagfAI/AAAAAAAAAQg/My642tKzu7c/w150-h47-no/Spells.png)](http://mine.elmakers.com/#spells)[![Automata](https://lh6.googleusercontent.com/-Y4NaHIlYWA4/U1qJHwA-krI/AAAAAAAAASs/i005SO1DDbA/w150-h47-no/Automata.png)](Automata)[![Wands](https://lh5.googleusercontent.com/-Dzh-TsiCngA/U1GzMut3fsI/AAAAAAAAAQk/cuCZlszzqw4/w150-h47-no/Wands.png)](http://mine.elmakers.com/#wands)
+[![Survival](https://lh3.googleusercontent.com/-8bA4yzflXr8/U1Go0tubT_I/AAAAAAAAANs/REMKOtvYlxA/w150-h47-no/Survival.png)](http://magic.elmakers.com/#books)[![Spells](https://lh4.googleusercontent.com/-qs6o6WfbK7Q/U1GzMnagfAI/AAAAAAAAAQg/My642tKzu7c/w150-h47-no/Spells.png)](http://magic.elmakers.com/#spells)[![Automata](https://lh6.googleusercontent.com/-Y4NaHIlYWA4/U1qJHwA-krI/AAAAAAAAASs/i005SO1DDbA/w150-h47-no/Automata.png)](Automata)[![Wands](https://lh5.googleusercontent.com/-Dzh-TsiCngA/U1GzMut3fsI/AAAAAAAAAQk/cuCZlszzqw4/w150-h47-no/Wands.png)](http://magic.elmakers.com/#wands)
 
 Overview
 --------
@@ -36,7 +36,7 @@ wands and spells on any of the [example
 servers](Servers).
 
 For more details, including how to use the various wand inventory modes,
-please see the [Magic Web Site](http://mine.elmakers.com)
+please see the [Magic Web Site](http://magic.elmakers.com)
 
 There is also a list of all crafting recipes, wands and spells on the website, with
 descriptions of each. Admins, see below for how to set up your own
@@ -152,7 +152,7 @@ player that loses their wand is just a normal Steve again.
 Magic has no commands that are meant for players to use. There is an
 in-game /spells list, but I don't recommend giving it out. Let players
 discover new spells naturally, and if they choose to, visit the [Magic
-web site](http://mine.elmakers.com) to view the complete list of
+web site](http://magic.elmakers.com) to view the complete list of
 available spells. Such as it is with Minecraft!
 
 Of course, Magic aims to please by being as flexible as possible. You
