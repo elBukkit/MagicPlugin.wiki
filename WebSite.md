@@ -4,7 +4,7 @@ If you would like to set up your own website that displays your custom Magic con
 
 The source for this PHP-based website: 
 
-[elMakers Development Site](http://mine.elmakers.com)
+[elMakers Development Site](http://magic.elmakers.com)
 
 Can be found here:
 
