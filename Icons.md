@@ -20,6 +20,9 @@ Making spells basically unreadable. If you can not use a resource pack, I recomm
 
 ## Customizing
 
+**_Note: This method no longer works reliably, Mojang has deprecated the skins.mojang API_**
+_See the below section on Advanced Skin Retrieval_
+
 A spell or wand can use any Minecraft skin as an icon texture. The icon will be the front of the head, though all sides of the head are visible when a spell item is held in a player's hand.
 
 You can use an online database of heads to find one you like, such as [http://heads.freshcoal.com](Minecraft heads). You can also browse the collection of [textures made specifically for Magic here](http://mine.elmakers.com/#textures).
@@ -36,7 +39,7 @@ If you want to make your own, you can via a relatively simple process:
 
 ## Advanced Skin Retrieval
 
-You may notice when going through the above routine, that your skin at skins.minecraft.net can take a long while to update. I've had this take hours, and even had it get stuck on one skin for days. This can really throw a wrench into your icon-creation plans.
+The above routine might not work anymore, as skins.mojang now updates very rarely, if at all.
 
 Fortunately, there is a way to get around this if you have a little tech know-how:
 
