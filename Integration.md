@@ -230,9 +230,10 @@ work as expected.
 Plugins Known to Have Issues With Magic
 ---------------------------------------
 
-The following plugins may interfere with Magic items, causing them to lose data:
+The following plugins may interfere with Magic items, causing them to lose data, or otherwise is incompatible with Magic:
 
 - AutoSaveWorlds
+- ItemLoreStats
 
 The following plugins don't necessarily have issues with Magic, but Magic items won't work when used by these plugins, unless you have a patched Spigot build.
 
