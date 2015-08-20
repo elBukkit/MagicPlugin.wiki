@@ -25,6 +25,7 @@ Use /mtrait to configure your NPCs. Magic traits have parameters, which can be c
 * **permission** - If set, a player will require the specified permission node to use this NPC
 * **invisible** - Set to true to make the NPC invisible
 * **cost** - An amount of money (via Vault integration) to require for use of this NPC
+* **requires** - An item (can be a Magic item) required to use this NPC. Currently does not support requiring multiple items.
 
 ### Built-in Spells for NPC Use
 
