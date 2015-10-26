@@ -18,7 +18,7 @@ I will attempt to maintain a list here of all the built in actions and how to us
 
 I will also try to add available parameters here, for now you can get a feeling for what's possible by looking in the defaults, or by using /cast with the in-game tab completion.
 
-**Common Spell Properties and Parameters**
+**[Common Spell Properties and Parameters](SpellParameters)**
 All action-based spells share some common behavior and parameters, check here first.
 
 **Absorb**
