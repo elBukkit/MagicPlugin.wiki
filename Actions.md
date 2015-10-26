@@ -18,25 +18,28 @@ I will attempt to maintain a list here of all the built in actions and how to us
 
 I will also try to add available parameters here, for now you can get a feeling for what's possible by looking in the defaults, or by using /cast with the in-game tab completion.
 
+**Common Spell Properties and Parameters**
+All action-based spells share some common behavior and parameters, check here first.
+
 **Absorb**
 Absorb a material onto a player's wand as a brush.
 
 **AddSpell**
 Add a specific spell to a player's wand. Meant for use in NPC traits.
 
-**AllEntities**
+**[AllEntities](AllEntities)**
 Target all entities in a world.
 
-**AreaOfEffect**
+**[AreaOfEffect](AreaOfEffect)**
 Target all (or some) entities within a specific radius.
 
 **Ascend**
 Teleport upward to the first safe location.
 
-**BlockSearch**
+**[BlockSearch](BlockSearch)**
 Find a Block in a specific direction from the current Block.
 
-**Brush**
+**[Brush](Brush)**
 Change the active brush.
 
 **BrushSelect**
@@ -45,16 +48,16 @@ Bring up the brush selection GUI, for engineering spell brushes.
 **Burn**
 Light the target block on fire.
 
-**ChangeContext**
+**[ChangeContext](ChangeContext)**
 Modify the current spell context. This can be used to move the target location or direction, or to target the source, or a few other things.
 
 **ChangeWorld**
 Move the target Entity to another World, preserving its location.
 
-**Command**
+**[Command](Command)**
 Run a command. May be run as the player, as the console, or as the player temp-op'd.
 
-**ConeOfEffect**
+**[ConeOfEffect](ConeOfEffect)**
 Target all (or some) entities within a specific Field of View in the target direction.
 
 **Count**
@@ -65,6 +68,9 @@ Find the first solid block underneath the target. Often used with Disc to cover 
 
 **Cure**
 Remove all negative potion effects from an Entity.
+
+**[CustomProjectile](CustomProjectile)**
+A highly customizable targeting action that behaves like a projectile.
 
 **Damage**
 Apply damage to an Entity.
