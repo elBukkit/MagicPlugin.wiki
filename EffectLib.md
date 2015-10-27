@@ -1,0 +1,3 @@
+EffectLib is a stand-alone library/plugin that is integrated into Magic directly. There is no need to download EffectLib if you are simply using Magic.
+
+If you are a developer, you can use EffectLib directly to create effects in your own plugin. See the [dev.bukkit.org page](http://dev.bukkit.org/bukkit-plugins/effectlib/), my [doxygen docs](http://jenkins.elmakers.com/job/EffectLib/doxygen/), or the [github repo](https://github.com/slikey/EffectLib).
