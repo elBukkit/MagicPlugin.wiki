@@ -24,6 +24,6 @@ Each effect has its own set of parameters. There are a few common ones:
           duration: 5000
 ```
 
-## Specific parameters
+## Specific Effect Parameters
 
-You will have to browse the [source code](https://github.com/Slikey/EffectLib/tree/master/src/main/java/de/slikey/effectlib/effect)or [doxygen docs](http://jenkins.elmakers.com/job/EffectLib/doxygen/namespacede_1_1slikey_1_1effectlib_1_1effect.html) for now to see individual spell parameters. It is pretty well documented there.
+You will have to browse the [source code](https://github.com/Slikey/EffectLib/tree/master/src/main/java/de/slikey/effectlib/effect)or [doxygen docs](http://jenkins.elmakers.com/job/EffectLib/doxygen/namespacede_1_1slikey_1_1effectlib_1_1effect.html) for now to see individual effect parameters. It is pretty well documented there.
