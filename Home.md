@@ -29,7 +29,7 @@ spells and manage any number of spells in a single wand. A wand is meant
 to be an item you keep for the rest of your experience, constantly
 adding to it and upgrading it.
 
-Once you have a wand, you upgrade it by enchanting it on an enchanting table. For more information, see [Progression](Progression).
+Once you have a wand, you upgrade it by interacting with an enchanting table. For more information, see [Progression](Progression).
 
 You are welcome to come and play and try out the various aspects of
 wands and spells on any of the [example
