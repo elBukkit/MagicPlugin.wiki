@@ -1,12 +1,10 @@
 # Wand Progression
 
-Once a player has crafted a wand, they can add spells, mana and other abilities to it by enchanting it on an enchanting table. By default, you will get between 1-3 spells per enchant, depending on the enchant level.
+Once a player has crafted a wand, they can add spells, mana and other abilities to it by spending [Skill Points](SkillPoints) to purchase spells. Spells can be purchased by right-clicking an enchanting table while holding a wand.
 
 Wands "rank up" in a discreet path: Beginner -> Student -> Apprentice -> Master.
 
 See [Enchanting Paths](http://mine.elmakers.com/#enchanting) for more information on the progression paths.
-
-To get to the Apprentice level, you will need to enchant on a table with enough bookshelves to reach a level 25 enchant.
 
 Progression past the Master level is blocked by default. Once you have maxed out the Master level, you will be informed that you need the "Rollback" spell to Advance to Engineer.
 
