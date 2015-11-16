@@ -1,4 +1,4 @@
-Simulates a projectile by moving and re-targeting..
+Simulates a projectile by moving and re-targeting.
 
 # Parameters
 
