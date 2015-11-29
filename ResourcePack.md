@@ -30,18 +30,18 @@ to remove this in the future if the bandwidth cost ever gets too high
 file:
 
 ```
-resource-pack=https://s3-us-west-2.amazonaws.com/magic-rp/Magic-RP.zip
+resource-pack=https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-RP.zip
 ```
 
 RP's are available for the example customized configurations as well:
 
-* Potter: <https://s3-us-west-2.amazonaws.com/magic-rp/Magic-potter-RP.zip>
-* Bending: <https://s3-us-west-2.amazonaws.com/magic-rp/Magic-bending-RP.zip>
+* Potter: <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-potter-RP.zip>
+* Bending: <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-bending-RP.zip>
 
 If you are using a version of Magic prior to 5, you may need the following RPs instead:
-* <https://s3-us-west-2.amazonaws.com/magic-rp/Magic-RP-4.zip>
-* <https://s3-us-west-2.amazonaws.com/magic-rp/Magic-potter-RP-4.zip>
-* <https://s3-us-west-2.amazonaws.com/magic-rp/Magic-bending-RP-4.zip>
+* <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-RP-4.zip>
+* <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-potter-RP-4.zip>
+* <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-bending-RP-4.zip>
 
 These RPs should be identical to the current versions, except that they include an override for the zombie horse texture, used for the 2D broom texture while riding.
 
