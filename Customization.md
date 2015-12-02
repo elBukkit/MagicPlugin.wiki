@@ -60,6 +60,19 @@ See the default [config.yml](https://github.com/elBukkit/MagicPlugin/blob/master
 
 There is also an example [spells.yml](https://github.com/elBukkit/MagicPlugin/blob/master/src/examples/customized/spells.yml) file were you can look at some of the common simple spell customizations you can make.
 
+### Customizing Crafting Recipes
+
+You can edit crafting.yml to modify, remove or add crafting recipes.
+
+To disable a builtin recipe, add some lines like this to the file:
+```
+battle:
+  enabled: false
+```
+
+Reference
+[crafting.defaults.yml](https://raw.github.com/elBukkit/MagicPlugin/master/src/main/resources/defaults/crafting.defaults.yml) to see all of the recipes that are included by default.
+
 ### Customizing Spells
 
 Magic is a configurable system, set up to let admins create their own
