@@ -24,6 +24,20 @@ After that, payout is decreased for that spell until a time threshold passes (by
 
 This system is in place to prevent grinding/farming for SP, and to encourage players to switch up the spells they use to maximize earned SP.
 
+## Giving Skill Points
+
+Skill points can be directly give to a player via the mgive command, like so:
+```
+/mgive <player> sp 100
+```
+
+You can also create SP items (good for shops, quests, random drops) in a similar manner:
+```
+/mgive sp:100
+```
+
+Note the colon- that creates a single SP item worth 100 SP, a player will earn this SP when their wands absorb this item (like a spell or upgrade item).
+
 # Configuring
 
 The SP system is tuned towards a long progression, attempting to keep players from being able to grind-level. However it easily configurable to speed up or slow down player progression.
