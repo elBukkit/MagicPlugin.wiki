@@ -44,7 +44,7 @@ The default permissions give several commands to ops. Try using tab-completion (
 
 Wand configuration parameters for "configure" and "upgrade":
 
-<https://github.com/elBukkit/MagicPlugin/blob/master/WANDS.md>
+[Detailed wand configuration reference](WandParameters)
 
 #### The mgive Command
 
@@ -126,8 +126,7 @@ spells.yml, and are passed in pairs - e.g. `/cast <spell> <param>
 <value> <param> <value>`. Browsing through the default spells.yml
 is the best way to get a feel for what your options are.
 
-Detailed parameter documentation:
-<https://github.com/elBukkit/MagicPlugin/blob/master/SPELLS.md>
+[Detailed spell parameter documentation](https://github.com/elBukkit/MagicPlugin/wiki/SpellParameters)
 
 ### Debugging Utilities
 
