@@ -17,6 +17,8 @@ The default permissions give several commands to ops. Try using tab-completion (
     properties (see below)
 -   **/wand upgrade \<property\> \<value\>** : Configure wand
     properties, but never lower any values (see below)
+-   **/wand override \<parameter\> \<value\> : Change the way a wand casts a spell
+-   **/wand save \<name\> : Save a wand to a new configuration template
 -   **/wand combine \<wand\>** : Add a wand template to an existing wand
     (upgrade it)
 -   **/wand add material \<material\>** : Add a new material to the
@@ -86,14 +88,21 @@ blocking XP given by the /xp command.
 -   **/magic clean \<player\>** : Clear unowned lost wands, or a
     specific player's lost wands.
 -   **/magic clean ALL** : Clear all wands from all worlds.
-
-<!-- -->
-
 -   **/spells** : Lists all spells that a player knows about. A player
     may view detailed information about any spells they have permission
     to cast. This command is safe to give to players, though it removes
     some of the *mystery*. Players can see the same information in-game
     about spells they have on their wands (via the lore tooltips).
+
+#### The Mage Command
+
+The mage command can be used to check or modify specific player informatino.
+
+-  **/mage check \<player\> : Check permissions for a player given their location and active spell
+-  **/mage debug \<player\> : Toggle debug output for a specific player
+-  **/mage describe \<player\> [spell/data] : Dump information about a player- spell casts, stored data, etc.
+-  **/mage configure \<player\> \<spell/data\> \<value\> : Set player information, change spell casts, etc
+-  **/mage reset \<player\> : Completely reset all stored data for a player
 
 #### The Cast Command
 
@@ -101,7 +110,7 @@ The **/cast** in-game command is very powerful. It lets you cast any
 spell directly, but (more importantly) it lets you use "command line
 parameters" to play around with the configurable spell system. Many
 spells in Magic are based on the same "building block" spell, using
-parameters. And, by tweaking those parameters yourself, you can create
+parameters. By tweaking those parameters yourself, you can create
 some interesting and powerful spells. A server admin can then make them
 "official" spells by adding them to spells.yml, so players can use the
 new spell on their wands.
@@ -119,3 +128,41 @@ is the best way to get a feel for what your options are.
 
 Detailed parameter documentation:
 <https://github.com/elBukkit/MagicPlugin/blob/master/SPELLS.md>
+
+### Debugging Utilities
+
+While working on new spells, you may find a few useful utilities:
+
+#### **/cast**
+
+The cast command can be used to quickly try out different parameters for spells. See above.
+
+#### **/wand override**
+
+The /wand override command can be used to modify the way a specific wand casts a spell. Examples:
+```
+# Make all spells cast by this wand permanent (dangerous!)
+/wand override bypass_undo true
+# Decrease the cooldown on only the blink spell
+/wand override blink.cooldown 0
+# Slow down Magic Missile
+/wand override missile.velocity 5
+```
+
+#### **/mage debug**
+
+This will enable debug output for spells cast by the specified player. A number can be provided to increase level of detail of output.
+```
+# Toggle debug on/off. 
+/mage debug NathanWolf
+# Show a ton of information, may flood your chat
+/mage debug NathanWolf 20
+```
+
+#### **/mage check**
+
+Useful for debugging issues with permissions. If a spell seems randomly uncastable by a player, use this command on them while they are holding a wand with that spell active.
+
+#### **/wand save**
+
+If you have created or modified a wand in-game, you can save it to a configuration file. For instance "/wand save awesome" will save the wand in your hand to a new config file in "plugins/Magic/wands/awesome.yml". The wand will be available to spawn as normal using /wand or /mgive.
