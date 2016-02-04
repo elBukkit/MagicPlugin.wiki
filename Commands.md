@@ -98,11 +98,11 @@ blocking XP given by the /xp command.
 
 The mage command can be used to check or modify specific player informatino.
 
--  **/mage check \<player\> : Check permissions for a player given their location and active spell
--  **/mage debug \<player\> : Toggle debug output for a specific player
--  **/mage describe \<player\> [spell/data] : Dump information about a player- spell casts, stored data, etc.
--  **/mage configure \<player\> \<spell/data\> \<value\> : Set player information, change spell casts, etc
--  **/mage reset \<player\> : Completely reset all stored data for a player
+-  **/mage check \<player\>** : Check permissions for a player given their location and active spell
+-  **/mage debug \<player\>** : Toggle debug output for a specific player
+-  **/mage describe \<player\> [spell/data]** : Dump information about a player- spell casts, stored data, etc.
+-  **/mage configure \<player\> \<spell/data\> \<value\>** : Set player information, change spell casts, etc
+-  **/mage reset \<player\>** : Completely reset all stored data for a player
 
 #### The Cast Command
 
