@@ -6,19 +6,27 @@
 * Magic.wand.craft : Player can craft a wand
 * Magic.wand.enchant : Player can enchant a wand
 * Magic.cast.\<spellname\> : Player can cast a specific spell
-
 _Use negated permissions to remove the ability to cast a spell!_
 
 There are several permissions that ops have by default that will let them bypass restrictions:
 
 * Magic.bypass : The player may bypass most restriction checks.
 * Magic.bypass_build : The player may cast spells that are otherwise build-restricted
+* Magic.bypass_break : The player may cast spells that are otherwise break-restricted
 * Magic.bypass_pvp : The player may cast spells that are otherwise PVP-restricted
 * Magic.bypass_restricted : The player may build with restricted materials
+* Magic.bypass_hidden : The player may see hidden spells in lists and tab-completion
+* Magic.override_bind: : The player may use wands bound to other players
+* Magic.bypass : The player may bypass other permission checks
+* Magic.wand.override_drop : The player may drop undroppable wands and put them in chests
+* Magic.wand.override_locked : The player may reconfigured locked wands
+* Magic.wand.use.protected : Player can use a wand with the "protected" flag set, meaning they are invincible
+* Magic.wand.use.powered : Player can use a wand with the "powered" flag set, meaning they bypass certain restrictions
 
 By default, players have access to no commands. Magic command permissions follow the format "Magic.commands.\<command\>.\<subcommand\>". For example:
 
 * Magic.commands.spells : Player can use /spells
+* Magic.commands.mgive : Player can use /mgive to spawn any item
 * Magic.commands.wand : Player can use /wand sub-commands
 * Magic.commands.wand.create : Player can use /wand to create a wand
 * Magic.commands.wand.wand.<wandname> : Player can use /wand to get a specific wand. All wands are available by default.
