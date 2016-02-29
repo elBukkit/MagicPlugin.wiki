@@ -38,7 +38,26 @@ RP's are available for the example customized configurations as well:
 * Potter: <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-potter-RP.zip>
 * Bending: <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-bending-RP.zip>
 
-If you are using a version of Magic prior to 5, you may need the following RPs instead:
+### Older versions
+Older versions of the resource pack occupy more items:
+
+* Several wand items:
+  * The wooden hoe, the default wand
+  * The golden axe, the master wand
+  * The golden hoe, the Wolf wand
+  * The golden pickaxe, the invisibility cloak
+  * The golden shovel, the broomstick
+  * The golden sword, the Master Sword
+
+* The monster egg blocks (only as they appear in your inventory, not the placed blocks)
+  * The architect wand
+
+If you are using a version of Magic prior to 6 (for 1.8 servers), you may need the following RPs instead:
+* <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-RP-5.zip>
+* <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-potter-RP-5.zip>
+* <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-bending-RP-5.zip>
+
+If you are using a version of Magic prior to 5 (for 1.7 servers), you may need the following RPs instead:
 * <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-RP-4.zip>
 * <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-potter-RP-4.zip>
 * <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-bending-RP-4.zip>
