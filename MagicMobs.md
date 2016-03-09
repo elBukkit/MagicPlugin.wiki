@@ -4,6 +4,8 @@ Magic lets you create custom mobs that you can spawn into the world. There are s
 
 Magic Mobs can have custom equipment, health, names, loot drops and health. They can also randomly cast spells.
 
+Magic mob loot can include magic items and Skill Points.
+
 ## Spawning Via Command
 
 You can spawn a Magic Mob in-game at your target location with the "mmob spawn" command, e.g.
