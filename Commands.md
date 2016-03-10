@@ -74,6 +74,14 @@ blocking XP given by the /xp command.
 -   **/mgive book:all** : Give a "master" spellbook that contains all
     spells, organized by category.
 
+#### The /mmob command
+
+Please see the second on [Magic Mobs](MagicMobs) for mmob command reference!
+
+#### The /mitem command
+
+Please see the second on [Custom Items](CustomItems) for mitem command reference!
+
 #### Utility Commands
 
 -   **/magic load** : Reload config files, update spell configurations.
