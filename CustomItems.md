@@ -12,6 +12,7 @@ The /mitem command lets you manipulate items in-game in several interesting ways
 
 /mitem save <name> [worth] : Save an item to a configuration file for use with /mgive, or in a crafting recipe, shop or anywhere else in Magic. The "worth" value is optional, but can be used to centralize prices for shops.
 
+```
 /mitem name <display name> : Add a custom display name to an item, supports & escape codes for colors.
 
 /mitem add lore <some lore> : Add lore to an item
@@ -27,4 +28,4 @@ The /mitem command lets you manipulate items in-game in several interesting ways
 /mitem worth : Show the configured worth of an item
 /mitem duplicate : Duplicate an item
 /mitem delete <name> : Delete a saved item
-
+```
