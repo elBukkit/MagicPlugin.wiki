@@ -10,9 +10,9 @@ The /mgive command may be used to give yourself any item- wand or vanilla. You c
 
 The /mitem command lets you manipulate items in-game in several interesting ways:
 
+```
 /mitem save <name> [worth] : Save an item to a configuration file for use with /mgive, or in a crafting recipe, shop or anywhere else in Magic. The "worth" value is optional, but can be used to centralize prices for shops.
 
-```
 /mitem name <display name> : Add a custom display name to an item, supports & escape codes for colors.
 
 /mitem add lore <some lore> : Add lore to an item
