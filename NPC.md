@@ -40,6 +40,12 @@ The following spells are intended for NPC use:
 * **wandshop** - A shop to sell a few example wands
 * **tweakshop** - A shop for wand "tweaks", which are free (inventory/chest mode, etc)
 * **colorshop** - A shop for selling custom wand colors and effects
+* **mobshop** - A shop with custom mob spawn eggs
+* **withdrawals** - An exchange shop for currency items
+* **deposits** - An exchange shop for currency items
+* **ledgershop** - A simple shop that sells the Ledger item
+* **lootshop** - A sell shop for mob loot
+* **trinketshop** - A shop with decorative player skulls
 * **upgradeshop** - A shop for selling wand upgrades (hotbar upgrades, anti-hunger)
 * **fillwand** - For rank-based servers, fills a player's wand with all of their spells
 * **addspell** - Can be used to give players a specific spell
