@@ -2,7 +2,9 @@
 
 Once a player has crafted a wand, they can add spells, mana and other abilities to it by spending [Skill Points](SkillPoints) to purchase spells. Spells can be purchased by right-clicking an enchanting table while holding a wand.
 
-Wands "rank up" in a discreet path: Beginner -> Student -> Apprentice -> Master.
+Every wand is on a specific path, and players can only purchase spells at (or below) their current path. Once a player acquires all of the spells in their current path, they will "rank up" to the next path.
+
+Wands follow the following paths by default: Beginner -> Student -> Apprentice -> Master.
 
 See [Enchanting Paths](http://mine.elmakers.com/#enchanting) for more information on the progression paths.
 
@@ -23,3 +25,11 @@ Like Engineer, the Architect rank is locked on the "Absorb" spell. The "architec
 Architects have the ability to absorb materials from the world into their wand, using the Absorb spell. This gives them the ability to build freely with any unrestricted block type (barrier and bedrock are restricted by default, but this is configurable).
 
 Architects may also continue to enchant their wand for more powerful engineering spells like Fill and SuperConvert, that let them build and modify large areas of blocks at once.
+
+## Conduit
+
+The Conduit rank is currently staff-only, though of course that is up to the server admin.
+
+Conduit wands can gain several OP spells and (most importantly) can use engineering and architect spells without needing blocks. This is shown as "Manifestation" in a conduit's wand lore.
+
+Staff wands in the default configs are set at the conduit rank, and also often have invulnerability and are cost and/or cooldown free.
