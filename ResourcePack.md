@@ -1,9 +1,19 @@
 ### The Official Magic Resource Pack
 
-Magic has an official resource pack that adds several items to support magic. I have "claimed" the golden tools, wood hoe and then a few other things that vanilla survival won't notice.
+Magic has an official resource pack that adds several items to support magic. The wooden hoe and golden sword are used for wands.
 
-You can of course custom the resource pack if you want to remove any of these items, but bear in mind you may want to tweak the Magic configuration to match. For instance, the default configuration prevents crafting of any of the gold tools.
+## Disabling the Resource Pack
 
+Magic will provide the resource pack automatically. If you don't want this, add the following to your plugins/Magic/config.yml:
+```
+default_resource_pack: ""
+```
+
+Alternately, just put your own resource pack in server.properties and Magic will leave it alone.
+
+Please keep in mind that if you're not using the resource pack or a customized version thereof, wands will appear as wood hoes, spell icons will not be fully visible and none of the custom sound effects will work.
+
+## Changed Items
 * Several wand items:
   * The wooden hoe, for all wands and hats
   * The golden sword, for the Master Sword, lightsabers and other sword-like items
@@ -51,6 +61,8 @@ These RPs should be identical to the current versions, except that they include 
 You are also welcome to download the zip and modify it as you wish, it
 is provided completely free as in everything. Just unzip, modify, re-zip
 and host somewhere public.
+
+Bear in mind you may want to tweak the Magic configuration to match your changes. For instance, the default configuration prevents crafting of the wooden hoe.
 
 ### Source
 
