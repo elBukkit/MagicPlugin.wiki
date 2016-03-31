@@ -1,4 +1,4 @@
-### The Official Magic Resource Pack
+# The Official Magic Resource Pack
 
 Magic has an official resource pack that adds several items to support magic. The wooden hoe and golden sword are used for wands.
 
@@ -12,6 +12,14 @@ default_resource_pack: ""
 Alternately, just put your own resource pack in server.properties and Magic will leave it alone.
 
 Please keep in mind that if you're not using the resource pack or a customized version thereof, wands will appear as wood hoes, spell icons will not be fully visible and none of the custom sound effects will work.
+
+## Downloading
+
+The current version of the resource pack is subject to change, it's best to look at the default configs:
+
+https://github.com/elBukkit/MagicPlugin/blob/master/src/main/resources/defaults/config.defaults.yml#L258
+
+You can also simply look on your server in plugins/Magic/defaults/config.defaults.yml
 
 ## Changed Items
 * Several wand items:
