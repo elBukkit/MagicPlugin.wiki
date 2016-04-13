@@ -76,11 +76,11 @@ blocking XP given by the /xp command.
 
 #### The /mmob command
 
-Please see the second on [Magic Mobs](MagicMobs) for mmob command reference!
+Please see the section on [Magic Mobs](MagicMobs) for mmob command reference!
 
 #### The /mitem command
 
-Please see the second on [Custom Items](CustomItems) for mitem command reference!
+Please see the section on [Custom Items](CustomItems) for mitem command reference!
 
 #### Utility Commands
 
