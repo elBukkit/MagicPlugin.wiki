@@ -25,7 +25,6 @@ You can also simply look on your server in plugins/Magic/defaults/config.default
 * Several wand items:
   * The wooden hoe, for all wands and hats
   * The golden sword, for the Master Sword, lightsabers and other sword-like items
-* The command block, so [Automata](Automata) look a little more ominous.
 * The player skull item (not the block model, the inventory item) for spell icons
 * Chainmail armor- wizard robes and scarf
 
