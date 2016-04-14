@@ -23,8 +23,8 @@ You can also simply look on your server in plugins/Magic/defaults/config.default
 
 ## Changed Items
 * Several wand items:
-  * The wooden hoe, for all wands and hats
-  * The golden sword, for the Master Sword, lightsabers and other sword-like items
+  * The wooden hoe (unbreakable only), for all wands and hats
+  * The golden sword, (unbreakable only) for the Master Sword, lightsabers and other sword-like items
 * The player skull item (not the block model, the inventory item) for spell icons
 * Chainmail armor- wizard robes and scarf
 
