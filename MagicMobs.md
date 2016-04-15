@@ -25,6 +25,14 @@ You can also spawn mobs from other plugins or via command blocks by providing a 
 
 You may edit the plugins/Magic/mobs.yml file to add Magic Mobs or customize existing ones, just like you would with spells or wands.
 
+## Mob Spawner Blocks
+
+A mob spawner configured to spawn a mob with the same base type and display name as a Magic Mob (e.g. Zombie and "Warlock") will spawn a magic mob instead.
+
+This bypasses WorldGuard and other spawn restrictions, so you can use this to set up tightly controlled dungeons with natural spawning disabled!
+
+See the "spawnershop" spell/shop or the "warlockspawner" item for examples.
+
 ## Natural Spawning
 
 You can use the [Magic Worlds](/elBukkit/MagicWorlds/wiki) plugin to have Magic Mobs spawn naturally in your worlds.
