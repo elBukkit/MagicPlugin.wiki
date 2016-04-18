@@ -27,6 +27,8 @@ You may edit the plugins/Magic/mobs.yml file to add Magic Mobs or customize exis
 
 ## Mob Spawner Blocks
 
+* NOTE: Due to a vanilla feature, you must be opped to place mob spawners.
+
 A mob spawner configured to spawn a mob with the same base type and display name as a Magic Mob (e.g. Zombie and "Warlock") will spawn a magic mob instead.
 
 This bypasses WorldGuard and other spawn restrictions, so you can use this to set up tightly controlled dungeons with natural spawning disabled!
