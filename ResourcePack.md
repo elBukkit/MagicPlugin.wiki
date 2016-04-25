@@ -22,7 +22,7 @@ Please keep in mind that if you're not using the resource pack or a customized v
 
 The current version of the resource pack is subject to change, it's best to look at the default configs:
 
-https://github.com/elBukkit/MagicPlugin/blob/master/src/main/resources/defaults/defaults/rp.yml
+https://github.com/elBukkit/MagicPlugin/blob/master/src/main/resources/defaults/config/rp.yml
 
 You can also simply look on your server in plugins/Magic/defaults/config.defaults.yml
 
