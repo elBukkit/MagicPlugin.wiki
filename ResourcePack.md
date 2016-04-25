@@ -9,9 +9,14 @@ Magic will provide the resource pack automatically. If you don't want this, add 
 default_resource_pack: ""
 ```
 
+Spell icons are in the resource pack as of Magic 6.1, so if you disable the RP you may also want to turn back on the player-skull based icons (these are no longer updated!)
+```
+url_icons_enabled: true
+```
+
 Alternately, just put your own resource pack in server.properties and Magic will leave it alone.
 
-Please keep in mind that if you're not using the resource pack or a customized version thereof, wands will appear as wood hoes, spell icons will not be fully visible and none of the custom sound effects will work.
+Please keep in mind that if you're not using the resource pack or a customized version thereof, wands will appear as wood hoes, spell icons will not be visible and none of the custom sound effects will work. You are free to merge these aspects of the Magic RP into your own!
 
 ## Downloading
 
