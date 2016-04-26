@@ -6,7 +6,7 @@ Taking a skull from a webpage like this: http://minecraft-heads.com/database/tag
 
 If you copy the command from that website, it should look like this:
 ```
-/give @p skull 1 3 {display:{Name:"Crown"},SkullOwner:{Id:"268cc796-50d5-63ff-7629-69d832b16ae7",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDU1ODdkYTdmZTczMzZlOGFiOWY3OTFlYTVlMmNmYzhhODI3Y2E5NTk1NjdlYjlkNTNhNjQ3YmFiZjk0OGQ1In19fQ=="}]}}}
+/give @p skull 1 3 {display:{Name:"Salad"},SkullOwner:{Id:"ca21f44a-ab17-43f1-a5e9-f3238e696490",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWZlOTJlMTFhNjdiNTY5MzU0NDZhMjE0Y2FhMzcyM2QyOWU2ZGI1NmM1NWZhOGQ0MzE3OWE4YTMxNzZjNmMxIn19fQ=="}]}}}
 ```
 
 Paste this in your text editor of choice (TextEdit/Notepad/Emacs/etc):
