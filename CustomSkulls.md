@@ -23,7 +23,7 @@ Paste that string of random characters into a written book. In most cases it sho
 
 ![In Book](http://i.imgur.com/sjLGdpI.png)
 
-Optionally, you can put name/lore on the second page of the book:
+Optionally, you can put name/lore on the second page of the book. &-escape codes can be used for colors. This information isn't copied from the pasted command, there isn't enough room on the book:
 
 ![Name/Lore](http://i.imgur.com/H9zqLdr.png)
 
