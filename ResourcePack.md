@@ -80,3 +80,11 @@ Bear in mind you may want to tweak the Magic configuration to match your changes
 The resource pack source and assets are available here:
 
 <https://github.com/elBukkit/MagicPlugin/tree/master/src/resource-pack>
+
+### Alternative RPs
+
+I made a "painterly" RP before realizing the free/open icons I found were already used in another popular Minecraft client mod. So I decided not to make these the defaults, but you can still use them.
+
+Just put "example: painterly" in your config.yml to turn them on, or use the RP directly:
+
+https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-painterly-RP-6-1.zip
