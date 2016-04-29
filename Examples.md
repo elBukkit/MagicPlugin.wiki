@@ -21,6 +21,7 @@ This will activate the "potter" example configs, turning Magic into a Harry Pott
 ## Built-in Examples
 | Example       | Description   | % Completion  |  Resource Pack |
 | ------------- |:-------------:| -------------:|---------------:|
+| painterly        | Painterly Icons | 100%          | [painterly.zip](https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-painterly-RP-6-1.zip) |
 | potter        | Harry Potter  | 100%          | [potter.zip](https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-potter-RP-5.zip) |
 | bending       | Avatar        |   10%         | [bending.zip](https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-bending-RP-5.zip) |
 | stars         | Star Wars     |   10%         | [stars.zip](https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-stars-RP-5.zip) |
