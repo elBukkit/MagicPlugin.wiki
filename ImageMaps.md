@@ -17,7 +17,7 @@ If you were wondering "this can't possibly support animated GIFs, can it?" Well,
 
 **Disclaimer**: I would not recommend using these very much, if at all! The bandwidth cost may be very high. It is effectively 16k x number of players viewing per animation frame time. Minecraft does not cache or compress these in any way, they are sent from the server to the client .. you have been warned!
 
-[![Magic GIF](http://img.youtube.com/vi/6SgD163Xrcs/0.jpg)](http://www.youtube.com/watch?v= 6SgD163Xrcs)]
+[![Magic GIF](http://img.youtube.com/vi/6SgD163Xrcs/0.jpg)](http://www.youtube.com/watch?v=6SgD163Xrcs)]
 
 ## The Camera Spell
 
