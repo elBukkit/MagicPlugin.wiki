@@ -55,3 +55,5 @@ In-game you would use
 To tag the region you want these spawn rules to apply in.
 
 This can be combined with vanilla spawners to add Magic Mob spawners to specific areas. See http://minecraft.tools/en/spawn.php for a good spawner creation tool.
+
+[User-Submitted Mobs](MagicMobs-Custom)
