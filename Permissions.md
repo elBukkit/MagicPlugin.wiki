@@ -33,6 +33,8 @@ By default, players have access to no commands. Magic command permissions follow
 * Magic.commands.wand.add : Player can use /wand add
 * Magic.commands.wand.add.spell.<spellname> : Player may add a specific spell to a wand. All spells are allowed by default.
 * Magic.commands.wand.add.material : Player may add a material to a wand. True by default.
+* Magic.commands.wand.bind : Player can bind a wand to themselves
+* Magic.commands.wand.unbind : Player can unbind a wand
 * Magic.commands.wand.remove : Player can use /wand remove
 * Magic.commands.wand.name : Player can use /wand name
 * Magic.commands.wand.list : Player can use /wand list
