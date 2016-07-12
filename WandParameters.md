@@ -26,9 +26,9 @@ parent node.
 |---------------------------|--------------|------------------------
 | active_spell				| spell name   | The currently active spell
 | active_material			| material     | The currently active material brush
-| xp						| integer      | Current stored xp (Mana)
-| xp_regeneration			| integer      | XP (Mana) regeneration per second
-| xp_max					| integer      | Maximum XP (mana)
+| mana						| integer      | Current stored mana
+| mana_regeneration			| integer      | Mana regeneration per second
+| mana_max					| integer      | Maximum Mana
 | bound						| TODO         | 
 | uses						| TODO         | 
 | upgrade					| TODO         | 
