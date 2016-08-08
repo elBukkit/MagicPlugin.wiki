@@ -8,11 +8,7 @@ Overview
 --------
 
 Magic is a plugin that adds powerful magic wands and items to your
-server. With over 100 spells (plus 100 more HP spells!), a variety of
-wand templates, and complete customization, you can use Magic to craft a
-unique experience for your server.
-
-Spells in Magic revolve around unique wand items. Players do not "know"
+s do not "know"
 spells, they find, buy, or craft wands that do. Wands may be bound to a
 specific player (meaning no other player may use them), and a wand may
 be set to stay with the player if they die. In this way, the spells are
