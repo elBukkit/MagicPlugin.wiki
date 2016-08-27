@@ -7,6 +7,7 @@
 * **pottercraft.nitrous.it** : A Harry Potter themed server using the builtin potter configs
 * **swegrepublic.ml** : Sweg Republic is a Factions/PVP server where you start with a Student wand
 * **play.pixelmine.org** : A Russian Minecraft network. Magic plugin translated in Russian. Only latest version of Minecraft, you can join from the unofficial client.
+* **zapp.su** : A Russian Minecraft network. Magic plugin translated in Russian. Only latest version of Minecraft, you can join from the unofficial client.
 
 ## Possibly Inactive
 
