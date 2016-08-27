@@ -7,7 +7,6 @@
 Overview
 --------
 
-Гаст петух
 
 Magic is a plugin that adds powerful magic wands and items to your
 s do not "know"
