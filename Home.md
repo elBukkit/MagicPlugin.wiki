@@ -64,6 +64,13 @@ Pack](https://lh5.googleusercontent.com/-zeuRligCEy0/U1qJI9dZc7I/AAAAAAAAATM/NIz
 [![Build
 Server](https://lh4.googleusercontent.com/-I4ICQZRhc_4/U1GowGewmjI/AAAAAAAAAMI/HEIiWXX7e38/w150-h47-no/BuildServer.png)](http://jenkins.elmakers.com)[![JIRA](https://lh3.googleusercontent.com/-AQi3Haczs60/U1GoygcD3uI/AAAAAAAAANE/VtmDPwrZS2c/w150-h47-no/Issues.png)](/elBukkit/MagicPlugin/issues)[![Scripting](https://lh4.googleusercontent.com/-wPNKFik7Lks/U1qJJL7vlgI/AAAAAAAAATI/g_7HunktKrA/w150-h47-no/Scripting.png)](Scripting)[![Admins](https://lh6.googleusercontent.com/-4W0I9E3JEWs/U1GoveWVf5I/AAAAAAAAAME/ZbL5vR-WAU8/w150-h47-no/Admins.png)](Admins)
 
+### Version Compatibility
+* **1.9.1 and up: Latest Version**
+* **1.9**: Magic 6.0.4
+* **1.8.8 - 1.8.9**: Magic 5.5.6
+* **1.8.1 - 1.8.8**: Magic 5.3.3
+* **1.7.9 and older**: Check [DevBukkit](http://dev.bukkit.org/bukkit-plugins/magic/)
+
 ### Downloads
 
 Magic can be downloaded from a few different places, but it is all the same build. Magic will work on CraftBukkit or Spigot 1.7 or 1.8.
@@ -71,8 +78,6 @@ Magic can be downloaded from a few different places, but it is all the same buil
 * [SpigotMC](http://www.spigotmc.org/resources/magic.1056/) : Magic's home on SpigotMC
 * [DevBukkit](http://dev.bukkit.org/bukkit-plugins/magic/) : Magic's home on devbukkit. Builds of Magic for older versions of Craftbukkit can be found here.
 * [elMakers CI](http://jenkins.elmakers.com/job/MagicPlugin/) : Current dev builds of Magic can be found here. Use at your own risk! (I try to make sure it's stable)
-
-
 
 ### Bugs, Features, Issues
 
