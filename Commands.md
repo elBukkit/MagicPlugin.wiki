@@ -17,8 +17,8 @@ The default permissions give several commands to ops. Try using tab-completion (
     properties (see below)
 -   **/wand upgrade \<property\> \<value\>** : Configure wand
     properties, but never lower any values (see below)
--   **/wand override \<parameter\> \<value\> : Change the way a wand casts a spell
--   **/wand save \<name\> : Save a wand to a new configuration template
+-   **/wand override \<parameter\> \<value\>** : Change the way a wand casts a spell
+-   **/wand save \<name\>** : Save a wand to a new configuration template
 -   **/wand combine \<wand\>** : Add a wand template to an existing wand
     (upgrade it)
 -   **/wand add material \<material\>** : Add a new material to the
