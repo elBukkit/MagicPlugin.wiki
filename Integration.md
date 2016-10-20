@@ -158,6 +158,8 @@ The "hereos" wand (/wand heroes) will automatically fill with available skills, 
 
 In order to get icons for your skills, you will need to edit your skills.yml. Put an "icon: blaze_rod" line in to use an item for an icon, or "icon-url: http://some_skin_url" to use a custom player head icon.
 
+You may also want the [old skull icon model for your resource pack](https://github.com/elBukkit/MagicPlugin/blob/93e205d667f042b40f48eafe17ad4296e0d962ae/src/resource-pack/survival/assets/minecraft/models/item/skull_char.json).
+
 ### EffectLib Integration
 
 EffectLib is integrated into Magic for special effects for its spells. See
