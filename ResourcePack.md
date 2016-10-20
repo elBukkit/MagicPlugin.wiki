@@ -14,6 +14,8 @@ Spell icons are in the resource pack as of Magic 6.1, so if you disable the RP y
 url_icons_enabled: true
 ```
 
+And if you're turning back on the player skull icons, you may need the [old player skull icon model for your resource pack](https://github.com/elBukkit/MagicPlugin/blob/93e205d667f042b40f48eafe17ad4296e0d962ae/src/resource-pack/survival/assets/minecraft/models/item/skull_char.json).
+
 Alternately, just put your own resource pack in server.properties and Magic will leave it alone.
 
 Please keep in mind that if you're not using the resource pack or a customized version thereof, wands will appear as wood hoes, spell icons will not be visible and none of the custom sound effects will work. You are free to merge these aspects of the Magic RP into your own!
