@@ -2,7 +2,7 @@
 
 * **mine.elmakers.com** : [elMakers](http://mine.elmakers.com) : The official Magic survival server. Come here to play an evolving Survival experience with heavy Magic and RPG elements.
 * **play.potterworldmc.com** : [Potterworld](http://potterworldmc.com/) : A complete overhaul of Magic (by me) for a Harry Potter server. Wands, brooms, magic items, and more! This server has a custom texture pack with custom spell and wand icons.
-* **play.kubos.ga** : Kubos
+* **play.kubos.ga** : Kubos : Kubos is a server that incorporates new amazing plugins like magic! They have armour stand vehicles and also a unique play style where PVP is only enabled at night!
 * **play.mcmedievallords.com** : Medieval Lords, a Towny/PVP server with Magic
 * **mc.flamesurvival.com** : RPG server running magic, marriage, movecraft, GreifPrevention. Use /rpg when joining!
 * **pottercraft.nitrous.it** : A Harry Potter themed server using the builtin potter configs
