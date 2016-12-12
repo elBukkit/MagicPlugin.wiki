@@ -71,7 +71,7 @@ battle:
 ```
 
 Reference
-[crafting defaults](https://raw.github.com/elBukkit/MagicPlugin/master/Magic/src/main/resources/defaults/crafting/) to see all of the recipes that are included by default.
+[crafting defaults](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults/crafting) to see all of the recipes that are included by default.
 
 ### Customizing Spells
 
@@ -82,7 +82,7 @@ remove or create your own spells, edit the "spells.yml" template file
 that Magic generates, or replace it with your own.
 
 Take a look at the
-[spell defaults](https://raw.github.com/elBukkit/MagicPlugin/master/Magic/src/main/resources/defaults/spells/) that Magic generates at first run. It contains a list of spells,
+[spell defaults](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults/spells) that Magic generates at first run. It contains a list of spells,
 that players can use in-game, configured from building-block spells.
 
 The default configuration files have detailed instructions on use, as
