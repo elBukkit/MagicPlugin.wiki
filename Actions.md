@@ -10,11 +10,11 @@ This means that any spell has the potential to get "batched" for delayed process
 
 ## Create your own spells
 
-The action system lets you build your own spells for some really cool custom behavior! Take a look through the [default spells file](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/spells.defaults.yml) to get a feel for what's possible. In particular, there are a few spells (laser, singularity, magichat) that are documented pretty well, I'm hoping to do better with that in the future.
+The action system lets you build your own spells for some really cool custom behavior! Take a look through the [default spell configurations](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/spells/) to get a feel for what's possible. In particular, there are a few spells (laser, singularity, magichat) that are documented pretty well, I'm hoping to do better with that in the future.
 
 ### Built in Actions
 
-I will attempt to maintain a list here of all the built in actions and how to use them. All builtin spell actions can be found in [the source code](https://github.com/elBukkit/MagicPlugin/tree/master/src/Magic/main/java/com/elmakers/mine/bukkit/action/builtin), in case I miss any here. Note that "Action" part at the end of the class name can be omitted.
+I will attempt to maintain a list here of all the built in actions and how to use them. All builtin spell actions can be found in [the source code](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/java/com/elmakers/mine/bukkit/action/builtin), in case I miss any here. Note that "Action" part at the end of the class name can be omitted.
 
 I will also try to add available parameters here, for now you can get a feeling for what's possible by looking in the defaults, or by using /cast with the in-game tab completion.
 
