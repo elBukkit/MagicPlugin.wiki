@@ -58,4 +58,4 @@ And also the following admin-oriented commands:
 * Magic.commands.magic.load : Reload spells.yml, wands.yml, config.yml and messages.yml. (And the defaults)
 * Magic.commands.magic.[save|clean|search|list| .. etc] : All commands follow the same pnode format.
 
-This list may not be complete, check [plugin.yml](https://github.com/elBukkit/MagicPlugin/blob/master/src/main/resources/plugin.yml) for a full list of permissions
+This list may not be complete, check [plugin.yml](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/plugin.yml) for a full list of permissions
