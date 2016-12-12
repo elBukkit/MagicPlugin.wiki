@@ -1,8 +1,8 @@
 # Custom Icons
 
-Magic supports "custom icons" by way of using 1.8 player skulls.
+Magic supports "custom icons" by way of using 1.8 player skulls. (NOTE: This is no longer true, recent version of Magic use RP items instead of player skulls, but this information may still be useful)
 
-In order for these to work properly, you must be using the Magic resource pack, or at least [this specific part of it](https://github.com/elBukkit/MagicPlugin/blob/master/src/resource-pack/survival/assets/minecraft/models/item/skull_char.json).
+In order for these to work properly, you must be using the Magic resource pack, or at least [this specific part of it](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/resource-pack/potter/assets/minecraft/models/item/skull_char.json).
 
 This changes skull items when held in an inventory from this:
 
@@ -84,7 +84,7 @@ Click "DECODE" and you should see something like this (that's right- inside the 
 
 As part of the de-iconing of Minecraft 1.8.4, I wrote some scripts to mass-update all the icons in Magic. If you have some PHP experience and are feeling adventurous, you can check out the scripts I used here:
 
-https://github.com/elBukkit/MagicPlugin/tree/master/src/resource-pack/common/source
+https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/resource-pack/common/source
 
 Steps to use these scripts:
 
