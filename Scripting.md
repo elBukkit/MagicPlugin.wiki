@@ -10,7 +10,7 @@ You can also make automated machines that cast spells, this is the basis of Magi
 
 For detailed information on spell configuration, see here:
 
-<https://github.com/elBukkit/MagicPlugin/blob/master/SPELLS.md>
+[[SpellParameters]]
 
 ## Wand Progression
 
@@ -18,7 +18,7 @@ The /wandp command can be used in command blocks or via other plugins as well. T
 
 For detailed information on upgrading, creating or modifying wands, see here:
 
-Mhttps://github.com/elBukkit/MagicPlugin/blob/master/WANDS.md>
+[[WandParameters]]
 
 ## Image Maps
 
