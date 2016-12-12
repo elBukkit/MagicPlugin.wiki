@@ -17,7 +17,7 @@ Automata are made up of three components:
     always a variant of AnimateSpell.
 -   **The heart** : A redstone block, their power source.
 -   **The brain** : A command block (looks like HAL with the Magic
-    [Resource Pack](Resource%20Pack)), responsible for casting their
+    [Resource Pack](ResourcePack)), responsible for casting their
     "soul" spell.
 
 The heart powers the brain, the two will always be found next to each
@@ -160,4 +160,4 @@ Customizing
 For updated Automata information, including configuring your own, see
 here:
 
-<https://github.com/elBukkit/MagicPlugin/blob/master/AUTOMATA.md>
+<https://github.com/elBukkit/MagicPlugin/blob/master/Magic/AUTOMATA.md>
