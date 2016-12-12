@@ -81,7 +81,7 @@ Bear in mind you may want to tweak the Magic configuration to match your changes
 
 The resource pack source and assets are available here:
 
-<https://github.com/elBukkit/MagicPlugin/tree/master/src/resource-pack>
+<https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/resource-pack>
 
 ### Alternative RPs
 
