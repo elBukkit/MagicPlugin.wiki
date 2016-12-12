@@ -8,7 +8,7 @@ The source for this PHP-based website:
 
 Can be found here:
 
-[https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/web](MagicPlugin web src)
+[MagicPlugin web source](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/web)
 
 You can clone it directly from the repository. You will need to modify config.inc.php, but the rest of the files can be left alone.
 
