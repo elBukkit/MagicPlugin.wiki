@@ -56,9 +56,9 @@ section, if you'd share it!
 
 ## Simple Customizations
 
-See the default [config.yml](https://github.com/elBukkit/MagicPlugin/blob/master/src/main/resources/config.yml) file for some examples of things admins commonly want to change. The [config.defaults.yml](https://github.com/elBukkit/MagicPlugin/blob/master/src/main/resources/defaults/config.defaults.yml) file lists all of the default settings, with explanations of each.
+See the default [config.yml](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/config.yml) file for some examples of things admins commonly want to change. The [config defaults](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/config/) list all of the default settings, with explanations of each.
 
-There is also an example [spells.yml](https://github.com/elBukkit/MagicPlugin/blob/master/src/examples/customized/spells.yml) file were you can look at some of the common simple spell customizations you can make.
+There is also an example [spells.yml](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/examples/customized/spells.yml) file were you can look at some of the common simple spell customizations you can make.
 
 ### Customizing Crafting Recipes
 
@@ -71,7 +71,7 @@ battle:
 ```
 
 Reference
-[crafting.defaults.yml](https://raw.github.com/elBukkit/MagicPlugin/master/src/main/resources/defaults/crafting.defaults.yml) to see all of the recipes that are included by default.
+[crafting defaults](https://raw.github.com/elBukkit/MagicPlugin/master/Magic/src/main/resources/defaults/crafting/) to see all of the recipes that are included by default.
 
 ### Customizing Spells
 
@@ -82,8 +82,7 @@ remove or create your own spells, edit the "spells.yml" template file
 that Magic generates, or replace it with your own.
 
 Take a look at the
-[spells.defaults.yml](https://raw.github.com/elBukkit/MagicPlugin/master/src/main/resources/defaults/spells.defaults.yml)
-file that Magic generates at first run. It contains a list of spells,
+[spell defaults](https://raw.github.com/elBukkit/MagicPlugin/master/Magic/src/main/resources/defaults/spells/) that Magic generates at first run. It contains a list of spells,
 that players can use in-game, configured from building-block spells.
 
 The default configuration files have detailed instructions on use, as
@@ -103,7 +102,7 @@ All spells have a few common properties that you might want to tweak:
 
 Detailed documentation:
 
-<https://github.com/elBukkit/MagicPlugin/blob/master/SPELLS.md>
+[[SpellParameters]]
 
 ### Action System
 
