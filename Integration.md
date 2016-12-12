@@ -46,14 +46,6 @@ be turned off in config.yml:
 
 <!-- -->
 
--   [dtlTraders](http://dev.bukkit.org/bukkit-plugins/dtltraders/pages/dtl-traders-guide/)
-    : Magic will allow selling or buying wands, spells, brushes and
-    upgrades from a
-    [Citizens](http://dev.bukkit.org/bukkit-plugins/citizens/) NPC via
-    dtlTraders (v3.1.0 and higher!).
-
-<!-- -->
-
 -   [Citizens](http://dev.bukkit.org/bukkit-plugins/citizens/) : Magic provides a [Magic NPC](NPC) trait for making NPCs that cast spells, as well as several built-in shops and other mechanics. Magic
     spells will ignore NPC's unless directed otherwise (e.g. the Camera
     spell).
@@ -221,14 +213,6 @@ will hunt them. Magical MythicMobs can add a lot of depth to your
 server, and provide a scaleable way to add "boss mobs" and other
 challenges for your powerful Mages.
 
-### dtlTraders Integration
-
-The dtlTraders integration requires no setup. You may add wands, spells,
-or other magic items to a trader's Buy or Sell inventory, and it should
-work as expected.
-
-![dtlTrader](https://lh3.googleusercontent.com/-I6LQreCkXt4/UyDBPZM99lI/AAAAAAAAAGc/GWcZZU1g2XU/w571-h325-no/Screen+Shot+2014-03-12+at+1.18.27+PM.png)
-
 Plugins Known to Have Issues With Magic
 ---------------------------------------
 
@@ -243,3 +227,14 @@ As of the most recent Spigot build, this is no longer an issue for wands and mag
 
 - Shopkeepers
 - StarterKit
+
+-   [dtlTraders](http://dev.bukkit.org/bukkit-plugins/dtltraders/pages/dtl-traders-guide/)
+    : Magic is no longer compatible with dtlTraders. dtlTraders will actually destroy custom item data, including wand data.
+
+### (Outdated) dtlTraders Integration
+
+The dtlTraders integration requires no setup. You may add wands, spells,
+or other magic items to a trader's Buy or Sell inventory, and it should
+work as expected.
+
+![dtlTrader](https://lh3.googleusercontent.com/-I6LQreCkXt4/UyDBPZM99lI/AAAAAAAAAGc/GWcZZU1g2XU/w571-h325-no/Screen+Shot+2014-03-12+at+1.18.27+PM.png)
