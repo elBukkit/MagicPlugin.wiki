@@ -9,7 +9,7 @@ See: https://raw.githubusercontent.com/Bukkit/Bukkit/master/src/main/java/org/bu
 * materials : A name of a material list from materials.yml (or materials.defaults.yml)
 * target type : One of "block", "self", "other" or "any" - who is valid for targeting. Some spells only work with blocks or entities, 
 but most should try to do something reasonable for either target type.
-See https://raw.githubusercontent.com/elBukkit/MagicPlugin/master/Magic/src/main/java/com/elmakers/mine/bukkit/plugins/magic/TargetType.java
+See https://github.com/elBukkit/MagicPlugin/blob/master/MagicAPI/src/main/java/com/elmakers/mine/bukkit/api/spell/TargetType.java
 * entity type : Taken from Bukkit's EntityType enum
 See https://raw.githubusercontent.com/Bukkit/Bukkit/master/src/main/java/org/bukkit/entity/EntityType.java
 * block coords : Can use "~" for relative coords, e.g. "px ~-10 py ~0 pz ~0". There is always a corresponding "world", e.g. "pworld"
