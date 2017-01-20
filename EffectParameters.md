@@ -59,6 +59,6 @@ enum reference:
 
 * Sound: https://raw.githubusercontent.com/Bukkit/Bukkit/master/src/main/java/org/bukkit/Sound.java
 * Effect: https://raw.githubusercontent.com/Bukkit/Bukkit/master/src/main/java/org/bukkit/Effect.java
-* ParticleType: https://raw.githubusercontent.com/elBukkit/MagicAPI/master/src/main/java/com/elmakers/mine/bukkit/api/effect/ParticleType.java
+* ParticleType: https://github.com/Slikey/EffectLib/blob/master/src/main/java/de/slikey/effectlib/util/ParticleEffect.java#L44
 * FireworkEffect: https://raw.githubusercontent.com/Bukkit/Bukkit/master/src/main/java/org/bukkit/FireworkEffect.java
 * EffectLib Classes: http://dev.bukkit.org/bukkit-plugins/effectlib/
