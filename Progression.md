@@ -16,6 +16,8 @@ If a server chooses to allow it, a player may progress to "Engineer" by obtainin
 
 Engineering magic is powerful, permanent magic. Engineers are able to build with magic, and make permanent changes to the world. Engineers may use the "Rollback" spell to undo any accidental engineering magic.
 
+See [Engineering Magic](Engineering) for more information.
+
 Once a player reaches engineer, they can continue to enchant their wand as normal until they have maxed out the engineering path.
 
 ## Architects
