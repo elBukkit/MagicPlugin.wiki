@@ -54,6 +54,24 @@ If you only wish to localize Magic, you can modify messages.yml and
 leave the rest alone. I'd love to add your localization to my resources
 section, if you'd share it!
 
+## Plugin Folder Layout
+
+There will be several files and folders created in plugins/Magic on first run.
+
+* **defaults**: where Magic writes out the default configs in case you want to look them over. 
+* **data**: where data is stored, such as player data.
+
+The rest of the folders correspond to your configs. You can make customizations in any of the YML files in plugins/Magic, or in individual files placed in folders.
+
+* **crafting**: Custom crafting recipes
+* **enchanting**: Progression paths (used to be custom enchanting, not really anymore)
+* **items**: Custom non-wand vanilla items
+* **materials**: Customize how Magic interacts with different block and item types
+* **messages**: In-game text
+* **mobs**: Custom mobs, including ones that cast spells
+* **spells**: Spells, shops, anything Magic would use as an action script
+* **wands**: Custom magic items that can cast spells or have other abilities
+
 ## Simple Customizations
 
 See the default [config.yml](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/config.yml) file for some examples of things admins commonly want to change. The [config defaults](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/config/) list all of the default settings, with explanations of each.
