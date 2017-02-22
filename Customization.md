@@ -80,7 +80,7 @@ There is also an example [spells.yml](https://github.com/elBukkit/MagicPlugin/bl
 
 ### Customizing Crafting Recipes
 
-You can edit crafting.yml to modify, remove or add crafting recipes.
+You can edit crafting.yml to modify, remove or add crafting recipes. Do not edit crafting.defaults.yml, it is only there for reference and your changes will be overwritten.
 
 To disable a builtin recipe, add some lines like this to the file:
 ```
@@ -98,6 +98,8 @@ experience on their servers. It will create a default configuration
 (spells.defaults.yml) with a variety of spells. If you want to add,
 remove or create your own spells, edit the "spells.yml" template file
 that Magic generates, or replace it with your own.
+
+**Do not** edit spells.defaults.yml, it is only there for reference and your changes will be overwritten.
 
 Take a look at the
 [spell defaults](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults/spells) that Magic generates at first run. It contains a list of spells,
