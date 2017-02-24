@@ -67,6 +67,7 @@ These commands can be used to modify wand items
 * Magic.commands.wand.bind : Player can bind a wand to themselves
 * Magic.commands.wand.unbind : Player can unbind a wand
 * Magic.commands.wand.remove : Player can use /wand remove to remove spells and brushes from a wand
+* Magic.commands.wand.create : Player can use /wand create to change an item into an empty wand
 * Magic.commands.wand.destroy : Player can use /wand destroy to turn a wand into a normal item
 * Magic.commands.wand.delete : Player can use /wand delete to delete a saved wand template
 * Magic.commands.wand.enchant : Player can use /wand enchant to upgrade a wand randomly
@@ -76,7 +77,6 @@ These commands can be used to modify wand items
 * Magic.commands.wand.fill : Player can use /wand fill to add all available spells to a wand
 * Magic.commands.wand.configure : Player can use /wand configure to change wand properties
 * Magic.commands.wand.upgrade : Player can use /wand upgrade to upgrade wand properties
-* Magic.commands.wand.create : Player can use /wand create to change an item into an empty wand
 * Magic.commands.wand.duplicate : Player can use /wand duplicate to create a copy of a wand
 * Magic.commands.wand.organize : Player can use /wand organize to reorganize their spell inventory
 * Magic.commands.wand.restore : Player can use /wand restore to retrieve missing bound wands
