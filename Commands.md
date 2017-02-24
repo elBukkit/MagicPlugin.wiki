@@ -2,12 +2,15 @@
 
 The default permissions give several commands to ops. Try using tab-completion (e.g. /mgive <tab>) for in-game help.
 
+See [The page on permissions](Permissions) for detailed permission information.
+
 #### Wand Commands
 
 -   **/wand** : Create a new, empty wand.
 -   **/wand \<name\>** : Create a new wand from one of the preset wands
     defined in wands.yml
 -   **/wand list** : List available wand templates from wands.yml
+-   **/wand enchant \[#levels\]** : Randomly add spells and properties to a wand
 -   **/wand add \<spell\>** : Add a new spell to the currently held
     wand.
 -   **/wand fill** : Fill a wand with all known (permissible) spells.
@@ -31,11 +34,9 @@ The default permissions give several commands to ops. Try using tab-completion (
     with "configure"
 -   **/wand unlock** : Unlock a locked wand to make it editable. ("/wand
     configure locked "true to lock)
--   **/wand enchant** : Create a wand out of the item you are holding
--   **/wand unenchant** : Unenchant (**destroy**) the wand you are
+-   **/wand create** : Create a wand out of the item you are holding
+-   **/wand destroy** : Unenchant (**destroy**) the wand you are
     holding.
--   **/wand enchant \<xp levels\> : Add a number of XP levels to a wand,
-    as if via enchanting - does not actually cost XP.**
 -   **/wand enchant xp : Add all of your XP levels (consuming the
     XP) to your wand. Can be used in command blocks for a leveling
     system.**
