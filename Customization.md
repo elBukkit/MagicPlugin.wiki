@@ -101,6 +101,13 @@ that Magic generates, or replace it with your own.
 
 **Do not** edit spells.defaults.yml, it is only there for reference and your changes will be overwritten.
 
+Similar to spell customization, disabling a spell is simple. Add this to spells.yml to disable the blast spell:
+
+```
+blast:
+  enabled: false
+```
+
 Take a look at the
 [spell defaults](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults/spells) that Magic generates at first run. It contains a list of spells,
 that players can use in-game, configured from building-block spells.
