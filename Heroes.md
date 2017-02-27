@@ -71,7 +71,7 @@ There is a Magic skill pack available here:
 
 https://s3-us-west-2.amazonaws.com/elmakers/Magic/MagicHeroesSkills.zip
 
-You may add any of these skills to your Heroes skill folder as normal, they will pass through to Magic spells.
+You may add any of these skills to your Heroes skills folder as normal, they will pass through to Magic spells.
 
 Note that on first run the names and icons may not appear correctly, if you restart your server they will show up properly.
 
