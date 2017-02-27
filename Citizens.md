@@ -1,4 +1,4 @@
-### Citizens Integration
+# Citizens Integration
 
 Magic adds a "magic" Citizens trait- do "/trait magic". Then use the "/mtrait" command to configure your NPC's magical abilities.
 
