@@ -28,7 +28,9 @@ example: heroes
 
 You can see what configuration this changes here: https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/heroes/config.yml
 
-This will enable cool down timers on hotbar skills, and add crafting recipes for the Heroes wand and Skill Book.
+This will enable cool down timers on hotbar skills, turn off SP and spell upgrades, and enable the "flatskulls" resource pack (unless you have a different RP selected), which will make the skill icons look flat instead of cubed.
+
+This config also add crafting recipes for the Heroes wand and Skill Book.
 
 You can view the crafting recipes here:
 https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/heroes/crafting.yml
@@ -43,8 +45,6 @@ heroes:
 ![Crafting Skill Book](http://i.imgur.com/RncBXJP.png)
 
 ![Crafting Wand](http://i.imgur.com/A5nkI6c.png)
-
-It will also enable the "flatskulls" resource pack (unless you have a different RP selected), which will make the skill icons look flat instead of cubed.
 
 ## Skill Configs
 
