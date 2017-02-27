@@ -36,6 +36,8 @@ You can also add a "icon-disabled" or "icon-disabled-url" for an icon to display
 
 A "name" property in a skill can also be added to give a skill a nicer name for the skill item title.
 
+A "tier" property can be added to use levelled-up versions of spells.
+
 ## Resource Pack
 
 If you use your own RP, you may want to get the [flat skull icon model for your resource pack](https://github.com/elBukkit/MagicPlugin/blob/93e205d667f042b40f48eafe17ad4296e0d962ae/src/resource-pack/survival/assets/minecraft/models/item/skull_char.json).
