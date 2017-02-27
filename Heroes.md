@@ -56,8 +56,6 @@ https://github.com/elBukkit/MagicHeroes/blob/master/heroes-classes/wizard.yml
 
 Magic skills with automatically configure a display name as well as icons. Available spell parameters will appear in skills.yml for customization.
 
-For spells that are upgradeable, a "tier" property is available in skill and class configuration to choose one of the upgraded levels to use.
-
 ## Custom Magic Skills
 
 It is unfortunately a little difficult to make Heroes skills out of your custom Magic spells but it is possible. You will need a few dev tools, though, most of which are provided by BuildTools:
