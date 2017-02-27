@@ -99,5 +99,5 @@ It is unfortunately a little difficult to make Heroes skills out of your custom 
 * git (optional)
 
 1. Clone or download the MagicHeroes project: https://github.com/elBukkit/MagicHeroes
-1. Run "php generate.php <path to your spells.yml file>
+1. Run "php generate.php [path to your spells.yml file]"
 1. Collect your skills jars from the target folder
