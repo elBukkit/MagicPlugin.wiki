@@ -10,7 +10,7 @@ Once you have a skill in your hotbar, use the 1-9 inventory buttons to use it.
 
 ![Skills Hotbar](http://i.imgur.com/2LKKBfK.png)
 
-If enabled (Example Configs section) the hotbar icons will show cooldown and mana cost timers, and indicate when they are unavailable for use.
+If enabled (see Example Configs section) the hotbar icons will show cooldown and mana cost timers, and indicate when they are unavailable for use.
 
 You can also use the skill book (/mgive skillbook) to access the skill selector menu.
 
