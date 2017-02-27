@@ -36,8 +36,6 @@ You can also add a "icon-disabled" or "icon-disabled-url" for an icon to display
 
 A "name" property in a skill can also be added to give a skill a nicer name for the skill item title.
 
-A "tier" property can be added to use levelled-up versions of spells.
-
 ## Resource Pack
 
 If you use your own RP, you may want to get the [flat skull icon model for your resource pack](https://github.com/elBukkit/MagicPlugin/blob/93e205d667f042b40f48eafe17ad4296e0d962ae/src/resource-pack/survival/assets/minecraft/models/item/skull_char.json).
@@ -55,6 +53,10 @@ Note that on first run the names and icons may not appear correctly, if you rest
 You can view a sample Wizard class that uses these skills here:
 
 https://github.com/elBukkit/MagicHeroes/blob/master/heroes-classes/wizard.yml
+
+Magic skills with automatically configure a display name as well as icons. Available spell parameters will appear in skills.yml for customization.
+
+For spells that are upgradeable, a "tier" property is available in skill and class configuration to choose one of the upgraded levels to use.
 
 ## Custom Magic Skills
 
