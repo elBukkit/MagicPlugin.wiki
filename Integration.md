@@ -27,6 +27,9 @@ be turned off in config.yml:
     spells that are considered "construction" or "pvp". Magic will, in
     general, not allow block changes inside a protected region.
 
+    Magic also adds several custom flags, such as blocked-spells and allowed-spells,
+    if using WorldGuard 6.2 or above, or using the [WGCustomFlags](http://jenkins.elmakers.com/job/WGCustomFlags/5/com.mewin$WGCustomFlags/) plugin.
+
 <!-- -->
 
 -   [dynmap](http://dev.bukkit.org/bukkit-plugins/dynmap/) : My favorite
@@ -39,16 +42,18 @@ be turned off in config.yml:
     cause a much higher frequency of rendering, depending on the spells
     you give out and number of players!
 
+    See [the dynmap section](dynmap) for more information.
+
 <!-- -->
 
 -   [Heroes](http://dev.bukkit.org/bukkit-plugins/heroes/)
-    : Magic adds a graphical skills menu and hotbar items, as well as a skill-based wand for casters.
+    : Magic adds a graphical skills menu and hotbar items, as well as a skill-based wand for casters. See [the Heroes section](Heroes) for more information
 
 <!-- -->
 
 -   [Citizens](http://dev.bukkit.org/bukkit-plugins/citizens/) : Magic provides a [Magic NPC](NPC) trait for making NPCs that cast spells, as well as several built-in shops and other mechanics. Magic
     spells will ignore NPC's unless directed otherwise (e.g. the Camera
-    spell).
+    spell). See [the Citizens section](Citizens) for more information.
 
 <!-- -->
 
@@ -81,7 +86,7 @@ be turned off in config.yml:
 
 -   [WGCustomFlags](http://dev.bukkit.org/bukkit-plugins/worldguard-custom-flags/)
     : Magic will add the "allowed-spells" and "blocked-spells" flags,
-    for fine-grained, per-region spell permissions
+    for fine-grained, per-region spell permissions. This is no longer required as of WorldGuard 6.2
 
 <!-- -->
 
@@ -101,56 +106,9 @@ be turned off in config.yml:
 
 -   [MythicMobs](http://dev.bukkit.org/bukkit-plugins/mythicmobs/) :
     Magic doesn't directly integrate with MythicMobs, but you can set up
-    mobs that cast spells. See below for details.
+    mobs that cast spells. See [the MythicMobs section](MythicMobs) for details.
 
-### Essentials Integration
 
-To sell a wand or spell on an Essentials shop sign, use the following
-format:
-
-```
-"wand: <name>"
-"wand: elder" 
-or 
-"spell: <name>",
-"spell: blink"
-```
-
-Use this as you would any other item name. You may also include wands in
-kits the same way.
-
-### Dynmap Integration
-
-Dynmap integration requires no setup, though it can be disabled.
-Indestructible wands will show up on the map, as will each Mage's last
-spell cast. This includes [Automata](Automata), which can make them
-easier to locate.
-
-![Dynmap Wand
-Display](https://lh6.googleusercontent.com/-1TykqB5jnCY/Uxnj2yh6Z-I/AAAAAAAAAE4/V2c4Sk7ljeU/w950-h662-no/Screen+Shot+2014-03-07+at+7.20.12+AM.png)
-
-![Dynmap Spell Cast
-Display](https://lh3.googleusercontent.com/-B1pYsMGtT4I/Uxnj3YNGWQI/AAAAAAAAAFA/nkq4duM5KEg/w876-h631-no/Screen+Shot+2014-03-07+at+7.19.38+AM.png)
-
-### Citizens Integration
-
-Magic adds a "magic" Citizens trait- do "/trait magic". Then use the "/mtrait" command to configure your NPC's magical abilities.
-
-[![Citizens Integration Video](http://img.youtube.com/vi/grpc-ti9j_Q/0.jpg)](http://www.youtube.com/watch?v=grpc-ti9j_Q)]
-
-See [Magic NPCs](NPC) for more information.
-
-### Heroes Integration
-
-Use the "/mskills" command for a graphical skills menu. You may take items out of the skills menu and place them in your hotbar for use as quick-select skills.
-
-The "hereos" wand (/wand heroes) will automatically fill with available skills, and can be used like any other wand to activate your skills.
-
-[![Heroes Integration Video](http://img.youtube.com/vi/MUSSXXSS6KM/0.jpg)](http://www.youtube.com/watch?v=MUSSXXSS6KM)]
-
-In order to get icons for your skills, you will need to edit your skills.yml. Put an "icon: blaze_rod" line in to use an item for an icon, or "icon-url: http://some_skin_url" to use a custom player head icon.
-
-You may also want the [old skull icon model for your resource pack](https://github.com/elBukkit/MagicPlugin/blob/93e205d667f042b40f48eafe17ad4296e0d962ae/src/resource-pack/survival/assets/minecraft/models/item/skull_char.json).
 
 ### EffectLib Integration
 
@@ -169,50 +127,6 @@ Elementals plugin matures.
 
 [![EffectLib Video](http://img.youtube.com/vi/I-IATG6dSBY/0.jpg)](http://www.youtube.com/watch?v=I-IATG6dSBY)
 
-### MythicMobs Integration
-
-[![EffectLib Video](http://img.youtube.com/vi/28P-aWT0yJE/0.jpg)](http://www.youtube.com/watch?v=28P-aWT0yJE)
-
-You can use the "cmd" Skill in MythicsMobs to have mobs cast spells.
-This is Work-In-Progess, but you can [see the configs I'm using
-here](https://raw.githubusercontent.com/elBukkit/MagicPlugin/master/Magic/src/main/resources/examples/MythicMobs/Skills/MagicSkills.yml)
-if you like. A basic example would be:
-
-```
-Lightning: 
-  Cooldown: 10 
-  Skills: 
-  - cmd 'castp $world,$boss_x,$boss_z,$mobuuid lightning' >0 1
-```
-
-This will have the mob cast Lighting. The spell will be cast in whatever
-direction the mob is facing, as if the mob cast it. You can modify this
-behavior if you want by providing a direct target location and/or source
-location:
-
-```
-Lightning: 
-  Cooldown: 10 
-  Skills: 
-  - cmd 'castp $world,\$boss_x,\$boss_z,$mobuuid lightning pworld $world px
-$boss_x py $boss_y pz $boss_z tx $player_x ty $player_y tz
-$player_z' \>0 1
-```
-
-The special "$world,$boss_x,$boss_z,$mobuuid" in place of a player
-name tells magic to create a Mage for the mob's entity. This will make
-the mob function just like a Player casting spells. This means you can
-use Counterspell on it (it has an undo queue), you can cast Curse on it
-to prevent it from casting spells for a while. Its spell casts will show
-up on dynmap uniquely.
-
-![MythicMobs+Magic+Dynmap](https://lh6.googleusercontent.com/-VOVyaEvQHco/U21lzWwRD6I/AAAAAAAAAWk/GzdrQUaV5d8/w632-h464-no/Screen+Shot+2014-05-09+at+4.32.49+PM.png)
-
-Automata will also react to them as if they were players, so Hunters
-will hunt them. Magical MythicMobs can add a lot of depth to your
-server, and provide a scaleable way to add "boss mobs" and other
-challenges for your powerful Mages.
-
 Plugins Known to Have Issues With Magic
 ---------------------------------------
 
@@ -220,21 +134,4 @@ The following plugins may interfere with Magic items, causing them to lose data,
 
 - AutoSaveWorlds
 - ItemLoreStats
-
-The following plugins don't necessarily have issues with Magic, but Magic items won't work when used by these plugins, unless you have a patched Spigot build.
-
-As of the most recent Spigot build, this is no longer an issue for wands and magic items. Spells and items with custom icons will still be functional, but the icons may change to steve/alex heads. I'm hoping this is resolved in a future version of Spigot!
-
-- Shopkeepers
-- StarterKit
-
--   [dtlTraders](http://dev.bukkit.org/bukkit-plugins/dtltraders/pages/dtl-traders-guide/)
-    : Magic is no longer compatible with dtlTraders. dtlTraders will actually destroy custom item data, including wand data.
-
-### (Outdated) dtlTraders Integration
-
-The dtlTraders integration requires no setup. You may add wands, spells,
-or other magic items to a trader's Buy or Sell inventory, and it should
-work as expected.
-
-![dtlTrader](https://lh3.googleusercontent.com/-I6LQreCkXt4/UyDBPZM99lI/AAAAAAAAAGc/GWcZZU1g2XU/w571-h325-no/Screen+Shot+2014-03-12+at+1.18.27+PM.png)
+- dtlTraders
