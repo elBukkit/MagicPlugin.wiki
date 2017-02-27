@@ -2,6 +2,14 @@
 
 Use the "/mskills" command for a graphical skills menu. You may take items out of the skills menu and place them in your hotbar for use as quick-select skills.
 
+![/mskills menu](http://i.imgur.com/9ysRN2e.png)
+
+Once you have a skill in your hotbar, use the 1-9 inventory buttons to use it.
+
+![Skills Hotbar](http://i.imgur.com/2LKKBfK.png)
+
+If enabled (Example Configs section) the hotbar icons will show cooldown and mana cost timers, and indicate when they are unavailable for use.
+
 You can also use the skill book (/mgive skillbook) to access the skill selector menu.
 
 The "heroes" wand (/mgive heroes) will automatically fill with available skills, and can be used like any other wand to activate your skills.
@@ -13,6 +21,10 @@ The "heroes" wand (/mgive heroes) will automatically fill with available skills,
 If using Heroes and Magic together, you may want to add "example: heroes" to Magic's config.yml. 
 
 This will enable cool down timers on hotbar skills, and add crafting recipes for the Heroes wand and Skill Book.
+
+![Crafting Skill Book](http://i.imgur.com/RncBXJP.png)
+
+![Crafting Wand](http://i.imgur.com/A5nkI6c.png)
 
 It will also enable the "flatskulls" resource pack (unless you have a different RP selected), which will make the skill icons look flat instead of cubed.
 
@@ -27,3 +39,30 @@ A "name" property in a skill can also be added to give a skill a nicer name for 
 ## Resource Pack
 
 If you use your own RP, you may want to get the [flat skull icon model for your resource pack](https://github.com/elBukkit/MagicPlugin/blob/93e205d667f042b40f48eafe17ad4296e0d962ae/src/resource-pack/survival/assets/minecraft/models/item/skull_char.json).
+
+## Magic Skills
+
+There is a Magic skill pack available here:
+
+https://s3-us-west-2.amazonaws.com/elmakers/Magic/MagicHeroesSkills.zip
+
+You may add any of these skills to your Heroes skill folder as normal, they will pass through to Magic spells.
+
+Note that on first run the names and icons may not appear correctly, if you restart your server they will show up properly.
+
+You can view a sample Wizard class that uses these skills here:
+
+https://github.com/elBukkit/MagicHeroes/blob/master/heroes-classes/wizard.yml
+
+## Custom Magic Skills
+
+It is unfortunately a little difficult to make Heroes skills out of your custom Magic spells but it is possible. You will need a few dev tools, though, most of which are provided by BuildTools:
+
+* A Java build environment (JDK)
+* Maven
+* PHP
+* git (optional)
+
+1. Clone or download the MagicHeroes project: https://github.com/elBukkit/MagicHeroes
+1. Run "php generate.php <path to your spells.yml file>
+1. Collect your skills jars from the target folder
