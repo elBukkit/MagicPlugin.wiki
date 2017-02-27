@@ -2,6 +2,8 @@
 
 Use the "/mskills" command for a graphical skills menu. You may take items out of the skills menu and place them in your hotbar for use as quick-select skills.
 
+`/mskills`
+
 ![/mskills menu](http://i.imgur.com/9ysRN2e.png)
 
 Once you have a skill in your hotbar, use the 1-9 inventory buttons to use it.
@@ -18,9 +20,25 @@ The "heroes" wand (/mgive heroes) will automatically fill with available skills,
 
 ## Example Configs
 
-If using Heroes and Magic together, you may want to add "example: heroes" to Magic's config.yml. 
+If using Heroes and Magic together, you may want to add this to 
+**plugins/Magic/config.yml**
+```
+example: heroes
+```
+
+You can see what configuration this changes here: https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/heroes/config.yml
 
 This will enable cool down timers on hotbar skills, and add crafting recipes for the Heroes wand and Skill Book.
+
+You can view the crafting recipes here:
+https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/heroes/crafting.yml
+
+They can be disabled if you wish by adding something like this to your **plugins/Magic/crafting.yml**:
+
+```
+heroes:
+  enabled: false
+```
 
 ![Crafting Skill Book](http://i.imgur.com/RncBXJP.png)
 
@@ -30,11 +48,18 @@ It will also enable the "flatskulls" resource pack (unless you have a different 
 
 ## Skill Configs
 
-In order to get icons for your skills, you will need to edit your skills.yml. Put an "icon: blaze_rod" line in to use an item for an icon, or "icon-url: http://some_skin_url" to use a custom player head icon.
+In order to get icons for your skills, you will need to edit your skills.yml. Put an "icon: blaze_rod" line in to use an item for an icon, or "icon-url: http://some_skin_url" to use a custom player head icon. 
 
 You can also add a "icon-disabled" or "icon-disabled-url" for an icon to display when it is unavailable for casting (cooldown, mana, etc).
 
 A "name" property in a skill can also be added to give a skill a nicer name for the skill item title.
+
+For example:
+```
+  icon-url: http://textures.minecraft.net/texture/e3152dba6ee22b6e89e88878acc5a01f5964946b8938e9a1470dfabbeeca
+  icon-disabled-url: http://textures.minecraft.net/texture/1c28376acb23cd93322c0a5d569b48b7cd631a6d65dd4f226adb9e9dd7e5c
+  name: Homing Missile
+```
 
 ## Resource Pack
 
@@ -55,6 +80,12 @@ You can view a sample Wizard class that uses these skills here:
 https://github.com/elBukkit/MagicHeroes/blob/master/heroes-classes/wizard.yml
 
 Magic skills with automatically configure a display name as well as icons. Available spell parameters will appear in skills.yml for customization.
+
+For spells that are upgradeable, a "tier" property is available in skill and class configuration to choose one of the upgraded levels to use.
+
+Keep in mind that any changes made to skills.yml or classes will override spell upgrade properties. Any changes made to spell configs will not be reflected in skills since the skills properties will override configs, unless you regenerate skills.yml.
+
+You will see a tier-max property on upgradeable skills, this is just there for reference and can't be changed. Trying to use a tier greater than this property will result in an error.
 
 ## Custom Magic Skills
 
