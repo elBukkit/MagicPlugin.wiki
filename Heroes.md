@@ -89,6 +89,17 @@ Keep in mind that any changes made to skills.yml or classes will override spell 
 
 You will see a tier-max property on upgradeable skills, this is just there for reference and can't be changed. Trying to use a tier greater than this property will result in an error.
 
+Some Magic spells have the same name as Heroes' public skills. In this case you will have to choose one or the other to use, or else rename the Magic version. This can be done (_before_ adding the skill jar) by adding something like to plugins/Magic/spells.yml
+
+```
+blink:
+  name: Teleport
+```
+
+That will change the skill name of the Magic blink spell from Blink to Teleport.
+
+
+
 ## Custom Magic Skills
 
 It is unfortunately a little difficult to make Heroes skills out of your custom Magic spells but it is possible. You will need a few dev tools, though, most of which are provided by BuildTools:
