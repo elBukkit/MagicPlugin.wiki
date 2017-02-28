@@ -83,11 +83,15 @@ https://github.com/elBukkit/MagicHeroes/blob/master/heroes-classes/wizard.yml
 
 Magic skills with automatically configure a display name as well as icons. Available spell parameters will appear in skills.yml for customization.
 
+### Using Leveled Up Spells and Configuration
+
 For spells that are upgradeable, a "tier" property is available in skill and class configuration to choose one of the upgraded levels to use.
 
 Keep in mind that any changes made to skills.yml or classes will override spell upgrade properties. Any changes made to spell configs will not be reflected in skills since the skills properties will override configs, unless you regenerate skills.yml.
 
 You will see a tier-max property on upgradeable skills, this is just there for reference and can't be changed. Trying to use a tier greater than this property will result in an error.
+
+### Skill Name Conflicts
 
 Some Magic spells have the same name as Heroes' public skills. In this case you will have to choose one or the other to use, or else rename the Magic version. This can be done (_before_ adding the skill jar) by adding something like to plugins/Magic/spells.yml
 
@@ -99,6 +103,12 @@ blink:
 That will change the skill name of the Magic blink spell from Blink to Teleport.
 
 
+You can also add a property to plugins/Magic/config.yml like this:
+```
+heroes_skill_prefix: Magic
+```
+
+If you want to automatically prefix all Magic skills. This would make the names like MagicBlink, MagicFling, MagicMagicMissile (derp), etc.
 
 ## Custom Magic Skills
 
