@@ -26,6 +26,7 @@ Use /mtrait to configure your NPCs. Magic traits have parameters, which can be c
 * **invisible** - Set to true to make the NPC invisible
 * **cost** - An amount of money (via Vault integration) to require for use of this NPC
 * **requires** - An item (can be a Magic item) required to use this NPC. Currently does not support requiring multiple items.
+* **hat** - Put any item on an NPC's head, including spell icons. e.g. /mtrait hat tpshop
 
 ### Built-in Spells for NPC Use
 
@@ -50,6 +51,7 @@ The following spells are intended for NPC use:
 * **fillwand** - For rank-based servers, fills a player's wand with all of their spells
 * **addspell** - Can be used to give players a specific spell
 * **enchantwand** - Can be used as a replacement for the enchantment table
+* **tpshop** - Allow a random tp for $1
 
 #### NPC spell parameters
 
@@ -80,6 +82,10 @@ Some simple examples:
 
 # Set up a spell shop
 /mtrait spellshop
+
+# Set up a random TP NPC
+/mtrait tpshop
+/mtrait hat randomtp
 ```
 
 As with any spell, these spells can be customized or used as the basis for new spells via spells.yml.
