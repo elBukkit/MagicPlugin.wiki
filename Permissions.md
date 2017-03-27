@@ -133,9 +133,12 @@ There are specific permissions for the /mmap command
 
 ## Command-Line Casting
 
-The /cast command can be used in-game to cast spells. This can be **very dangerous** as the command allows for overriding spell parameters, this should really only be given to server owners or highly trusted admins.
+The /cast command can be used in-game to cast spells. 
 
 * Magic.commands.cast : Player can use /cast
+* Magic.commands.cast.parameters : Player can use parameters with /cast
+
+Casting with parameters can be **very dangerous**, this should really only be given to server owners or highly trusted admins. For example, "/cast fire" is fine, but you probably don't want "/cast fire radius 1000".
 
 ## Miscellaneous Admin Commands
 
