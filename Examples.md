@@ -42,3 +42,5 @@ add_examples:
 - bending
 - stars
 ```
+
+Note that the "war" configs currently will not work very well when combined due to using a different resource pack. I may add a combined RP in the future.
