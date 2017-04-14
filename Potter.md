@@ -68,3 +68,9 @@ You would need to set up 6 more of these NPCs for each of the following graduati
 * Reducto
 * Apparate
 * Piertotem
+
+## Spells
+
+Potter spells and wands can be seen here:
+
+http://mine.elmakers.com/?example=potter#spells
