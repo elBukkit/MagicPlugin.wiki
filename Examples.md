@@ -30,6 +30,7 @@ This will activate the "potter" example configs, turning Magic into a Harry Pott
 ![Stars](http://i.imgur.com/3TM8yEy.png)
 ![Potter](http://i.imgur.com/XSz073S.png)
 ![Bending](http://i.imgur.com/nXVOV3Q.png)
+![War](http://i.imgur.com/d6ch1kd.png)
 
 ## Combining Examples
 
