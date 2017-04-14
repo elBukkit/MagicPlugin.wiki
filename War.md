@@ -1,7 +1,7 @@
 # War Configs
 ## Counterstrike, Battlefield, GTA, etc
 
-![Potter](http://i.imgur.com/d6ch1kd.png)
+![War](http://i.imgur.com/d6ch1kd.png)
 
 The "war" configs switch out wands and spells for guns and bullets. Magic block effects are leveraged for massive environment destructibility.
 
