@@ -1,7 +1,7 @@
 # War Configs
 ## Counterstrike, Battlefield, GTA, etc
 
-![War](http://i.imgur.com/d6ch1kd.png)
+[![War Video](http://i.imgur.com/d6ch1kd.png)](http://www.youtube.com/watch?v=9C77xW4x0hM)
 
 The "war" configs switch out wands and spells for guns and bullets. Magic block effects are leveraged for massive environment destructibility.
 
@@ -22,4 +22,3 @@ See here for available weapons: http://mine.elmakers.com/?example=war#wands
 Click on each one for instructions, generally you use "/mgive <item>" to give items to players. 
 
 They can be put in Essentials kits using a format like "wand:ak47".
-
