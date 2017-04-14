@@ -19,12 +19,13 @@ This will activate the "potter" example configs, turning Magic into a Harry Pott
 [Customization](Customization) is done in the same way as when using the default configs. The spells.yml, wands.yml and other files in plugins/Magic will override the example configurations.
 
 ## Built-in Examples
-| Example       | Description   | % Completion  |  Resource Pack |
-| ------------- |:-------------:| -------------:|---------------:|
-| painterly        | Painterly Icons | 100%          | [painterly.zip](https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-painterly-RP-6-1.zip) |
-| potter        | Harry Potter  | 100%          | [potter.zip](https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-potter-RP-5.zip) |
-| bending       | Avatar        |   10%         | [bending.zip](https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-bending-RP-5.zip) |
-| stars         | Star Wars     |   10%         | [stars.zip](https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-stars-RP-5.zip) |
+| Example       | Description   | % Completion  | 
+| ------------- |:-------------:| -------------:|
+| [painterly](Painterly)        | Painterly Icons | 100%          |
+| [potter](Potter)        | Harry Potter  | 100%          |
+| [bending](Bending)       | Avatar        |   10%         |
+| [stars](Stars)         | Star Wars     |   10%         |
+| [war](War)         | Star Wars     |   40%         |
 
 ![Stars](http://i.imgur.com/3TM8yEy.png)
 ![Potter](http://i.imgur.com/XSz073S.png)
