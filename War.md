@@ -1,4 +1,5 @@
-# War Configs (Counterstrike, Battlefield, GTA, etc)
+# War Configs
+## Counterstrike, Battlefield, GTA, etc
 
 ![Potter](http://i.imgur.com/d6ch1kd.png)
 
