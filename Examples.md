@@ -25,7 +25,7 @@ This will activate the "potter" example configs, turning Magic into a Harry Pott
 | [potter](Potter)        | Harry Potter  | 100%          |
 | [bending](Bending)       | Avatar        |   10%         |
 | [stars](Stars)         | Star Wars     |   10%         |
-| [war](War)         | Star Wars     |   40%         |
+| [war](War)         | FPS     |   40%         |
 
 ![Stars](http://i.imgur.com/3TM8yEy.png)
 ![Potter](http://i.imgur.com/XSz073S.png)
