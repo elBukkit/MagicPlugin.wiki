@@ -89,13 +89,9 @@ your idea already had :)
 ### Customization and the Defaults
 
 Magic is completely customizable. Plugin behavior, available spells and
-wands, and all in-game text can be customized. Magic also comes with
-built-in "example" defaults which can be used - currently the "potter"
-config is the only one that's really fleshed out, but I plan on adding
-more over time. To see the HP config in action, simply add the following
-to config.yml:
+wands, and all in-game text can be customized. 
 
-`example: potter`
+Magic also comes with [built-in "example" defaults](Examples) that can be used.
 
 The default Magic experience entails:
 
