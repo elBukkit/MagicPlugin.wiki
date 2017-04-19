@@ -11,6 +11,14 @@ Simply add the following to your plugins/Magic/config.yml on a new line to enabl
 
 `example: war`
 
+Note that if you want to mix the war configs with other configs, you will want to use the following RP in config.yml:
+
+`resource_pack: "https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-all-RP-7.zip"`
+
+This will not include custom armor, mob textures and sounds, but will include all weapons and vehicles.
+
+The pumpkin block is changed when worn on head to support the sniper rifle, but this is the only change to vanilla mechanics.
+
 ## Set Up
 
 You will want some way for players to get weapons. Essentials kits can work, or you could use NPC shops or some other mechanic. These configs are pretty new so a lot is left up to you :)
