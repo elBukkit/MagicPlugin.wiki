@@ -22,6 +22,14 @@ This last part is left up to you to define. You can set up special NPC's the pla
 
 Alternately, you can edit your configs so that players can graduate simply by learning all of the spells in each year, like how the survival configs work. This is just here as an example, it is expected that you will customize to fit your server.
 
+## Configuration
+
+If you'd like to see the potter configs, look here:
+
+https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/examples/potter
+
+You won't be able to find them on your server, they are built into the plugin and not saved anywhere to disk.
+
 ## Set Up
 
 ### Ollivander NPC
