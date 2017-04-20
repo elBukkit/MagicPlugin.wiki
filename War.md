@@ -11,10 +11,17 @@ Simply add the following to your plugins/Magic/config.yml on a new line to enabl
 
 `example: war`
 
-Note that if you want to mix the war configs with other configs, you will want to use the following RP in config.yml:
+## Combining
 
-`resource_pack: "https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-all-RP-7.zip"`
+To combine the war configs with the default (or other configs), use this instead:
 
+```
+add_examples
+- war
+- .. more configs if desired
+```
+
+Note that if you mix the war configs with other configs, a different resource pack will be used.
 This will not include custom armor, mob textures and sounds, but will include all weapons and vehicles.
 
 The pumpkin block is changed when worn on head to support the sniper rifle, but this is the only change to vanilla mechanics.
