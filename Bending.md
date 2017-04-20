@@ -8,6 +8,15 @@ Simply add the following to your plugins/Magic/config.yml on a new line to enabl
 
 `example: bending`
 
+
+## Configuration
+
+If you'd like to see the bending configs, look here:
+
+https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/examples/bending
+
+You won't be able to find them on your server, they are built into the plugin and not saved anywhere to disk.
+
 ## Bending Moves
 
 Bending moves can be seen here:
