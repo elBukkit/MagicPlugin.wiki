@@ -19,6 +19,14 @@ This will not include custom armor, mob textures and sounds, but will include al
 
 The pumpkin block is changed when worn on head to support the sniper rifle, but this is the only change to vanilla mechanics.
 
+## Configuration
+
+If you'd like to see the war configs, look here:
+
+https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/examples/war
+
+You won't be able to find them on your server, they are built into the plugin and not saved anywhere to disk.
+
 ## Set Up
 
 You will want some way for players to get weapons. Essentials kits can work, or you could use NPC shops or some other mechanic. These configs are pretty new so a lot is left up to you :)
