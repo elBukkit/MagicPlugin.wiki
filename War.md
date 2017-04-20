@@ -16,7 +16,7 @@ Simply add the following to your plugins/Magic/config.yml on a new line to enabl
 To combine the war configs with the default (or other configs), use this instead:
 
 ```
-add_examples
+add_examples:
 - war
 - .. more configs if desired
 ```
@@ -25,6 +25,10 @@ Note that if you mix the war configs with other configs, a different resource pa
 This will not include custom armor, mob textures and sounds, but will include all weapons and vehicles.
 
 The pumpkin block is changed when worn on head to support the sniper rifle, but this is the only change to vanilla mechanics.
+
+## Customizing
+
+Changes to the customized configs in plugins/Magic will affect example configurations as normal. Example configs are fully customizable.
 
 ## Configuration
 
