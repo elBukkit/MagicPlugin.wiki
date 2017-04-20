@@ -8,6 +8,20 @@ These configs provide lightsabers, force powers, blasters and more.
 
 Use `/cast starshop` to see available lightsabers and other items.
 
+## Combining
+
+To combine the war configs with the default (or other configs), use this instead:
+
+```
+add_examples:
+- stars
+- .. more configs if desired
+```
+
+## Customizing
+
+Changes to the customized configs in plugins/Magic will affect example configurations as normal. Example configs are fully customizable.
+
 ## Configuration
 
 If you'd like to see the stars configs, look here:
