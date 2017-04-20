@@ -8,6 +8,20 @@ Simply add the following to your plugins/Magic/config.yml on a new line to enabl
 
 `example: potter`
 
+## Combining
+
+To combine the war configs with the default (or other configs), use this instead:
+
+```
+add_examples:
+- potter
+- .. more configs if desired
+```
+
+## Customizing
+
+Changes to the customized configs in plugins/Magic will affect example configurations as normal. Example configs are fully customizable.
+
 ## Progression
 
 The potter configuration relies heavily on Citizens NPCs.
