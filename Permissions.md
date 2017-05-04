@@ -2,7 +2,19 @@
 
 Most permissions in Magic are to allow access to commands, and (with a few exceptions) should only be given to mods or admins.
 
-In all cases a player needs the base permission for a command (e.g. "Magic.commands.wand") to use any of the sub-commands.
+
+## Quick Run-Down
+
+Most commonly, mods and admins should have the following permissions to have access to all Magic commands and items:
+
+```
+Magic.commands.*
+Magic.create.*
+```
+
+Magic.* is _not_ a good idea, there are many permissions used for bypass or other features that you probably don't want on all the time. It's better to op yourself if you need to bypass!
+
+Players should not need any special permissions. See below for more info.
 
 ## Player Permissions
 
