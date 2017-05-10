@@ -155,6 +155,66 @@ You can see in Disintegrate, it will either do damage to entities or modify (era
 
 For more information, see the [Action System](Actions) documentation.
 
+### Adding Custom Wands
+
+You can add new wands to wands.yml, or create a wand in-game and save it with the "/wand save" command.
+
+See the default configs for examples of the builtin wands. It is recommended to inherit from the "base_wand" template if you want the item to function like a wand (has a spell inventory, casts on left-click, etc) but this is not necessary.
+
+Here is an annotated example taken from the war configs:
+
+```
+# This is a base template, it is not an actual item you would use in-game, but rather a set
+# of common properties that you might want to use for multiple items.
+base_gun:
+  # This template is hidden since we don't want to use it directly. It will not show up in tab-completion
+  # or in any lists of wands
+  hidden: true
+  # In this case, for guns, we want to cast on right-click, not left-click
+  right_click: cast
+  # Left-click will alt-cast, which for guns is the reload spell
+  left_click: alt_cast
+  # If using custom icons, a wand must always be indestructible. This is because the damage value is
+  # used to differentiate between icons.
+  indestructible: true
+  # This makes spell casts originate from a specific location relative to the player's eyes. In this case
+  # we position them to come roughly out of the barrel of the weapon.
+  cast_location: 0.5,-0.4,0.5
+  # This prevents the vanilla mechanic that makes the items come up very slowly
+  attributes:
+    GENERIC_ATTACK_SPEED: 10
+
+# This is an actual gun we will use in-game.
+ak47:
+  # Inherit from the base_gun template above, meaning we will use all of the properties that are set there.
+  inherit: base_gun
+  # This is the icon used. If adding your own items you will also need to add new items to the resource pack,
+  # which is a bit complex and not covered here.
+  icon: diamond_pickaxe:1
+  # Each gun has only two spells- one that is cast on right-click
+  active_spell: ak47
+  # And one cast on left-click, to reload. There is no spell inventory
+  alternate_spell: reload_ak47
+  # Mana for guns represents ammo. It does not regenerate, the reload spell refills it.
+  mana: 70
+  mana_max: 70
+```
+
+The most important thing that differentiates a wand from a normal item is the ability to cast spells (run a set of actions, basically, doesn't have to be magical) and attach other mechanics to various clicks. In total wands can perform actions on any of the following:
+
+* left_click
+* right_click
+* swap (usually the F key)
+* drop (usually the Q key)
+
+The actions that can be bound to these keys
+
+* cast (cast the currently active spell)
+* alt_cast (cast the alternate spell)
+* toggle (open/close the spell inventory)
+* cycle (cycle to the next spell without using an inventory)
+* cycle_hotbar (cycle to the next hotbar)
+
 ### Custom Icons
 
 For information on how to set up your own custom spell and wand icons, see [Custom Icons](Icons).
