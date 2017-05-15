@@ -2,7 +2,7 @@
 
 * **mine.elmakers.com** : [elMakers](http://mine.elmakers.com) : The official Magic survival server. Come here to play an evolving Survival experience with heavy Magic and RPG elements.
 * **play.potterworldmc.com** : [Potterworld](http://potterworldmc.com/) : A complete overhaul of Magic for a Harry Potter server. Wands, brooms, magic items, and more! This server has a custom texture pack with custom spell and wand icons.
-* **Mine.4Creation.pro** : [4Creation](MC.4Creation.pro) [Trailer](https://www.youtube.com/watch?v=H1DSKdw35Q8&feature=youtu.be) : Faction/Magic: "Take a wand and your enemy is gone."
+* **Mine.4Creation.pro** : [4Creation](https://MC.4Creation.pro) [Trailer](https://www.youtube.com/watch?v=H1DSKdw35Q8&feature=youtu.be) : Faction/Magic: "Take a wand and your enemy is gone."
 * **play.mc-magicstore.ru** : MagicStore : Magic, translated into Russian - dungeons, magic bosses, magic games and more!
 * **play.kubos.ga** : Kubos : Kubos is a server that incorporates new amazing plugins like magic! They have armour stand vehicles and also a unique play style where PVP is only enabled at night!
 * **mc.flamesurvival.com** : RPG server running magic, marriage, movecraft, GreifPrevention. Use /rpg when joining!
