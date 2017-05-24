@@ -57,6 +57,11 @@ be turned off in config.yml:
 
 <!-- -->
 
+-   [MobArenas](https://www.spigotmc.org/resources/mobarena.34110/)
+    : You can use Magic items and mobs in MobArenas
+
+<!-- -->
+
 -   [Factions](http://dev.bukkit.org/bukkit-plugins/factions/) : Magic
     will respect build permissions for Factions.
 
