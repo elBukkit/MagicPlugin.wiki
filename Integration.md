@@ -57,8 +57,8 @@ be turned off in config.yml:
 
 <!-- -->
 
--   [MobArenas](https://www.spigotmc.org/resources/mobarena.34110/)
-    : You can use Magic items and mobs in MobArenas, prefix item names with "magic:".
+-   [MobArena](https://www.spigotmc.org/resources/mobarena.34110/)
+    : You can use Magic items and mobs in MobArenas, see [the MobArena section](MobArena) for more information.
 
 <!-- -->
 
