@@ -1,0 +1,38 @@
+# MobArena Integration
+
+Magic has some integration with MobArena so you can set up magic-based classes, mobs and rewards as part of your arenas.
+
+## Magic Wands and Items
+
+Magic wands and items can be used in MobArena class and reward configs. Simply prefix the magic item/wand key with "magic:" in configs. For example:
+
+```
+  Mage:
+    items: magic:mage
+    helmet: magic:wizardhelmet
+    boots: magic:wizardboots
+    chestplate: magic:wizardchestplate
+    leggings: magic:wizardleggings
+    unbreakable-weapons: false
+```
+
+Note that "unbreakable-weapons: false" will prevent MobArena from messing with the durability of wand items, which will randomly change their appearance during the battle.
+
+## Magic Mobs
+
+You can use magic mobs directly in MobArena configs. For example:
+
+```
+        boss1:
+          type: boss
+          wave: 10
+          monster: darkwizard
+```
+
+## Working Examples
+
+See here for some class, mob and reward examples. I'm using these on my dev server:
+
+https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/examples/MobArena
+
+Note that these are config snippets, you will need to copy and paste them into the right places in your MobArena config.yml if you want to use them.
