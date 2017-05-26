@@ -2,6 +2,14 @@
 
 Magic has some integration with MobArena so you can set up magic-based classes, mobs and rewards as part of your arenas.
 
+## Example Configs
+
+Put this in your plugins/Magic/config.yml to enable several ready-to-use arena wands:
+
+`example: arena`
+
+The wands made available are used in the example MobArena class configs shown below.
+
 ## Magic Wands and Items
 
 Magic wands and items can be used in MobArena class and reward configs. Simply prefix the magic item/wand key with "magic:" in configs. For example:
