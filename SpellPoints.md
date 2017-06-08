@@ -1,12 +1,12 @@
 Magic 5.4 brings a new system for wand progression that replaces enchanting wands. Broomsticks still use the enchanting system.
 
-## Collecting Skill Points
+## Collecting Spell Points
 
-Players collect Skill Points by successful spell casts. "Successful" means different things to different spells, but generally you have to have a valid target.
+Players collect Spell Points by successful spell casts. "Successful" means different things to different spells, but generally you have to have a valid target.
 
 You can see your current SP amount in the number above the mana bar (normally XP level) while holding a wand.
 
-Players can right-click on an enchanting table to bring up the spell shop GUI, where they can redeem skill points for new spells.
+Players can right-click on an enchanting table to bring up the spell shop GUI, where they can redeem spell points for new spells.
 
 ## Ranking Up
 
@@ -14,19 +14,19 @@ Similarly to enchanting, once a player has purchased all of the spells for their
 
 ## Levelling Spells
 
-Spells still level up independently of skill points. Players can shift+right-click an enchanting table to view their spell upgrade progress.
+Spells still level up independently of spell points. Players can shift+right-click an enchanting table to view their spell upgrade progress.
 
 ## SP Cooldowns
 
-Skill points are doled out using a per-spell cooldown system. The first time you cast a spell, you will get the full SP payout.
+Spell points are doled out using a per-spell cooldown system. The first time you cast a spell, you will get the full SP payout.
 
 After that, payout is decreased for that spell until a time threshold passes (by default, 5 minutes for most spells). If you continue to cast the spell, you'll need to wait longer for full payout.
 
 This system is in place to prevent grinding/farming for SP, and to encourage players to switch up the spells they use to maximize earned SP.
 
-## Giving Skill Points
+## Giving Spell Points
 
-Skill points can be directly give to a player via the mgive command, like so:
+Spell points can be directly give to a player via the mgive command, like so:
 ```
 /mgive <player> sp 100
 ```
@@ -42,9 +42,9 @@ Note the colon- that creates a single SP item worth 100 SP, a player will earn t
 
 The SP system is tuned towards a long progression, attempting to keep players from being able to grind-level. However it easily configurable to speed up or slow down player progression.
 
-## Disabling Skill Points
+## Disabling Spell Points
 
-If you wish to disable the skill point system, it is easy to do. Wand and spell progression use the enchanting configs in both cases, so all you need to do is put the following into config.yml:
+If you wish to disable the spell point system, it is easy to do. Wand and spell progression use the enchanting configs in both cases, so all you need to do is put the following into config.yml:
 
 ```
 sp_enabled: false
@@ -52,9 +52,11 @@ sp_enabled: false
 
 Wands will use the vanilla enchanting mechanics instead, reverting to the behavior prior to Magic 5.4.
 
+Note that this may not work in current versions of Minecraft, due to hoes not being enchantable.
+
 ## Disabling the SP Display
 
-When a player holds their wand, Skill Points are displayed in place of their experience level. If you wish to disable this, add the following to config.yml:
+When a player holds their wand, Spell Points are displayed in place of their experience level. If you wish to disable this, add the following to config.yml:
 
 ```
 sp_display: none
@@ -79,6 +81,14 @@ default:
 This value is in milliseconds, so you might need to pull out your calculator!
 
 You can also modify this value per-spell, should you wish to have some spells earn SP more frequently than others.
+
+## Disabling Earning SP
+
+If you want to give out SP via shops or some other method and don't want players to earn spell points for casting spells, put this in config.yml:
+
+```
+sp_earn_enabled: false
+```
 
 ## SP Costs
 
