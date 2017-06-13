@@ -1,6 +1,6 @@
 # Wand Progression
 
-Once a player has crafted a wand, they can add spells, mana and other abilities to it by spending [Skill Points](SkillPoints) to purchase spells. Spells can be purchased by right-clicking an enchanting table while holding a wand.
+Once a player has crafted a wand, they can add spells, mana and other abilities to it by spending [Spell Points](SpellPoints) to purchase spells. Spells can be purchased by right-clicking an enchanting table while holding a wand.
 
 Every wand is on a specific path, and players can only purchase spells at (or below) their current path. Once a player acquires all of the spells in their current path, they will "rank up" to the next path.
 
