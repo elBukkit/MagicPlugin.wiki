@@ -76,6 +76,21 @@ To make localization easier, Magic tries to put all in-game text in messages.yml
 
 However, for convenience you may also put a **name** and **description** property in a spell's base properties.
 
+### Spell Classses
+
+Some older spells, such as[Levitate](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/spells/levitate.yml#L10), use a class property like this:
+
+```
+levitate:
+    class: LevitateSpell
+```
+
+These spells predate the action system, and cannot use actions or have an **actions** section. 
+
+The behavior of these spells is completely hard-coded. Each spell has its own class, which can be seen [here in the source code](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/java/com/elmakers/mine/bukkit/spell/builtin).
+
+It is not recommended to use these if you can avoid it since they are not as customizable as action-based spells. However, some spells like engineering magic have not been converted (yet) and use ConstructSpell, for instance.
+
 ## Actions
 
 Most spells now use the [Actions](Action System). The **actions** section is used to define what actions a spell will perform when cast.
