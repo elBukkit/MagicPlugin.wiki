@@ -129,7 +129,7 @@ All spells have a few common properties that you might want to tweak:
 
 Detailed documentation:
 
-[[SpellParameters]]
+[[Custom Spells]]
 
 ### Action System
 
@@ -214,6 +214,10 @@ The actions that can be bound to these keys
 * toggle (open/close the spell inventory)
 * cycle (cycle to the next spell without using an inventory)
 * cycle_hotbar (cycle to the next hotbar)
+
+Detailed documentation:
+
+[[Custom Wands]]
 
 ### Custom Icons
 
