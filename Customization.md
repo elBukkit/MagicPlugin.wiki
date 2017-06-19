@@ -219,6 +219,26 @@ Detailed documentation:
 
 [[Custom Wands]]
 
+### Customizing Progression
+
+The default Magic configurations use a progression system that can be customized.
+
+The basics of progression in Magic are:
+
+1. Players craft a wand, which starts at the "beginner" rank.
+2. Players earn Spell Points by casting spells.
+3. Players interact with an enchantment table to show the spell shop.
+4. The spell shop shows the player spells available to the beginner rank.
+5. Players purchase spells from the spell shop by spending Spell Points.
+6. For each spell purchased, a wand may gain mana, protection or other attributes.
+7. Once a player collects all of the beginner spells, they rank up to student.
+8. Ranking up may give the player a mana boost, change their wand icon, or have other effects.
+9. Now the player will see student spells in the spellshop.
+
+Detailed documentation:
+
+[[Custom Paths]]
+
 ### Custom Icons
 
 For information on how to set up your own custom spell and wand icons, see [Custom Icons](Icons).
