@@ -108,3 +108,23 @@ The NPC will then run the command when right-clicked.
 * **invisible** - Set to true to make the NPC invisible
 * **cost** - An amount of money (via Vault integration) to require for use of this NPC
 * **requires** - An item (can be a Magic item) required to use this NPC. Currently does not support requiring multiple items.
+
+### Command Trait Selectors
+
+The following selectors can be used in a command:
+
+* **@p** The player's IGN
+* **@pn** The player's IGN (same as @p)
+* **@pd** The player's display name
+* **@uuid** The player's UUID
+* **@world** The world the player is in
+* **@x** The player's x coordinate
+* **@y** The player's y coordinate
+* **@z** The player's z coordinate
+
+### Examples
+
+```
+/trait command
+/mtrait command broadcast @p has clicked on an NPC at @world,@x,@y,@z
+```
