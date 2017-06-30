@@ -24,10 +24,48 @@ Certain strings in a command will be replaced, somewhat following vanilla-style 
 
 ## Extended Command Variables
 
-
 | Variable                   | Description
 |----------------------------|----------------
 | @uuid                      | The UUID of the casting player
 | @tuuid                     | The UUID of the target
 | @tn                        | The in-game name of the player being targeted
 | @pn                        | The in-game name of the player casting the spell
+
+## Examples
+
+### Reload magic configs via spell
+```
+ledger:
+    icon: paper
+    category: staff
+    hidden: true
+    actions:
+        cast:
+        - class: Command
+    parameters:
+      console: true
+      command: magic load
+```
+
+### Mute target player
+```
+mute:
+    icon: paper
+    category: staff
+    hidden: true
+    actions:
+        cast:
+        - class: Command
+    parameters:
+        commands:
+        - mute @t
+        - msg @t You've been muted!
+        - msg @p You've muted @t 
+        target_type: Player
+        target: other
+        range: 16
+```
+
+### Mute all players in the area
+
+See: [Silencio Totalus](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/potter/spells.yml#L2013)
