@@ -35,7 +35,7 @@ Certain strings in a command will be replaced, somewhat following vanilla-style 
 
 ### Reload magic configs via spell
 ```
-ledger:
+reload:
     icon: paper
     category: staff
     hidden: true
