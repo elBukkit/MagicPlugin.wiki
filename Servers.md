@@ -2,6 +2,7 @@
 
 * **mine.elmakers.com** : [elMakers](http://mine.elmakers.com) : The official Magic survival server. Come here to play an evolving Survival experience with heavy Magic and RPG elements.
 * **play.potterworldmc.com** : [Potterworld](http://potterworldmc.com/) : A complete overhaul of Magic for a Harry Potter server. Wands, brooms, magic items, and more! This server has a custom texture pack with custom spell and wand icons.
+* **play.navalclash.net** : [NavalClash](http://navalclash.net/) : A custom coded WW2 server featuring tanks, battleships, submarines, aircraft, helicopters and more. Also uses the new magic "War" default.
 * **play.rsmv.net** : [RSMV](http://www.rsmv.net) : Everything magic! Wands, Spells, Mobs, Recipes, Collectibles, Rituals! + more!!
 * **Mine.4Creation.pro** : [4Creation](http://MC.4Creation.pro) [Trailer](https://www.youtube.com/watch?v=H1DSKdw35Q8&feature=youtu.be) : Faction/Magic: "Take a wand and your enemy is gone."
 * **play.mc-magicstore.ru** : MagicStore : Magic, translated into Russian - dungeons, magic bosses, magic games and more!
