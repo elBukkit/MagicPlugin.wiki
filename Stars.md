@@ -6,6 +6,10 @@ These configs provide lightsabers, force powers, blasters and more.
 
 ## Using
 
+Simply add the following to your plugins/Magic/config.yml on a new line to enable these configs:
+
+`example: stars`
+
 Use `/cast starshop` to see available lightsabers and other items.
 
 ## Combining
