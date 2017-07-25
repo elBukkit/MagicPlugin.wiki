@@ -191,6 +191,14 @@ Additional Information
 -   [Magic Web Site](WebSite)
 -   [Plugin Integration](Integration)
 
+Thanks To
+---------
+
+Magic is developed with [JetBrains IntelliJ](https://www.jetbrains.com/)
+
+<img src="http://mine.elmakers.com/image/intellij.png" width="128"/>
+
+
 Metrics Collection
 ------------------
 
