@@ -1,71 +1,78 @@
 # Frequently Asked Questions
 
-**Q** How do I customize spells and wands?
+**How do I customize spells and wands?** <details><summary>Answer</summary><p>
+Do not edit the files in the "defaults" folder. The files in "plugins/Magic" will override the defaults, so put any customizations you want to make in there. This includes changing default spell behavior, disabling defaults, or adding new spells and wands. 
 
-**A** Do not edit the files in the "defaults" folder. The files in "plugins/Magic" will override the defaults, so put any customizations you want to make in there. This includes changing default spell behavior, disabling defaults, or adding new spells and wands. See [the Customization Section](Customization) for more information.
+Keep in mind that whatever you add to your customized files gets _added_ to the defaults. If you'd like to start completely fresh with your own configs, and/or copy entire spells from the default configs, it's best to disable the defaults via "**load_default_spells: false**" in config.yml.
 
-***
+See [the Customization Section](Customization) for more information.
+</p></details>
 
-**Q** How do players get wands and progress?
+**How can I start making my own spells, wands and recipes?** <details><summary>Answer</summary><p>
+All of the default configs can be seen here: [default configs](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults)
 
-**A** The default configs are survival-oriented, players craft wands and enchant them to rank up. Magic also comes with some [built-in spell and wand shops](NPC), and wands and spells can be sold in dtlTraders, Shopkeepers,[Essentials](Integration) sign shops and possibly other shop plugins.
+This is a great place to start learning about the plugin. The best way to learn is to example a spell you are familiar with in-game to see how it works.
 
-***
+earthquake and singularity are good spells to look at if you're curious how some of the more complex spells work. The [the Customization Section](Customization) is also a good place to start.
+</p></details>
 
-**Q** Why are all the crafting recipes full of nether stars?
+**How can I see crafting recipes?** <details><summary>Answer</summary><p>
+All of the default crafting recipes can be seen here: [crafting configs](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults/crafting)
+</p></details>
 
-**A** I chose nether stars because I consider it an "end game" sort of item, and I want wands to be something players progress to, something they earn. This is configurable, of course!
 
-***
+**Why are all the crafting recipes full of nether stars?** <details><summary>Answer</summary><p>
+I chose nether stars because I consider it an "end game" sort of item, and I want wands to be something players progress to, something they earn. This is configurable, of course!
+</p></details>
 
-**Q** Sometimes my wands randomly stop working!
+**Sometimes my wands randomly stop working!** <details><summary>Answer</summary><p>
+If you are running on CraftBukkit/Spigot 1.7, make sure to use the special [CB Build](http://dev.bukkit.org/plugins/magic/). In particular, creative mode and many plugins will destroy the special custom data attached to wands. Magic works much better on 1.8 servers.
 
-**A** If you are running on CraftBukkit 1.7, make sure to use the special [CB Build](http://dev.bukkit.org/plugins/magic/). In particular, creative mode and many plugins will destroy the special custom data attached to wands. Magic works much better on 1.8 servers.
+If you are running on 1.8 or above, it may be a plugin that is improperly saving and restoring items.
+</p></details>
 
-If you are running on 1.8, it may be a plugin that is improperly saving and restoring items.
+**I can't see [spell icons](https://github.com/elBukkit/MagicPlugin/wiki/Icons) they're just diamond axes!**<details><summary>Answer</summary><p>
+You will need to use the [Resource Pack](ResourcePack) for the spell and wand icons to show up properly.
+</p></details>
 
-***
-
-**Q** The [spell icons](https://github.com/elBukkit/MagicPlugin/wiki/Icons) are tiny, I can barely see them!
-
-**A** You will need to use the [Resource Pack](ResourcePack) for the spell icons to show up properly. It modifies the appearance of the player skull when shown as an inventory icon.
-
-***
-
-**Q** I'm trying to get the [Automata](Automata) to work, what am I doing wrong?
-
-**A** You must first enable command blocks in your server.properties file. Make sure you are not standing in a Towny, Factions PreciousStones, WorldGuard or other protected area. It may be necessary to use a spell like Blob or SuperBlob to generate some "seed" material for the Automata to grow. Some configurations, like Defenders, can be tricky to get going- but if it spawns and dies (announcing, dropping loot, etc), things are probably working as intended.
-
-***
-
-**Q** What is the rank progression?
-
-**A** Wands progress from Beginner, to Student, Apprentice, Master, Engineer, Architect. The Engineer and Architect ranks are locked by default (see below). I use a [customized enchanting.yml](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/examples/elworld/enchanting.yml) on my survival server to tie the wand rank to player rank, but otherwise it is entirely a property of the wand. 
+**What is the rank progression?** <details><summary>Answer</summary><p>
+Wands progress from Beginner, to Student, Apprentice, Master, Engineer, Architect. The Engineer and Architect ranks are locked by default (see below). I use a [customized enchanting.yml](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/examples/elworld/enchanting.yml) on my survival server to tie the wand rank to player rank, but otherwise it is entirely a property of the wand. 
 
 If a player loses their wand, they lose all of their progress.
+</p></details>
 
-***
-
-**Q** How can I enable the Engineering magic?
-
-**A** Because it can unbalance a server economy, be used for mega-griefing, and generally allows player a level of power not normally given to anyone but head architects or other staff with WorldEdit permissions- Engineering magic is off-limits in the default configurations. 
+**How can I enable the Engineering magic?** <details><summary>Answer</summary><p>
+Because it can unbalance a server economy, be used for mega-griefing, and generally allows player a level of power not normally given to anyone but head architects or other staff with WorldEdit permissions- Engineering magic is off-limits in the default configurations. 
 
 When players reach the end of the Master path, they will be prompted to learn Rollback (the "undo" spell). If you wish, you can provide them with this spell via a spell shop- there is an "engineershop" spell built into Magic for this purpose, to be used in a [Citizens NPC](NPC) trait.
 
 Likewise, Architect is locked on the "Absorb" spell, and there is an "architectshop" NPC spell to allow players to unlock the final rank.
+</p></details>
 
-***
-
-**Q** A player has lost their wand, what can I do?
-
-**A** The "restore" command can be used to restore a player's bound wands. This only works if the wands are set to "bound" in the configs and have bound to the player. 
+**A player has lost their wand, what can I do?** <details><summary>Answer</summary><p>
+The "restore" command can be used to restore a player's bound wands. This only works if the wands are set to "bound" in the configs and have bound to the player. 
 
 `/wandp <player> restore`
 
 Will restore a player's wands. Only one wand of each type is saved, so this may not work well for players that keep multiple different wands.
+</p></details>
 
-***
+**How do I allow spells to target NCPs?** <details><summary>Answer</summary><p>
+Spells won't target NPCs by default. You can turn this on by adding "target_npc: true" to a spell's parameters. To turn this on for all spells, use the "default" entry in spells.yml, like so:
+```
+default:
+ parameters:
+   target_npc: true
+```
+</p></details>
 
-**Q** It says wands can be combined on an anvil, but... ?
-
-**A** It should work, but the "result" slot on the anvil will always appear empty. Just click it anyway, and it will combine your wands.
+**The resource pack does not load right away, how can I change that?** <details><summary>Answer</summary><p>
+See this config option from config.yml:
+```
+# This will delay sending resource packs to players. This can mitigate issues with the vanilla
+# client timing out on connect due to RP processing on potato computers.
+# This value is in milliseconds.
+# Set this to 0 to set resource packs immediately on join.
+resource_pack_delay: 2000
+```
+</p></details>
