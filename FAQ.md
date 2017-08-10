@@ -21,6 +21,10 @@ There are a few [user-submitted localization files here](https://github.com/elBu
 See the [Examples](Examples) section.
 </p></details>
 
+**How does Potterworld do X?** <details><summary>Answer</summary><p>
+Potterworld has their own private custom configs loosly based on the potter configs, as well as a host of private, custom plugins. I am not directly affiliated with this server and can't provide any details of what they do there.
+</p></details>
+
 **How can I start making my own spells, wands and recipes?** <details><summary>Answer</summary><p>
 All of the default configs can be seen here: https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults
 
