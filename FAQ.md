@@ -8,18 +8,32 @@ Keep in mind that whatever you add to your customized files gets _added_ to the 
 See [the Customization Section](Customization) for more information.
 </p></details>
 
+**How do I localize the text in this plugin?** <details><summary>Answer</summary><p>
+All of Magic's in-game text can be changed in plugins/Magic/messages.yml
+
+If you wish to localize the entire plugin, you may copy plugins/Magic/defaults/messages.defaults.yml to plugins/Magic/messages.yml and start editing.
+
+There are a few [user-submitted localization files here](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/examples/localizations) that are somewhat out of date, but may be a good place to start if your desired language is there.
+
+</p></details>
+
+**How do I turn on the Harry Potter/Star Wars/Bending/Guns?** <details><summary>Answer</summary><p>
+See the [Examples](Examples) section.
+</p></details>
+
 **How can I start making my own spells, wands and recipes?** <details><summary>Answer</summary><p>
-All of the default configs can be seen here: [default configs](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults)
+All of the default configs can be seen here: https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults
 
 This is a great place to start learning about the plugin. The best way to learn is to example a spell you are familiar with in-game to see how it works.
 
-earthquake and singularity are good spells to look at if you're curious how some of the more complex spells work. The [the Customization Section](Customization) is also a good place to start.
+earthquake and singularity are good spells to look at if you're curious how some of the more complex spells work. The Customization section https://github.com/elBukkit/MagicPlugin/wiki/Customization is also a good place to start.
 </p></details>
 
 **How can I see crafting recipes?** <details><summary>Answer</summary><p>
 All of the default crafting recipes can be seen here: [crafting configs](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults/crafting)
-</p></details>
 
+They are also viewable on your server, in plugins/Magic/defaults/crafting.defaults.yml
+</p></details>
 
 **Why are all the crafting recipes full of nether stars?** <details><summary>Answer</summary><p>
 I chose nether stars because I consider it an "end game" sort of item, and I want wands to be something players progress to, something they earn. This is configurable, of course!
