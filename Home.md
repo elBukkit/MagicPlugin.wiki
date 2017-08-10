@@ -15,6 +15,8 @@ be set to stay with the player if they die. In this way, the spells are
 somewhat bound to a player, but in Magic it is really all about the
 wands.
 
+**START HERE:** [FAQ](FAQ)
+
 **For Players**
 ---------------
 
