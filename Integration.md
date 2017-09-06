@@ -30,6 +30,8 @@ be turned off in config.yml:
     Magic also adds several custom flags, such as blocked-spells and allowed-spells,
     if using WorldGuard 6.2 or above, or using the [WGCustomFlags](http://jenkins.elmakers.com/job/WGCustomFlags/5/com.mewin$WGCustomFlags/) plugin.
 
+    See the [Regions](Regions) section for more information.
+
 <!-- -->
 
 -   [dynmap](http://dev.bukkit.org/bukkit-plugins/dynmap/) : My favorite
