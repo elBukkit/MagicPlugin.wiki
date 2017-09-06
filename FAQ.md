@@ -94,3 +94,13 @@ See this config option from config.yml:
 resource_pack_delay: 2000
 ```
 </p></details>
+
+
+**How do I change it so players can't use specific spells in a region?** <details><summary>Answer</summary><p>
+This can be done using WorldGuard 6.2 or higher, Magic will add some custom flags:
+```
+region flag arena -w world blocked-spells kill,torture
+```
+
+For more info see the [Regions](Regions) section.
+</p></details>
