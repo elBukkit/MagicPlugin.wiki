@@ -3,6 +3,7 @@
 * **mine.elmakers.com** : [elMakers](http://mine.elmakers.com) : The official Magic survival server. Come here to play an evolving Survival experience with heavy Magic and RPG elements.
 * **play.butterbeermc.tk** : [ButterbeerMC](http://Butterbeermc.tk/) : A complete useage of Magic for a Harry Potter server. Wands, brooms, magic items, and more! This server has a custom texture pack with custom spell and wand icons.
 * **play.potterworldmc.com** : [Potterworld](http://potterworldmc.tk/) : A complete overhaul of Magic for a Harry Potter server. Wands, brooms, magic items, and more! This server has a custom texture pack with custom spell and wand icons.
+* **bdserver.fun** : [Information](bdserver.enjin.com) A multiple world server with SMP, CMP, SkyBlock, and more.
 * **aurelia-network.com** : [Rowling's Realm](http://aurelia-network.com) : A completely original Harry Potter experience built off of customized Potter configs. Attend one of four wizarding schools, complete quests, attend classes, and much more.
 * **play.navalclash.net** : [NavalClash](http://navalclash.net/) : A custom coded WW2 server featuring tanks, battleships, submarines, aircraft, helicopters and more. Also uses the new magic "War" default.
 * **play.rsmv.net** : [RSMV](http://www.rsmv.net) : Everything magic! Wands, Spells, Mobs, Recipes, Collectibles, Rituals! + more!!
