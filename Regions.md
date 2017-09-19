@@ -31,3 +31,17 @@ Magic provides the following custom flags:
 * **spell-overrides** Used like the "/wand override" command, can be a powerful tool for making certain spells behave differently in a particular region.
 * **destructible** Can be used to modify which blocks may be destroyed by spells in a specific region.
 * **reflective** Can be used to make specific blocks reflective in a region (spells will bounce off of them)
+
+## Wildcards
+
+In all cases "*" can be used as a wildcard, meaning "all". So "/region flag somewhere blocked-spells *" can be used to prevent casting of all spells in a region.
+
+If for some reason you should need it (generally due to overlapping regions) you can use "-" to mean "none". For example, if you have a region where you want to allow all spells, and then inside of that a higher-priority region where you want to block only specific spells you could do:
+
+```
+/region flag outer allowed-spells *
+/region flag inner blocked-spells blink,fling
+/region flag inner allowed-spells -
+```
+
+This will prevent the inner region from inheriting the * from its parent region.
