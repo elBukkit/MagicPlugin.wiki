@@ -8,12 +8,10 @@ Keep in mind that whatever you add to your customized files gets _added_ to the 
 See [the Customization Section](Customization) for more information.
 </p></details>
 
-**How do I localize the text in this plugin?** <details><summary>Answer</summary><p>
+**How do I localize or change the text in this plugin?** <details><summary>Answer</summary><p>
 All of Magic's in-game text can be changed in plugins/Magic/messages.yml
 
-If you wish to localize the entire plugin, you may copy plugins/Magic/defaults/messages.defaults.yml to plugins/Magic/messages.yml and start editing.
-
-There are a few [user-submitted localization files here](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/examples/localizations) that are somewhat out of date, but may be a good place to start if your desired language is there.
+See [the Messages Section](Messages) for more information.
 
 </p></details>
 
