@@ -13,6 +13,8 @@ See [The page on permissions](Permissions) for detailed permission information.
 -   **/wand enchant \[#levels\]** : Randomly add spells and properties to a wand
 -   **/wand add \<spell\>** : Add a new spell to the currently held
     wand.
+-   **/wand restore** : Restore a player's lost wands
+-   **/wand organize** : Reorganize the spells on a wand
 -   **/wand fill** : Fill a wand with all known (permissible) spells.
 -   **/wand remove \<spell\>** : Remove a spell from the currently held
     wand.
@@ -21,22 +23,25 @@ See [The page on permissions](Permissions) for detailed permission information.
 -   **/wand upgrade \<property\> \<value\>** : Configure wand
     properties, but never lower any values (see below)
 -   **/wand override \<parameter\> \<value\>** : Change the way a wand casts a spell
+-   **/wand bind** : Bind a wand so that only you can hold it
+-   **/wand unbind** : Unbind a wand, including saved backups
 -   **/wand save \<name\>** : Save a wand to a new configuration template
+-   **/wand delete \<id\>** : Delete a saved wand template
 -   **/wand combine \<wand\>** : Add a wand template to an existing wand
     (upgrade it)
--   **/wand add material \<material\>** : Add a new material to the
+-   **/wand add brush \<material\>** : Add a new material to the
     currently held wand.
--   **/wand remove material \<material\>** : Remove a material from the
+-   **/wand remove brush \<material\>** : Remove a material from the
     currently held wand.
 -   **/wand name \<name\>** : Name a wand (note that you can also rename
     a wand on an anvil)
--   **/wand describe** : List all of a wand's properties, advanced, use
-    with "configure"
+-   **/wand describe** : List all of a wand's properties, use with "configure"
 -   **/wand unlock** : Unlock a locked wand to make it editable. ("/wand
     configure locked "true to lock)
 -   **/wand create** : Create a wand out of the item you are holding
 -   **/wand destroy** : Unenchant (**destroy**) the wand you are
     holding.
+-   **/wand duplicate** : Create a copy of the wand you are holding
 -   **/wand enchant xp : Add all of your XP levels (consuming the
     XP) to your wand. Can be used in command blocks for a leveling
     system.**
