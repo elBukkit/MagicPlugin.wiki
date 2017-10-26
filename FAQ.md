@@ -1,5 +1,9 @@
 # Frequently Asked Questions
 
+**My wand is acting weird in creative mode** <details><summary>Answer</summary><p>
+Wands don't really work in creative mode, there's not much I can do about that.
+</p></details>
+
 **How do I customize spells and wands?** <details><summary>Answer</summary><p>
 Do not edit the files in the "defaults" folder. The files in "plugins/Magic" will override the defaults, so put any customizations you want to make in there. This includes changing default spell behavior, disabling defaults, or adding new spells and wands. 
 
