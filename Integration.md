@@ -14,6 +14,8 @@ make [Automata](Automata) naturally spawn.
 
 [MagicArenas](/elBukkit/MagicArenas/wiki) is a simple yet powerful Magic-integrated area/dueling plugin. The main limitation at the moment is that there can be only one winner, it does not easily support team battles.
 
+[HexRPG](https://www.spigotmc.org/resources/hexrpglite-hexrpg-extensive-rpg-plugin.45206/) Players' Intelligence stats will make Magic spells more effective.
+
 Integration With Other Plugins
 ------------------------------
 
