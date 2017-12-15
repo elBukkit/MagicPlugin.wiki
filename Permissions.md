@@ -22,6 +22,7 @@ Players should not need any special permissions. See below for more info.
 This can be limited by negating the following permission nodes:
 
 * -Magic.wand.use : Player may not use a wand
+* -Magic.use.\<wandname\> : Player may not use a specific wand or magic item
 * -Magic.wand.craft : Player may not craft a wand
 * -Magic.cast.* : Player may not cast any spells
 * Magic.cast.\<spellname\> : Player can cast a specific spell
