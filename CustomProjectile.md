@@ -13,6 +13,7 @@ Simulates a projectile by moving and re-targeting.
 | reorient         | true/false     | Set to true to track the player's facing angle while in-flight
 | track_target     | true/false     | Set to true to track the location of the original target entity
 | target_self_timeout | milliseconds   | How long to wait before the projectile may hit the casting player
+| spread | amount | affects projectile accuracy. The lower this is, the more accurate the projectile. a spread of 0 will fire the projectile right where the player is aiming at.
 
 # Reflect/Break Parameters
 | Name             | Values         | Description
