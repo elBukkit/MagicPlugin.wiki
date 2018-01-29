@@ -75,7 +75,13 @@ You are also welcome to download the zip and modify it as you wish, it
 is provided completely free as in everything. Just unzip, modify, re-zip
 and host somewhere public.
 
-Bear in mind you may want to tweak the Magic configuration to match your changes. For instance, the default configuration prevents crafting of the wooden hoe.
+Bear in mind you may want to tweak the Magic configuration to match your changes. The easiest way to customize is to just replace the models in the RP. The linking between the configs and resource packs is basically just a combination of item and durability id.
+
+If you wan to create and add new models, you will want to be familiar with the technique the plugin uses for adding custom models:
+
+https://www.spigotmc.org/wiki/custom-item-models-in-1-9-and-up/
+
+Most of the models in this RP were created using BDCraft Cubik. Beyond this, we can't really support or help with making custom resource packs, there are tutorials available elsewhere for that.
 
 ### Source
 
