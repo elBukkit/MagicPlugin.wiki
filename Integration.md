@@ -51,7 +51,12 @@ be turned off in config.yml:
 <!-- -->
 
 -   [Heroes](http://dev.bukkit.org/bukkit-plugins/heroes/)
-    : Magic adds a graphical skills menu and hotbar items, as well as a skill-based wand for casters. See [the Heroes section](Heroes) for more information
+    : Magic adds a graphical skills menu and hotbar items, as well as a skill-based wand for casters. See [the Heroes section](Heroes) for more information.
+
+<!-- -->
+
+-   [SkillAPI](https://www.spigotmc.org/resources/skillapi.4824/)
+    : Magic can be configured to use SkillAPI mana, and can use SkillAPI attributes in spell configs. See [the SkillAPI section](SkillAPI) for more information.
 
 <!-- -->
 
