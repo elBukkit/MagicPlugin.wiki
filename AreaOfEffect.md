@@ -11,7 +11,7 @@ The AreaOfEffect is a compound targeting action which perform other actions on t
 
 ## Examples
 
-### Reload magic configs via spell
+### Damage all entities within the area
 ```
 aoe:
   icon: tnt
@@ -30,6 +30,7 @@ aoe:
         particle: spell_mob
   parameters:
     target: self
+    target_type: Damageable
     target_source: false
     radius: 5
     y_radius: 3
