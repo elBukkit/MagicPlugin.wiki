@@ -20,7 +20,7 @@ aoe:
     cast:
       - class: AreaOfEffect
         actions:
-          - class: Danage
+          - class: Damage
   effects:
     - class: EffectSingle
       location: origin
