@@ -7,13 +7,7 @@
 Overview
 --------
 
-Magic is a plugin that adds powerful magic wands and items to your
-s do not "know"
-spells, they find, buy, or craft wands that do. Wands may be bound to a
-specific player (meaning no other player may use them), and a wand may
-be set to stay with the player if they die. In this way, the spells are
-somewhat bound to a player, but in Magic it is really all about the
-wands.
+Magic is a plugin that adds powerful magic wands and items to your server!
 
 **Questions? START HERE:** [FAQ](FAQ)
 
