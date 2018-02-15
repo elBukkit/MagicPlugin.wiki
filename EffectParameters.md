@@ -10,7 +10,7 @@ Each effect is configured using a "player" class and several common parameters:
 | color1            | RRGGBB         | The secondary color to use, only applies to some effects (like Fireworks)
 | delay             | milliseconds   | How long to wait before starting the effect
 | effect            | Effect name    | A Bukkit effect, often includes sound and particles
-| sound             | Sound name     | A sound to play, taken from the Bukkit Sound constant
+| sound             | [Sound name](Sound)     | A sound to play, taken from the Bukkit sound constant or sounds.json
 | sound_volume      | 0.0 - 2.0      | The volume at which to play a sound
 | sound_pitch       | 0.0 - 2.0      | The pitch to use for playing a sound
 | particle          | Particle name  | A Particle type to use, taken from a Magic constant
