@@ -26,12 +26,12 @@ You should get a message that the wand was bound to you, and the icon may change
 Now you can add properties to the wand if you want:
 
 ```
+/wand unbind
 /wand configure protection_falling 0.8
 /wand add missile
 /wand add fling
 /wand configure mana_regeneration 40
 /wand configure mana_max 200
-/wand configure bound false
 /wand configure name Superwand
 /wand configure description A super cool wand
 ```
