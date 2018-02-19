@@ -7,21 +7,21 @@
 Overview
 --------
 
-Magic is a plugin that adds powerful magic wands and items to your server!
+Magic is a plugin that adds powerful magic wands and items to your server! Magic also offers a growing progression system, custom mobs, crafting, image maps, and a host of other features.
 
 **Questions? START HERE:** [FAQ](FAQ)
 
 **For Players**
 ---------------
 
-A wand is an item that can know one or more spells. While holding a
+Most spellcasting in Magic is done using a magic wand item. While holding a
 wand, left-click to cast the active spell. Wands that have more than one
 spell will have a "wand inventory" that you can use to quick-change
-spells and manage any number of spells in a single wand. A wand is meant
-to be an item you keep for the rest of your experience, constantly
-adding to it and upgrading it.
+spells and manage any number of spells in a single wand.
 
 Once you have a wand, you upgrade it by interacting with an enchanting table. For more information, see [Progression](Progression).
+
+Wand mechanics, progression, available wands and other features are all up to your server admins, so your experience may vary.
 
 You are welcome to come and play and try out the various aspects of
 wands and spells on any of the [example
@@ -93,24 +93,21 @@ The default Magic experience entails:
 
 -   Players have access to no Magic commands
 -   Players may craft wands of various strengths (blaze rod and nether
-    star being the "real" recipe)
--   Players may find wands in naturally-spawned chests (if using
+    star being the default recipe)
+-   Players may find spell points in naturally-spawned chests (if using
     [MagicWorlds](/elBukkit/MagicWorlds/wiki))
--   Wands start out low-level, but can be upgraded with XP on an
+-   Wands start out low-level, but can be upgraded with SP on an
     enchanting table
--   Wands can be combined on an anvil, bought in Essentials shops,
-    included in Essentials kits, and sold by dtlTraders traders.
--   Wands can be used in other plugins such as ShopKeepers and
-    StarterKit, if using a patched CB (or when 1.8 arrives)
--   Naming a wand on an anvil binds it to the player, and no other
-    player may wield it.
+-   Wands can be bought in Magic or Essentials shops and included in Essentials kits.
+-   Wands can be used in other plugins such as ShopKeepers.
+-   Wands are bound to the player, and no other player may wield it.
 -   Admins can set up quests or other rewards to upgrade or create
     wands.
 -   Wands are indestructible. They will show up on dynmap (if installed)
     so players can find lost wands.
 -   Each wand has an inventory of spells and materials that the player
     can use and manipulate.
--   Wands use a "mana" system for slowly-regenerating magic power.
+-   Wands use a mana system for slowly-regenerating magic power.
 -   All players have access to all spells, if they can find or create a
     wand that has them.
 
@@ -125,8 +122,7 @@ Any of the above may be disabled or modified. Some different options:
 -   Wands come pre-filled with all spells the player has permission to
     use
 -   Reagents instead of mana
--   Other item types for wands (enchanted swords, etc - maybe Bows +
-    enchanted arrows one day)
+-   Other item types for wands (enchanted swords, etc)
 
 For all other information on customization or admin commands, please see
 the [Admin Instructions](Admins) page.
@@ -137,10 +133,6 @@ Magic is primarily meant to be a vanilla add-on, and as such it tries to
 follow the overall themes of Minecraft: Discovery, crafting, and
 freedom. All spells and abilities in Magic revolve around wand items,
 and players are not limited or classified in any way.
-
-Players in Vanilla Minecraft don't level up, other than for the purpose
-of leveling up (enchanting) their items, and such as it is with wands. A
-player that loses their wand is just a normal Steve again.
 
 Magic has no commands that are meant for players to use. There is an
 in-game /spells list, but I don't recommend giving it out. Let players
@@ -201,10 +193,7 @@ Metrics Collection
 [![Magic
 Metrics](http://mcstats.org/signature/magic.png)](http://mcstats.org/plugin/Magic)
 
-This plugin uses [Hidendra's plugin metrics
-system](https://forums.bukkit.org/threads/mcstats-plugin-metrics-r7-easy-advanced-plugin-statistics.77352/).
-The information sent to [mcstats.org](http://mcstats.org) is completely
-anonymous, publicly viewable, and includes the following metrics:
+This plugin uses [bStats](https://bstats.org/plugin/bukkit/Magic) to collect anonymous server metrics, including the following:
 
 -   A unique identifier
 -   The server's version of Java
@@ -216,9 +205,7 @@ anonymous, publicly viewable, and includes the following metrics:
 -   The number of players online
 -   The Metrics version
 
-Opting out of this service can be done by editing plugins/Plugin
-Metrics/config.yml and changing opt-out to true, or by editing this
-plugin's config.yml and changing "metrics\_level" to 0.
+Opting out of this service can be done by editing plugins/Magic/config.yml and changing "metrics\_level" to 0.
 
 Changelog
 ---------
