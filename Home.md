@@ -190,9 +190,6 @@ Magic is developed with [JetBrains IntelliJ](https://www.jetbrains.com/)
 Metrics Collection
 ------------------
 
-[![Magic
-Metrics](http://mcstats.org/signature/magic.png)](http://mcstats.org/plugin/Magic)
-
 This plugin uses [bStats](https://bstats.org/plugin/bukkit/Magic) to collect anonymous server metrics, including the following:
 
 -   A unique identifier
