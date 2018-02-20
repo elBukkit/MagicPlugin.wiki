@@ -37,7 +37,7 @@ version of this website if you'd like.
 For Developers
 --------------
 
-[![API](https://lh5.googleusercontent.com/-lLqzsLCtMtw/U1Gove_SzjI/AAAAAAAAAL8/pjisSqwrpnU/w150-h47-no/API.png)](http://jenkins.elmakers.com/job/MagicAPI/doxygen/)
+[![API](https://lh5.googleusercontent.com/-lLqzsLCtMtw/U1Gove_SzjI/AAAAAAAAAL8/pjisSqwrpnU/w150-h47-no/API.png)](http://jenkins.elmakers.com/job/MagicPlugin/doxygen/)
 [![MagicLib](https://lh5.googleusercontent.com/-L-oWWjJoUC4/U1qJIF0GXpI/AAAAAAAAAS4/p4ClQZJfE4A/w150-h47-no/MagicLib.png)](/elBukkit/MagicLib)[![EffectLib](https://lh5.googleusercontent.com/-y91AM9Kf6Yw/U3b04JgCJpI/AAAAAAAAAYQ/f1izehbweuw/w150-h47-no/EffectLib.png)](http://dev.bukkit.org/EffectLib/)
 
 Magic has a simple but deep API if you'd like to integrate. You can cast
