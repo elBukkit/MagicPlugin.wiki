@@ -93,6 +93,10 @@ be turned off in config.yml:
 
 <!-- -->
 
+-  [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) : Magic will add the following placeholders: magic_path, magic_class, magic_wand and magic_spell.
+
+<!-- -->
+
 -   [Multiverse](http://dev.bukkit.org/bukkit-plugins/multiverse-core/)
     : Magic will respect MV per-world PVP settings
 
