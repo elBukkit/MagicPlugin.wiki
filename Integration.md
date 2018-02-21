@@ -102,6 +102,10 @@ be turned off in config.yml:
 
 <!-- -->
 
+-   [LightAPI](https://www.spigotmc.org/resources/lightapi.4510/) : Magic integrates with LightAPI to provide the Light action and Light spell.
+
+<!-- -->
+
 -   [WGCustomFlags](http://dev.bukkit.org/bukkit-plugins/worldguard-custom-flags/)
     : Magic will add the "allowed-spells" and "blocked-spells" flags,
     for fine-grained, per-region spell permissions. This is no longer required as of WorldGuard 6.2
