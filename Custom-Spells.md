@@ -234,6 +234,7 @@ Right now the current requirements are supported:
 
 * Type: skillapi
   * skill - Requires the player to have the specified SkillAPI skill
+  * class - Requires the player to have the specified SkillAPI class
 
 Here is an example requirement block, which might appear in a spell, Selector or other config. It requires the player to have the skillapi skill **enchanting**
 
