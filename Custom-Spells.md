@@ -227,7 +227,7 @@ Costs are lists of costs required to cast the spell. It is most often just mana,
         mana: 15
 ```
 
-##Requirements
+## Requirements
 Spells can have requirements assigned to them, which much be met in order for the player to purchase and use them. This can be used to create reasearch or teching paths, requiring players to have a certain class, skill, spell, etc, before they can purchase the spell.
 
 Right now the current requirements are supported:
