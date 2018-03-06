@@ -45,7 +45,7 @@ You may use conditionals to check if a player has a specific class or wand:
 ```
 on step on glass:
   player is class "airbender"
-  player has wand "airbending"
+  player is holding wand "airbending"
   make player cast the spell "fling" with "pdy 1 pdx 0 pdz 0 min_speed 5 max_speed 5"
 
 
