@@ -6,7 +6,9 @@ Magic provides events and effects that can be used in Skripts.
 
 ## Cast Event
 
-The cast event is triggered when a player or mob casts a spell. Examples:
+The cast event is triggered when a player or mob casts a spell. You may use the "caster" expression to get the caster entity and the "targets" expression for any targets hit by the spell.
+
+Examples:
 ```
 on cast:
   send "You cast a spell" to caster
@@ -14,6 +16,11 @@ on cast:
 
 on cast spell "missile":
   send "You throw a Magic Missile" to caster
+
+# The casting event triggers before a spell is cast, versus when it finishes
+on casting spell "missile":
+  send "You ready Magic Missile" to caster
+
 ```
 
 ## Cast Effect
@@ -29,4 +36,17 @@ on step on glass:
 
 on death:
   cast "day"
+```
+
+## Conditionals
+
+You may use conditionals to check if a player has a specific class or wand:
+
+```
+on step on glass:
+  player is class "airbender"
+  player has wand "airbending"
+  make player cast the spell "fling" with "pdy 1 pdx 0 pdz 0 min_speed 5 max_speed 5"
+
+
 ```
