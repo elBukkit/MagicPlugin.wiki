@@ -66,6 +66,10 @@ be turned off in config.yml:
 
 <!-- -->
 
+- [Skript](https://github.com/bensku/Skript) : Magic provides cast events and effects for Skript. See the [Skript](Skript) section for more info.
+
+<!-- -->
+
 -   [MobArena](https://www.spigotmc.org/resources/mobarena.34110/)
     : You can use Magic items and mobs in MobArenas, see [the MobArena section](MobArena) for more information.
 
