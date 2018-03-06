@@ -38,6 +38,16 @@ on death:
   cast "day"
 ```
 
+## Spawn Effect
+
+You can spawn magic mobs similar to vanilla mobs, just enclose the mob key in quotes. The "last spawned entity" expression will not work, however. 
+
+```
+on step on stone:
+	player knows spell "kill"
+	spawn a "mutant" 5 meters in front of the player
+```
+
 ## Conditionals
 
 You may use conditionals to check if a player has a specific class, path, wand, item or spell:
