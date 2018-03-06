@@ -21,7 +21,11 @@ on cast spell "missile":
 The cast effect can be used to force a player to cast a spell, or to cast a spell via the console. Examples:
 ```
 on place of sand:
-  make player cast the spell "missile"
+  make player cast the spell "rubberize"
+
+# Use some parameters
+on step on glass:
+  make player cast the spell "fling" with "pdy 1 pdx 0 pdz 0 min_speed 5 max_speed 5"
 
 on death:
   cast "day"
