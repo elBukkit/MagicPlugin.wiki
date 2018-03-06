@@ -8,11 +8,11 @@ Magic provides events and effects that can be used in Skripts.
 
 The cast event is triggered when a player or mob casts a spell. Examples:
 ```
-cast:
+on cast:
   send "You cast a spell" to caster
   damage targets by 20 hearts
 
-cast spell missile:
+on cast spell "missile":
   send "You throw a Magic Missile" to caster
 ```
 
@@ -21,8 +21,8 @@ cast spell missile:
 The cast effect can be used to force a player to cast a spell, or to cast a spell via the console. Examples:
 ```
 on place of sand:
-  make player cast the spell missile
+  make player cast the spell "missile"
 
 on death:
-  cast day
+  cast "day"
 ```
