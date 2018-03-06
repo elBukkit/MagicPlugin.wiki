@@ -40,13 +40,27 @@ on death:
 
 ## Conditionals
 
-You may use conditionals to check if a player has a specific class or wand:
+You may use conditionals to check if a player has a specific class, path, wand, item or spell:
 
 ```
 on step on glass:
+# Check for specific class
   player is class "airbender"
   player is holding wand "airbending"
   make player cast the spell "fling" with "pdy 1 pdx 0 pdz 0 min_speed 5 max_speed 5"
 
+on right click:
+# Check for magic items in hand or armor slots
+  player has "emerald_sword" in offhand
+  player is wearing "magneticleggings"
 
+on right click:
+# Check for specific path, and that the player has a spell
+  player is on path "master"
+  player knows spell "missile"
+
+on right click:
+# Check for having finished specific path, and that the player has a spell
+  player has finished path "master"
+  player knows spell "kill"
 ```
