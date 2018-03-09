@@ -25,38 +25,52 @@ You can also spawn mobs from other plugins or via command blocks by providing a 
 
 You may edit the plugins/Magic/mobs.yml file to add Magic Mobs or customize existing ones, just like you would with spells or wands.
 
-### Spellcasting
+### Triggers
 
-Magic mobs can cast spells using a simple weighted probability table. For example:
+Magic mobs can cast spells or run commands when certain triggers occur.
 
-```
-  cast_interval: 1000
-  cast:
-    webbing: 100
-    poison|3: 100
-    none: 50
-```
+* On a specific interval
+* On death
+* On damage
 
-Every second this mob will randomly choose a spell to cast. There is a chance it will cast nothing, otherwise it will chose to cast "webbing" or "poison level 3".
+For interval triggers, you may specify an interval in milliseconds with the `interval` property.
 
-### Death commands
+Spellcasting uses a probability table to randomly choose a spell to cast, commands use a simple list of commands to run.
 
-Magic mobs can execute commands on death using a list of commands:
+For example:
 
 ```
-  death_commands: 
-  - broadcast A bomb went off!
-  - kill @damagers
+  interval: 5000
+  triggers:
+    death:
+      cast:
+        neutron: 10
+        fury: 50
+      commands: 
+      - broadcast A bomb went off!
+      - kill @damagers
+    interval:
+      cast:
+        missile|4: 20
+        railgun: 10
+        fury: 5
+        none: 20
 ```
 
-Valid parameters include:
+Every second this mob will randomly choose a spell to cast. There is a chance it will cast nothing, otherwise it will chose to cast "Magic Missile level 4" (most often) Railgun (Less often) or Fury (rarely).
+
+On death, this mob will cast either Fury or Neutron (rarely), and execute a list of commands, killing anyone that damaged it and announcing it to the whole server.
+
+### Command Parameters
+
+Valid parameters for commands include:
 * @x, @y, @z, @world for the location of the mob at time of death
 * @name for the name of the mob
 * @killer for the last player to have damaged the mob before death
 * @damager for the player that did the most damage to the mob
 * @damagers for all players that damaged the mob
 
-### Other parameters
+### Other Magic Mob Properties
 
 * name : A custom name for a mob, which is required for most other functionality to work
 * type : The EntityType of this mob, required.
