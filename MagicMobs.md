@@ -25,6 +25,47 @@ You can also spawn mobs from other plugins or via command blocks by providing a 
 
 You may edit the plugins/Magic/mobs.yml file to add Magic Mobs or customize existing ones, just like you would with spells or wands.
 
+### Spellcasting
+
+Magic mobs can cast spells using a simple weighted probability table. For example:
+
+```
+  cast_interval: 1000
+  cast:
+    webbing: 100
+    poison|3: 100
+    none: 50
+```
+
+Every second this mob will randomly choose a spell to cast. There is a chance it will cast nothing, otherwise it will chose to cast "webbing" or "poison level 3".
+
+### Death commands
+
+Magic mobs can execute commands on death using a list of commands:
+
+```
+  death_commands: 
+  - broadcast A bomb went off!
+  - kill @damagers
+```
+
+Valid parameters include:
+* @x, @y, @z, @world for the location of the mob at time of death
+* @name for the name of the mob
+* @killer for the last player to have damaged the mob before death
+* @damager for the player that did the most damage to the mob
+* @damagers for all players that damaged the mob
+
+### Other parameters
+
+* name : A custom name for a mob, which is required for most other functionality to work
+* type : The EntityType of this mob, required.
+* potion_effects : Permanent potion effects can be added
+* aggro : Magic mobs who cast spells or have other special behavior will auto-target players that damage them. use "aggro: true" to turn on this behavior for simple magic mobs as well.
+* health : How much health the mob has
+* default_drops : Set to false to avoid dropping vanilla loot on death
+* drops : A list of custom items to drop on death
+
 ## Mob Spawner Blocks
 
 * NOTE: Due to a vanilla feature, you must be opped to place mob spawners.
