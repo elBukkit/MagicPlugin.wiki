@@ -42,6 +42,10 @@ For example:
 ```
   interval: 5000
   triggers:
+    damage:
+      cast:
+        push|4: 150
+        none: 50
     death:
       cast:
         neutron: 10
@@ -60,6 +64,41 @@ For example:
 Every second this mob will randomly choose a spell to cast. There is a chance it will cast nothing, otherwise it will chose to cast "Magic Missile level 4" (most often) Railgun (Less often) or Fury (rarely).
 
 On death, this mob will cast either Fury or Neutron (rarely), and execute a list of commands, killing anyone that damaged it and announcing it to the whole server.
+
+On damage, the mob may cast Push Level 4.
+
+Trigger definitions can include multiple triggers of the same type, using the "type" property. They may also have certain qualifiers. For example:
+
+```
+  triggers:
+    damage1:
+      type: damage
+      min_health: 100
+      cast:
+        push|4: 150
+        push|3: 100
+        none: 50
+    damage2:
+      type: damage
+      max_health: 100
+      cast:
+        missile|4: 150
+        railgun: 100
+        push|4: 70
+        shell: 20
+        none: 20
+```
+
+This mob will get more aggressive as its health gets lower.
+
+Qualifiers:
+
+* min_health : This trigger will only fire if the mob has at least this much health
+* max_health : This trigger will only fire if the mob has less than this much health
+* min_health_percentage : This trigger will only fire if the mob has at least this much health (as a percentage of max health)
+* max_health_percentage : This trigger will only fire if the mob has less than this much health (as a percentage of max health)
+* min_damage : This trigger will only fire if the mob takes at least this much damage (only valid on damage triggers)
+* max_damage : This trigger will only fire if the mob takes than this amount of damage (only valid on damage triggers)
 
 ### Command Parameters
 
