@@ -10,10 +10,5 @@ Equations can be used in the EquationEffect for custom effects, CustomProjectile
 
 Attributes can be used in equations.
 
-To use equations in "amount" parameters, you need to use ceil function
-
-`
-amount: "rand(ceil(5/2),ceil(10/3))"`
-
 
 TODO: Examples!
