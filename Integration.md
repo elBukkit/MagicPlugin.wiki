@@ -161,3 +161,4 @@ The following plugins may interfere with Magic items, causing them to lose data,
 - AutoSaveWorlds
 - ItemLoreStats
 - dtlTraders
+- Bags2
