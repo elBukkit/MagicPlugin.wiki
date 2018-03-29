@@ -4,6 +4,10 @@ EffectLib is a stand-alone library/plugin that is integrated into Magic directly
 
 If you are a developer, you can use EffectLib directly to create effects in your own plugin. See the [dev.bukkit.org page](http://dev.bukkit.org/bukkit-plugins/effectlib/), my [doxygen docs](http://jenkins.elmakers.com/job/EffectLib/doxygen/), or the [github repo](https://github.com/slikey/EffectLib).
 
+## Effects and Parameters
+
+Please check out the [Reference Manual](http://mine.elmakers.com/reference/#effectlib) for a list of all EffectLib effects and parameters!
+
 ## Debugging Effects
 
 When creating your own effects, it's a good idea to turn this setting on in plugins/Magic/config.yml
