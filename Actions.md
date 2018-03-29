@@ -14,6 +14,8 @@ The action system lets you build your own spells for some really cool custom beh
 
 ### Built in Actions
 
+The following list is out of date and incomplete. Please check out the [Reference Manual](http://mine.elmakers.com/reference/#actions) instead!
+
 I will attempt to maintain a list here of all the built in actions and how to use them. All builtin spell actions can be found in [the source code](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/java/com/elmakers/mine/bukkit/action/builtin), in case I miss any here. Note that "Action" part at the end of the class name can be omitted.
 
 I will also try to add available parameters here, for now you can get a feeling for what's possible by looking in the defaults, or by using /cast with the in-game tab completion.
