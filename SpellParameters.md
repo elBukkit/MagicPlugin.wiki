@@ -2,6 +2,8 @@
 
 There are some base properties of a spell that can't be changed by cast parameters or wand overrides. These properties go at the base level of a spell's configuration, alongside "actions", "effects" and "parameters".
 
+The following list is out of date and incomplete. Please check out the [Reference Manual](http://mine.elmakers.com/reference/#spells) instead!
+
 ## Legend
 
 * material : Taken from the Bukkit Material enum. Cast-insensitive.
