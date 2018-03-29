@@ -22,6 +22,8 @@ parent node.
 
 ## Parameters
 
+The list below is incomplete and out of date. Please check out the [Reference Manual](http://mine.elmakers.com/reference/#wands) instead!
+
 | Name              	  	| Values       | Description
 |---------------------------|--------------|------------------------
 | active_spell				| spell name   | The currently active spell
