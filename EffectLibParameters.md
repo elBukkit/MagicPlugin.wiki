@@ -2,6 +2,11 @@ EffectLib effects can be used via an "effectlib" block. The only required parame
 
 You can use the "fxdemo" spell in-game to preview all of the available effects, or just browse through the [doxygen documentation](http://jenkins.elmakers.com/job/EffectLib/doxygen/namespacede_1_1slikey_1_1effectlib_1_1effect.html).
 
+
+Please check out the [Reference Manual](http://mine.elmakers.com/reference/#effectlib) for a list of all EffectLib effects and parameters!
+
+The list below is incomplete and out of date.
+
 Each effect has its own set of parameters. There are a few common ones:
 
 # Common parameters
