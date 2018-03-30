@@ -84,6 +84,9 @@ be turned off in config.yml:
 -   [GriefPrevention](http://dev.bukkit.org/bukkit-plugins/grief-prevention/) : Magic
     will respect build permissions for GriefPrevention claims.
 
+-   [Citadel](https://www.spigotmc.org/resources/citadel.3224/) : Magic
+    will not allow spells to break reinforced blocks.
+
 -   [Lockette](http://dev.bukkit.org/bukkit-plugins/lockette/) : Magic
     will not allow building over a Lockette chest or door.
 
