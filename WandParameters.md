@@ -22,55 +22,7 @@ parent node.
 
 ## Parameters
 
-The list below is incomplete and out of date. Please check out the [Reference Manual](http://mine.elmakers.com/reference/#wands) instead!
-
-| Name              	  	| Values       | Description
-|---------------------------|--------------|------------------------
-| active_spell				| spell name   | The currently active spell
-| active_material			| material     | The currently active material brush
-| mana						| integer      | Current stored mana
-| mana_regeneration			| integer      | Mana regeneration per second
-| mana_max					| integer      | Maximum Mana
-| bound						| TODO         | 
-| uses						| TODO         | 
-| upgrade					| TODO         | 
-| indestructible			| TODO         | 
-| cost_reduction			| TODO         | 
-| cooldown_reduction		| TODO         | 
-| effect_bubbles			| TODO         | 
-| effect_color				|  TODO         | 
-| effect_particle			| TODO         | 
-| effect_particle_count		| TODO         | 
-| effect_particle_data		| TODO         | 
-| effect_particle_interval	|  TODO         | 
-| effect_sound				| TODO         | 
-| effect_sound_interval		| TODO         | 
-| effect_sound_pitch		| TODO         | 
-| effect_sound_volume		| TODO         | 
-| haste						|  TODO         | 
-| health_regeneration		| TODO         | 
-| hunger_regeneration		|  TODO         | 
-| icon						| TODO         | 
-| mode						| TODO         | 
-| keep						| TODO         | 
-| locked					| TODO         | 
-| quiet						|  TODO         | 
-| power						|  TODO         | 
-| protection				| TODO         | 
-| protection_physical		| TODO         | 
-| protection_projectiles	|  TODO         | 
-| protection_falling		| TODO         | 
-| protection_fire			| TODO         | 
-| protection_explosions		| TODO         | 
-| materials					| TODO         | 
-| spells					|  TODO         | 
-| id						| TODO         | 
-| owner						| TODO         | 
-| name						| TODO         | 
-| description				| TODO         | 
-| template					| TODO         | 
-| organize					| TODO         | 
-| fill 						| TODO         | 
+Please check out the [Reference Manual](http://mine.elmakers.com/reference/#wands) for descriptions of all wand parameters!
 
 # Messages
 
