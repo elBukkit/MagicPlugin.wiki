@@ -10,6 +10,7 @@ Overview
 Magic is a plugin that adds powerful magic wands and items to your server! Magic also offers a growing progression system, custom mobs, crafting, image maps, and a host of other features.
 
 **Questions? START HERE:** [FAQ](FAQ)
+**Customizing?** Check out [the reference manual](http://mine.elmakers.com/reference/)!
 
 **For Players**
 ---------------
