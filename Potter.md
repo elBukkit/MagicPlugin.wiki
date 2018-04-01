@@ -96,3 +96,7 @@ You would need to set up 6 more of these NPCs for each of the following graduati
 Potter spells and wands can be seen here:
 
 http://mine.elmakers.com/?example=potter#spells
+
+## BetterPotter 
+
+[BetterPotter](https://github.com/MineStein/BetterPotter) is an expansion to the example Potter configs built into Magic. they are adaptable, largely modular by design, and more lore-accurate to Harry Potter. 
