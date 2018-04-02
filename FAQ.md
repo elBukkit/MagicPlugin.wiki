@@ -8,6 +8,16 @@ Keep in mind that whatever you add to your customized files gets _added_ to the 
 See [the Customization Section](Customization) for more information.
 </p></details>
 
+**I'm getting errors from my configs!** <details><summary>Answer</summary><p>
+First, check to make sure you are using spaces in your yaml configs, and not tabs.
+
+It's a good idea to get an editor that understands Yaml, rather than using something like Notepad.
+
+Also make sure you do not have any leading spaces at the top level, `example: potter` is good, ` example potter` is not.
+
+Try to use a [Yaml validation tool](http://yaml-online-parser.appspot.com) to see where your errors are before asking for help.
+</p></details>
+
 **My wand is acting weird in creative mode** <details><summary>Answer</summary><p>
 Wands don't really work in creative mode, there's not much I can do about that.
 </p></details>
