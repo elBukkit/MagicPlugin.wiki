@@ -8,4 +8,4 @@ Paths have lists of spells available for each rank, as well as other properties 
 
 Detailed documentation may be added here eventually, for now please refer to the well-documented default builtin paths file:
 
-https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/paths/defaults.yml#L31
+https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults/paths
