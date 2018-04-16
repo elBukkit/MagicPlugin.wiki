@@ -1,5 +1,3 @@
-# Classes
-
 Classes in Magic are a way to store data on a player in a segmented way. 
 
 Magic was originally an item-based plugin, spells, mana and everything else were stored on the wand item.
