@@ -1,4 +1,4 @@
-The "mauto" command may be used to add automatic blocks, or automata, to your world, These share a common base with the "block monster"[automata](Automata), we apologize if the naming is confusing!
+The "mauto" command may be used to add automatic blocks, or automata, to your world, These share a common base with the "block monster" [automata](Automata), we apologize if the naming is confusing!
 
 Automata are active anytime their chunk is loaded, and deactivate when the chunk unloads. When deactivating, they will cancel their effects and despawn any mobs they had spawned.
 
