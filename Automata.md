@@ -1,29 +1,14 @@
 Automata
 --------
 
-An "automaton" is a magical being make of blocks. Automata are a new
-work-in-progress feature of magic (completely optional) meant to bring a
-new challenge and form of gameplay to Minecraft. One "issue" with Magic
-is that a player may progress to be too powerful for any real
-challenge - Automata are meant to correct that problem.
+An "automaton" is a magical being make of blocks. Automata are a completely optional feature, meant to bring a
+new challenge and form of gameplay to Minecraft. 
 
 [![Automata Video](http://img.youtube.com/vi/LhffLRWoIBc/0.jpg)](http://www.youtube.com/watch?v=LhffLRWoIBc)
 
-### Anatomy
+### Destroying Automata
 
-Automata are made up of three components:
-
--   **The soul** : A spell that defines their shape, size and behavior -
-    always a variant of AnimateSpell.
--   **The heart** : A redstone block, their power source.
--   **The brain** : A command block (looks like HAL with the Magic
-    [Resource Pack](ResourcePack)), responsible for casting their
-    "soul" spell.
-
-The heart powers the brain, the two will always be found next to each
-other. Destroying either one will kill the Automata. Some variations may
-also be "starved", if you destroy all of the Automata's source blocks
-around the heart and brain.
+To destroy an automata, you must use block-destroying spells such as Blast. Once enough of their blocks have been destroyed, the automata will die.
 
 ### The Soul
 
@@ -35,15 +20,13 @@ are a very interesting subject and I suggest you read up- though it's
 not required, and there won't be a test :)
 
 Just know that SimulateSpell will shuffle around blocks of a certain
-type within a certain radius. Depending on the ruleset, the blocks may
-or may not get "cleaned up" as the Automata moves around.
+type within a certain radius. If all goes well, the blocks will get cleaned up as the Automata moves around.
+
+Some automata like Virus and Worm grow very large, though.
 
 The SimulateSpell also does a couple of extra things:
 
--   It will "toggle" the automata's heart, destroying it and re-creating
-    it a tick or so later. This keeps the Automata alive by casting the
-    Animate spell again.
--   It will find a new location for the automata's heart and brain.
+-   It will find a new location to target.
     Different variations work differently, but most will target the
     nearest Player or Automata and try to move in its direction
 -   It may cast some other spell towards the direction the Automata is
@@ -71,13 +54,6 @@ There are also performance-related glitches when this happens, due to
 both of them sharing the same Mage. They will, for instance, share a
 single dynmap marker- meaning it will bounce around on the map if two
 "Hunter gold block" automata are active at the same time.
-
-While simulating, the heart and brain are temporarily converted to the
-native block type, so they "participate" in the simulation. The spell
-will make every attempt to relocate them to a new spot that fits within
-the simulation rules. However, if it can not find such two blocks next
-to each other, it may "cheat" and add an extra block for the heart,
-versus allowing itself to self-destruct.
 
 ### Spawning Automata
 
@@ -134,9 +110,6 @@ for details.
 
 Warnings
 --------
-
-Automata are work-in-progress, there may be bugs, issues or performance
-concerns- use at your own risk!
 
 Several automata, particularly the Worm and Virus, are potentially very
 messy. I would not call them destructive per se, they will cover the
