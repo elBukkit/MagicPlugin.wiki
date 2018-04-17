@@ -6,7 +6,7 @@ new challenge and form of gameplay to Minecraft.
 
 [![Automata Video](http://img.youtube.com/vi/LhffLRWoIBc/0.jpg)](http://www.youtube.com/watch?v=LhffLRWoIBc)
 
-Magic has a more generic superset of Automata, ["automatic blocks"](Automatic Blocks) which can be used to spawn mobs, add effects to the world, or other special behaviors.
+Magic has a more generic superset of Automata, ["automatic blocks"](AutomaticBlocks) which can be used to spawn mobs, add effects to the world, or other special behaviors.
 
 ### Destroying Automata
 
