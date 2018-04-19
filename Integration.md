@@ -2,7 +2,7 @@ Plugins that Integrate With Magic
 ---------------------------------
 
 Other plugins may use [Magic's
-API](http://jenkins.elmakers.com/job/MagicAPI/doxygen/) to integrate for
+API](http://jenkins.elmakers.com/job/MagicPlugin/doxygen/) to integrate for
 casting spells, creating wands, and other functionality.
 
 [![MagicWorlds](https://lh5.googleusercontent.com/-nWsjLZgXpmQ/U1GoyyHINtI/AAAAAAAAANI/mr6uQ8U6mOc/w150-h47-no/MagicWorlds.png)](/elBukkit/MagicWorlds/wiki)
