@@ -6,6 +6,6 @@ Paths are defined in paths.yml, new paths can be added there or default paths mo
 
 Paths have lists of spells available for each rank, as well as other properties like mana benefits, special effects used when ranking up, and more.
 
-Detailed documentation may be added here eventually, for now please refer to the well-documented default builtin paths file:
+Detailed documentation may be added here eventually, for now please refer to the well-documented survival paths:
 
-https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults/paths
+https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/examples/survival/paths

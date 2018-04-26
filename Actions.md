@@ -10,7 +10,7 @@ This means that any spell has the potential to get "batched" for delayed process
 
 ## Create your own spells
 
-The action system lets you build your own spells for some really cool custom behavior! Take a look through the [default spell configurations](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/spells/) to get a feel for what's possible. In particular, there are a few spells (laser, singularity, magichat) that are documented pretty well, I'm hoping to do better with that in the future.
+The action system lets you build your own spells for some really cool custom behavior! Take a look through the [survival spell configurations](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/survival/spells/) to get a feel for what's possible. In particular, there are a few spells (laser, singularity, magichat) that are documented pretty well, I'm hoping to do better with that in the future.
 
 ### Built in Actions
 

@@ -42,7 +42,7 @@ Otherwise, spells use the **icon** property as their icon. When a spell is not a
     upgrade_required_casts: 40
 ```
 
-Spells can have upgrades. Upgrade spells are defined using the pipe character |, so "missile|2" is Magic Missile Level 2. Spell upgrades inherit from the previous level, meaning they have all of the same properties unless overridden. For example, as [Magic Missile](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/spells/missile.yml#L108) levels up its range and damage increase.
+Spells can have upgrades. Upgrade spells are defined using the pipe character |, so "missile|2" is Magic Missile Level 2. Spell upgrades inherit from the previous level, meaning they have all of the same properties unless overridden. For example, as [Magic Missile](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/survival/spells/missile.yml#L108) levels up its range and damage increase.
 
 These properties define how upgrading works- in this case for Magic Missile to upgrade, you must be on the "Beginner" path and have cast the spell successfully 40 times.
 
@@ -72,17 +72,17 @@ As Magic Missile levels up, its SP cooldown increases until it is on par with ot
 
 ### In-Game Text
 
-To make localization easier, Magic tries to put all in-game text in messages.yml. Each spell's name and description can be found under [the "spells" section](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/messages/spells.yml#L1).
+To make localization easier, Magic tries to put all in-game text in messages.yml. Each spell's name and description can be found under [the "spells" section](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/survival/messages/spells.yml#L1).
 
 However, for convenience you may also put a **name** and **description** property in a spell's base properties.
 
 ### Spell Classses
 
-Some older spells, such as[Levitate](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/spells/levitate.yml#L10), use a class property like this:
+Some older spells, such as [SuperBlob](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/survival/spells/superblob.yml#L10), use a class property like this:
 
 ```
-levitate:
-    class: LevitateSpell
+superblob:
+    class: ConstructSpell
 ```
 
 These spells predate the action system, and cannot use actions or have an **actions** section. 
@@ -177,7 +177,7 @@ The **tick** effect list is a special set of effects used by the CustomProjectil
 
 In this case, we are showing a single **particle**, whose names come from [the EffectLib particle enum](https://github.com/Slikey/EffectLib/blob/master/src/main/java/de/slikey/effectlib/util/ParticleEffect.java).
 
-Magic Missile has several other effect blocks, too many to list here. It has special effects for headshots, hitting blocks, etc. If you're curious, take a look at [the configs].(https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/spells/missile.yml#L18).
+Magic Missile has several other effect blocks, too many to list here. It has special effects for headshots, hitting blocks, etc. If you're curious, take a look at [the configs].(https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/survival/spells/missile.yml#L18).
 
 ## Parameters
 

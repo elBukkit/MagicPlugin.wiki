@@ -38,7 +38,7 @@ Potterworld has their own private custom configs loosly based on the potter conf
 </p></details>
 
 **How can I start making my own spells, wands and recipes?** <details><summary>Answer</summary><p>
-All of the default configs can be seen here: https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults
+All of the survival configs can be seen here: https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/examples/survival
 
 This is a great place to start learning about the plugin. The best way to learn is to example a spell you are familiar with in-game to see how it works.
 
@@ -46,7 +46,7 @@ earthquake and singularity are good spells to look at if you're curious how some
 </p></details>
 
 **How can I see crafting recipes?** <details><summary>Answer</summary><p>
-All of the default crafting recipes can be seen here: [crafting configs](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults/crafting)
+All of the survival crafting recipes can be seen here: [crafting configs](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/examples/survival/crafting)
 
 They are also viewable on your server, in plugins/Magic/defaults/crafting.defaults.yml
 </p></details>

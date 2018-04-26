@@ -74,7 +74,7 @@ The rest of the folders correspond to your configs. You can make customizations 
 
 ## Simple Customizations
 
-See the default [config.yml](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/config.yml) file for some examples of things admins commonly want to change. The [config defaults](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/config/) list all of the default settings, with explanations of each.
+See the [default configs](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults/config/defaults.yml) file for some examples of things admins commonly want to change. The [config defaults](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults/config/) list all of the default settings, with explanations of each.
 
 There is also an example [spells.yml](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/examples/customized/spells.yml) file were you can look at some of the common simple spell customizations you can make.
 
@@ -89,7 +89,7 @@ battle:
 ```
 
 Reference
-[crafting defaults](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults/crafting) to see all of the recipes that are included by default.
+[survival crafting recipes](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/examples/survival/crafting) to see all of the recipes that are included by default.
 
 ### Customizing Spells
 
@@ -109,8 +109,8 @@ blast:
 ```
 
 Take a look at the
-[spell defaults](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/defaults/spells) that Magic generates at first run. It contains a list of spells,
-that players can use in-game, configured from building-block spells.
+[spell defaults](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/examples/survival/spells) that Magic generates at first run. It contains a list of spells,
+that players can use in-game, configured from building-block actions.
 
 The default configuration files have detailed instructions on use, as
 well as descriptions of all available options.

@@ -1,8 +1,8 @@
 # Wand Customization
 
-Every wand is a unique item, though they may be created from templates. The builtin templates can be found here:
+Every wand is a unique item, though they may be created from templates. The survival templates can be found here:
 
-https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/wands/
+https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/survival/wands/
 
 Any of the parameters below may be used in a template, or applied to a wand in-game via any of the following commands
 
