@@ -1,4 +1,4 @@
-Magic 5.4 brings a new system for wand progression that replaces enchanting wands. Broomsticks still use the enchanting system.
+Magic has a builtin system for progression that focuses on successfully using a variety of spells, while preventing quick grinding.
 
 ## Collecting Spell Points
 
