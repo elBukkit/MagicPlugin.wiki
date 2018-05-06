@@ -8,6 +8,8 @@ By default, players can unlock these options with [Spell Points](SpellPoints). O
 
 # Donation Shops
 
+![Donation Shop](https://i.imgur.com/cOd8Svz.png)
+
 Since they are all EULA-compliant, these vanity items are a great way to bring in some donation money.
 
 It is easy to disable the in-game purchases, by putting this in your spells.yml:
