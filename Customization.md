@@ -1,7 +1,19 @@
-### Customizing Magic
+# Customizing Magic
 
 Magic is completely customizable. Plugin behavior, available spells and
 wands, and all in-game text can be customized.
+
+**My edits are not working!**
+
+Please read the files you're editing. There are comments at the top of the files that explain how things work.
+
+Most importantly, don't edit the files in plugins/Magic/defaults. 
+
+Those are there for reference, and will be overwritten on restart. They represent the current set of configs, including defaults and your edits.
+
+Your edits go in plugins/Magic, if that's confusing please keep reading.
+
+## Default Survival Configs
 
 If you don't need to customize a specific aspect of Magic, it helps to
 leave that file alone, this way you will get the benefit of easy
