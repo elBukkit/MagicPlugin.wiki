@@ -11,24 +11,13 @@ if you like. A basic example would be:
 Lightning: 
   Cooldown: 10 
   Skills: 
-  - cmd 'castp $world,$boss_x,$boss_z,$mobuuid lightning' >0 1
+  - cmd 'castp <mob.uuid> lightning' >0 1
 ```
 
 This will have the mob cast Lighting. The spell will be cast in whatever
-direction the mob is facing, as if the mob cast it. You can modify this
-behavior if you want by providing a direct target location and/or source
-location:
+direction the mob is facing, as if the mob cast it.
 
-```
-Lightning: 
-  Cooldown: 10 
-  Skills: 
-  - cmd 'castp $world,\$boss_x,\$boss_z,$mobuuid lightning pworld $world px
-$boss_x py $boss_y pz $boss_z tx $player_x ty $player_y tz
-$player_z' \>0 1
-```
-
-The special "$world,$boss_x,$boss_z,$mobuuid" in place of a player
+The special "<mob.uuid>" in place of a player
 name tells magic to create a Mage for the mob's entity. This will make
 the mob function just like a Player casting spells. This means you can
 use Counterspell on it (it has an undo queue), you can cast Curse on it
