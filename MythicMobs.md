@@ -3,8 +3,8 @@
 [![EffectLib Video](http://img.youtube.com/vi/28P-aWT0yJE/0.jpg)](http://www.youtube.com/watch?v=28P-aWT0yJE)
 
 You can use the "cmd" Skill in MythicsMobs to have mobs cast spells.
-This is Work-In-Progess, but you can [see the configs I'm using
-here](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/examples/MythicMobs-2.0/Skills/MagicSkills.yml#L53)
+You can check out an [example skills config
+here](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/examples/MythicMobs-2.0/Skills/MagicSkills.yml)
 if you like. A basic example would be:
 
 ```
