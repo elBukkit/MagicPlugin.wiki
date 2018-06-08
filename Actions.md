@@ -22,7 +22,7 @@ If you can't seem to get the effect you want, and have a bit of Java/Bukkit expe
 
 This will let you mix your custom actions in with the builtin actions!
 
-All you need to do is to implement the [SpellAction](http://jenkins.elmakers.com/job/MagicAPI/doxygen/interfacecom_1_1elmakers_1_1mine_1_1bukkit_1_1api_1_1action_1_1_spell_action.html) interface found in MagicAPI. Alternately, you can extend [BaseSpellAction](http://jenkins.elmakers.com/job/MagicLib/doxygen/classcom_1_1elmakers_1_1mine_1_1bukkit_1_1action_1_1_base_spell_action.html) in MagicLib, which takes care of some of the boilerplate cod for you.
+All you need to do is to implement the [SpellAction](http://jenkins.elmakers.com/job/MagicAPI/doxygen/interfacecom_1_1elmakers_1_1mine_1_1bukkit_1_1api_1_1action_1_1_spell_action.html) interface found in MagicAPI. Alternately, you can extend [BaseSpellAction](http://jenkins.elmakers.com/job/MagicLib/doxygen/classcom_1_1elmakers_1_1mine_1_1bukkit_1_1action_1_1_base_spell_action.html) in MagicLib, which takes care of some of the boilerplate code for you.
 
 ### Action anatomy
 
