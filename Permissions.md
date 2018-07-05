@@ -59,6 +59,7 @@ There are several permissions that ops have by default that will let them bypass
 * Magic.bypass : The player may bypass other permission checks
 * Magic.wand.override_drop : The player may drop undroppable wands and put them in chests
 * Magic.wand.override_locked : The player may reconfigured locked wands
+* Magic.wand.override_stash : The player may place a bound wand into a chest
 * Magic.wand.use.protected : Player can use a wand with the "protected" flag set, meaning they are invincible
 * Magic.wand.use.powered : Player can use a wand with the "powered" flag set, meaning they bypass certain restrictions
 
