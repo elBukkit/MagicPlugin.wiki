@@ -55,3 +55,29 @@ This is called for each action after the entire spell cast is complete, and is a
 Most spells only need to override "prepare" and "perform". The "prepare" method is passed a ConfigurationSection, which can be used to read in the action's parameters.
 
 Both "prepare" and "perform" are passed a [CastContext](http://jenkins.elmakers.com/job/MagicAPI/doxygen/interfacecom_1_1elmakers_1_1mine_1_1bukkit_1_1api_1_1action_1_1_cast_context.html) object. This object is how you interact with all of the core Magic functionality- such as the undo system. Methods are constantly added to CastContext as needed by the builtin actions, so there is quite a bit there you can make use of.
+
+## Action Flow
+
+Normally actions in a spell are processed "serially"- that is, one at a time, in a row.
+
+If an action takes some time to complete (Delay action, in-flight Projectile, etc) the spell will sit and wait on that action until it completes.
+
+Sometimes you'd like more than one thing to happen at a time in a spell.
+There are a few different actions that can do that:
+- **Multiply**: Kind of like "Repeat" except all of the "cloned" actions run at the same time (in parallel) instead of one after another (in serial)
+- **Parallel**: Runs all of the actions in its "actions" list separately, in parallel
+- **Asynchronous**: Runs its actions list as normal (serially, one after another) except it does this in parallel with the rest of the spell- so an Asynchronous action always completely immediately, no matter how longer the actions inside it really take
+
+Then there is this kind of odd case of the **Serial** action- this is basically just used to group actions together. Mainly this is used in "Parallel", since that one takes each action in its list as a separate "thread" to run, Serial may be used to group several actions together that you want to run one after another in parallel with other actions.
+
+To try and tie all that together with an example- what does the Chain Lightning spell do?
+
+It launches a projectile, when that projectile hits it does an AreaOfEffect.
+
+AOE will run actions for each target in a radius, but we want to spawn a new projectile towards each of those targets. 
+
+However, we want them to all fly at once, rather than one firing, waiting for hit, then another firing, etc.
+
+That is what the Asynchronous action does, it makes all of the chained projectiles fly at once.
+
+Similarly Meteor Shower uses Multiply to launch several meteors at once.
