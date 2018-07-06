@@ -70,7 +70,7 @@ There are a few different actions that can do that:
 
 Then there is this kind of odd case of the **Serial** action- this is basically just used to group actions together. Mainly this is used in "Parallel", since that one takes each action in its list as a separate "thread" to run, Serial may be used to group several actions together that you want to run one after another in parallel with other actions.
 
-To try and tie all that together with an example- what does the Chain Lightning spell do?
+To try and tie all that together with an example- what does the [Chain Lightning](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/survival/spells/chainlightning.yml) spell do?
 
 It launches a projectile, when that projectile hits it does an AreaOfEffect.
 
@@ -80,4 +80,4 @@ However, we want them to all fly at once, rather than one firing, waiting for hi
 
 That is what the Asynchronous action does, it makes all of the chained projectiles fly at once.
 
-Similarly Meteor Shower uses Multiply to launch several meteors at once.
+Similarly [Meteor Shower](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/survival/spells/meteor.yml) uses Multiply to launch several meteors at once.
