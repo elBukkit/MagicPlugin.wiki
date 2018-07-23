@@ -4,6 +4,18 @@ Spells in Magic can be very complex, creating one from scratch is often intimida
 
 Spells in Magic are like scripted events, they can contain complex rules, actions and logic allowing you to create a huge variety of visual and game effects.
 
+## Tools and Reference
+
+After reading through the following tutorial, it will be useful to know there are a few web tools available to help:
+
+* [Sandbox Editor](http://sandbox.elmakers.com/) A config editor for spells with error checking, syntax highlighting and auto-completion. Spells made in this editor can be tested in-game at the sandbox.elmakers.com development server. For pre-13, use [the legacy editor](http://mine.elmakers.com/legacy/editor/), but there is no sandbox server available.
+
+* [Reference Guide](http://reference.elmakers.com/) Detailed reference guide for all spell parameters, actions, effects and everything else mentioned in this guide. [Legacy version](http://mine.elmakers.com/legacy/reference/) for pre-1.13
+
+* [Default survival spell list](http://mine.elmakers.com/#spells) See high-level info on builtin survival spells, and translate in-game names to key names to find the right configs.
+
+## Tutorial
+
 For this tutorial, we will start by looking at the Magic Missile spell, breaking it down piece by piece.
 
 ## Spell Anatomy
