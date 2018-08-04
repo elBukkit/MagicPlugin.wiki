@@ -48,7 +48,7 @@ There are a few top-level parameters that can be used in a selector:
     - .... see options section below!
 ```
 
-* `show_unavailable: true/false, whether or not unavailable options should be shown or hidden entirely.
+* `show_unavailable`: true/false, whether or not unavailable options should be shown or hidden entirely.
 * `confirm`: true/false, whether or not there should be confirmation screen before the selection is finalized.
 * `confirm_filler`: A Material type used to fill in empty space in the confirmation screen.
 * `auto_close`: true/false, whether the shop should automatically close after the player has selected an opion.
