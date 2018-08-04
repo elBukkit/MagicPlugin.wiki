@@ -1,6 +1,6 @@
 # Magic Shops
 
-Magic supports various forms of server GUI shops via the Shop action. Like all scripted events in Magic, shops exist in the form of spells.
+Magic supports various forms of server GUI shops via the [Shop](http://reference.elmakers.com/#actions.shop) action. Like all scripted events in Magic, shops exist in the form of spells.
 
 See [itemshop](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/survival/spells/itemshop.yml) for a simple example. There are also many examples included in the [elMakers dev server configs](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/examples/elworld/spells.yml#L2909)
 
