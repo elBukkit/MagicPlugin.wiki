@@ -4,6 +4,8 @@ Magic supports various forms of server GUI shops via the [Shop](http://reference
 
 See [itemshop](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/survival/spells/itemshop.yml) for a simple example. There are also many examples included in the [elMakers dev server configs](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/examples/elworld/spells.yml#L2909)
 
+Under the hood, the Shop action re-works its parameters into expanded Selector parameters.
+
 ## Creating a Custom Shop
 
 Making a custom shop is pretty easy if you inherit from the[buyshop](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/survival/spells/buyshop.yml) or [sellshop](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/survival/spells/sellshop.yml) spells. 
@@ -40,6 +42,7 @@ Other parameters include:
 * `confirm`: true/false, whether or not there should be confirmation screen before the purchase is finalized.
 * `confirm_filler`: A Material type used to fill in empty space in the confirmation screen.
 * `auto_close`: true/false, whether the shop should automatically close after a purchase is complete. Set this to false to make shops where large amounts of items can be bought or sold quickly.
+* `sell`: Set to true to have this shop sell items rather than buy items. Under the hood this re-writes many of the Selector parameters to flip around costs and results.
 
 ## The Items List
 
