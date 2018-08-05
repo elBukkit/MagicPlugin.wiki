@@ -72,6 +72,31 @@ Each item in a shop can have a few different properties:
 
 A simple `none` can be put in the item list for an empty slot, allowing you to organize your shops.
 
+## Changing Prices
+
+Changing prices on the default builtin shops can be done two different ways.
+
+### Item Shops
+
+For simple item shops, it's best to change the value of the item rather than change the cost in each shop that sells it. This way your server has consistent prices across shops.
+
+This can be done in items.yml, by adding a config like this:
+
+```
+emerald:
+  worth: 1000
+```
+
+or in-game, by holding the item you want to set the value for, and typing `/mitem save emerald 1000`
+
+### Wands and other complex shops
+
+For non-items, such as wands or spells, the shop most likely has the prices built in. In this case you override the prices like you would any other spells' parameters- find the default configs, copy it to your Magic/spells folder and edit it.
+
+For instance, look at the [magicitemshop](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/survival/spells/magicitemshop.yml), it has prices listed for each item. Simply copy that file to your spells folder (or paste it in spells.yml if you prefer) and edit the prices as you wish.
+
+This is also how you can add and remove items from a shop.
+
 ## The Selector Action
 
 The Shop action extend Selector, providing a more simplified way to set up shops that mirrors the now-deprecated ItemShop action.
