@@ -37,12 +37,20 @@ See the [Examples](Examples) section.
 Potterworld has their own private custom configs loosly based on the potter configs, as well as a host of private, custom plugins. I am not directly affiliated with this server and can't provide any details of what they do there.
 </p></details>
 
+**How do I change shop prices?** <details><summary>Answer</summary><p>
+
+See here for information on customizing shops: [Shops](https://github.com/elBukkit/MagicPlugin/wiki/Shops#changing-prices)
+
+</p></details>
+
 **How can I start making my own spells, wands and recipes?** <details><summary>Answer</summary><p>
 All of the survival configs can be seen here: https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/examples/survival
 
 This is a great place to start learning about the plugin. The best way to learn is to example a spell you are familiar with in-game to see how it works.
 
 earthquake and singularity are good spells to look at if you're curious how some of the more complex spells work. The Customization section https://github.com/elBukkit/MagicPlugin/wiki/Customization is also a good place to start.
+
+You can also visit the [elMakers sandbox server](http://sandbox.elmakers.com) for a live spell editor that has syntax highlighting error detection, auto-complete, and lets you test your spells out live on the server at `sandbox.elmakers.com`.
 </p></details>
 
 **How can I see crafting recipes?** <details><summary>Answer</summary><p>
