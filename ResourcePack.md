@@ -13,6 +13,8 @@ resource_pack: ""
 
 You can also set the `resource_pack` option to a URL for your own resource pack if you have a custom one and still want Magic to manage it.
 
+## Skull Icons
+
 Spell icons are in the resource pack as of Magic 6.1, so if you disable the RP you may also want to turn back on the player-skull based icons (these are no longer updated!)
 ```
 url_icons_enabled: true
