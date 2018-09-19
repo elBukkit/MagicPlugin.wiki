@@ -9,7 +9,9 @@ Magic will provide the resource pack automatically. If you don't want this, add 
 resource_pack: ""
 ```
 
-You can also set this to a URL for your own resource pack if you have a custom one and still want Magic to manage it.
+## Custom Resource Packs
+
+You can also set the `resource_pack` option to a URL for your own resource pack if you have a custom one and still want Magic to manage it.
 
 Spell icons are in the resource pack as of Magic 6.1, so if you disable the RP you may also want to turn back on the player-skull based icons (these are no longer updated!)
 ```
