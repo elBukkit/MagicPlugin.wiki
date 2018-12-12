@@ -4,6 +4,21 @@ The default recipes provided in the survival configs can be seen here: [Crafting
 
 The configs for these recipes can be seen here: [Survival Crafting Configs](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/examples/survival/crafting)
 
+## Knowledge Books
+
+You can create knowledge books (1.13 and up) containing one or more crafting recipes.
+
+`/mgive recipe:wand` will give a book containing the wand recipe.
+`/mgive recipe:*` will give a book containing all recipes.
+
+When used by a player, the recipes will be added to their crafting book.
+
+## Modifying recipes
+
+Modified recipes go in crafting.yml or in the crafting folder. First look at the recipe you want to change, then copy the part you want to change into your config files and modify it.
+
+Recipes may require a complete server restart to take effect, though you may try `/magic load` first.
+
 ## Custom Recipes
 
 As always, looking at one of the default configs is the best way to learn how to make your own.
