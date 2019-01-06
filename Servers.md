@@ -17,7 +17,7 @@
 * **play.pixelmine.org** : A Russian Minecraft network. Magic plugin translated in Russian. Only latest version of Minecraft, you can join from the unofficial client.
 * **mc.stonix.net** : A Russian Minecraft network. Magic plugin translated in Russian. Only latest version of Minecraft, you can join from the unofficial client.
 * **magicmech.nitrous.it** : Survival World running Magic.
-* **play.peaceandcube.fr** : A French survival server proposing custom wands from Magic via dungeons and quests.
+* **play.peaceandcube.fr:10098** : A French survival server proposing custom wands from Magic via dungeons and quests.
 
 ## Possibly Inactive
 
