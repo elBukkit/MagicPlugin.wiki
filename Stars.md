@@ -10,7 +10,11 @@ Simply add the following to your plugins/Magic/config.yml on a new line to enabl
 
 `example: stars`
 
-Use `/cast starshop` to see available lightsabers and other items.
+## Choosing a Side
+
+Use `/cast starshop` to choose between Jedi or Sith, and get the components needed to craft a saber. This spell is meant to be put on an NPC so players can easily access it, but you can use `/cast` to test. 
+
+You can only choose once, and will have to `/mage reset` yourself or others if you want to switch sides.
 
 ## Combining
 
