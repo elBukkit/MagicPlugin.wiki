@@ -5,7 +5,6 @@
 * **play.flamenetwork.net** : [Flame Network](https://flamenetwork.net)
 * **butterbeermc.enjin.com** : [ButterbeerMC](http://butterbeermc.enjin.com) : A Magical Harry Potter server where you can start your Wizarding World adventures, join one of the multiple schools offered, attend classes, make friends and fight mobs.
 * **bdserver.fun** : [Information](bdserver.enjin.com) A multiple world server with SMP, CMP, SkyBlock, and more.
-* **rowlingsrealm.com** : [Rowling's Realm](http://rowlingsrealm.com) : The Harry Potter server where you can attend one of four wizarding schools, complete quests, attend classes, and much more, all based around completely overhauled Potter configs, an excellent codebase, and magnificent builds.
 * **play.navalclash.net** : [NavalClash](http://navalclash.net/) : A custom coded WW2 server featuring tanks, battleships, submarines, aircraft, helicopters and more. Also uses the new magic "War" default.
 * **play.rsmv.net** : [RSMV](http://www.rsmv.net) : Everything magic! Wands, Spells, Mobs, Recipes, Collectibles, Rituals! + more!!
 * **Mine.4Creation.pro** : [4Creation](http://MC.4Creation.pro) [Trailer](https://www.youtube.com/watch?v=H1DSKdw35Q8&feature=youtu.be) : Faction/Magic: "Take a wand and your enemy is gone."
