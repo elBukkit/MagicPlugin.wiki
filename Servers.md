@@ -1,6 +1,7 @@
 # Servers Using Magic
 
 * **mine.elmakers.com** : [elMakers](http://mine.elmakers.com) : The official Magic dev server. Come to preview the plugin, all builtin example configs are shown here.
+* **ascendio.net** : [Ascendio](https://www.ascendio.net/) : Ascendio is an upcoming Minecraft server featuring Magical England, Scotland and Wales set in the year 1700. Ascendio will feature Magic as its core plugin using the potter configuration as a basis.
 * **play.potterworldmc.com** : [Potterworld](http://potterworldmc.tk/) : A complete overhaul of Magic for a Harry Potter server. Wands, brooms, magic items, and more! This server has a custom texture pack with custom spell and wand icons.
 * **play.flamenetwork.net** : [Flame Network](https://flamenetwork.net)
 * **butterbeermc.enjin.com** : [ButterbeerMC](http://butterbeermc.enjin.com) : A Magical Harry Potter server where you can start your Wizarding World adventures, join one of the multiple schools offered, attend classes, make friends and fight mobs.
