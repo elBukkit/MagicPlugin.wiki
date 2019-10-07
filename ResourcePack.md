@@ -89,6 +89,30 @@ https://www.spigotmc.org/wiki/custom-item-models-in-1-9-and-up/
 
 Most of the models in this RP were created using BDCraft Cubik. Beyond this, we can't really support or help with making custom resource packs, there are tutorials available elsewhere for that.
 
+### Merging With Other Resource Packs
+
+Sometimes you may want to combine Magic's RP with another RP. This could be a custom RP for your server, or one required by another plugin.
+
+The simplest way to do this is:
+
+1. Unzip your RP
+2. Unzip Magic's RP
+3. Copy Magic's RP onto your RP
+4. Zip the result back up.
+
+Sometimes, however, you'll find you have a collision between the items Magic is using versus the items in your RP.
+
+If you need to change any of the items used by Magic, you can do that. See here for the main items used by Magic:
+
+https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/items/icons.yml
+
+So for instance if you need to change the item used for spell icons, you can do that in two steps.
+
+1. After unzipping Magic's RP (step 2 above), rename and edit the assets/minecraft/models/item/diamond_axe.json to (for instance) iron_axe.
+2. Edit plugins/Magic/items.yml, adding a line like `spell_icon: iron_axe`
+
+This will switch all spell icons to use the iron axe.
+
 ### Source
 
 The resource pack source and assets are available here:
