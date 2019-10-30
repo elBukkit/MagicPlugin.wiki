@@ -1,0 +1,14 @@
+# Incompatible Plugin List
+
+**Creative Mode** Is incompatible with this plugin and may cause server errors.
+
+The following plugins may interfere with Magic items, causing them to lose data, or otherwise is incompatible with Magic:
+
+- AutoSaveWorlds
+- ItemLoreStats
+- dtlTraders
+- Bags2
+
+This plugin will break many of Magic's GUIS
+- Itemjoin
+
