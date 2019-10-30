@@ -159,9 +159,4 @@ Elementals plugin matures.
 Plugins Known to Have Issues With Magic
 ---------------------------------------
 
-The following plugins may interfere with Magic items, causing them to lose data, or otherwise is incompatible with Magic:
-
-- AutoSaveWorlds
-- ItemLoreStats
-- dtlTraders
-- Bags2
+Please see the [Incompatible Plugin List](Incompatible) for a list of plugins known to have issues with Magic.
