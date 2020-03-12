@@ -8,6 +8,7 @@ The following plugins may interfere with Magic items, causing them to lose data,
 - ItemLoreStats
 - dtlTraders
 - Bags2
+- [FurnitureLib](https://github.com/elBukkit/MagicPlugin/issues/653)
 
 This plugin will break many of Magic's GUIS
 - Itemjoin
