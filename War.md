@@ -54,3 +54,5 @@ They can be put in Essentials kits using a format like "wand:ak47".
 
 These configs also include some drivable vehicles. You have to right-click near the door handle, it can be a little tricky to get in.
 
+![Tesla Model 3](https://i.imgur.com/X4xUFgm.png)
+
