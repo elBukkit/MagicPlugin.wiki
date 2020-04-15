@@ -49,3 +49,8 @@ See here for available weapons: http://mine.elmakers.com/?example=war#wands
 Click on each one for instructions, generally you use "/mgive <item>" to give items to players. 
 
 They can be put in Essentials kits using a format like "wand:ak47".
+
+## Vehicles
+
+These configs also include some drivable vehicles. You have to right-click near the door handle, it can be a little tricky to get in.
+
