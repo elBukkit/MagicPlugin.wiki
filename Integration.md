@@ -53,6 +53,12 @@ be turned off in config.yml:
 -   [Heroes](http://dev.bukkit.org/bukkit-plugins/heroes/)
     : Magic adds a graphical skills menu and hotbar items, as well as a skill-based wand for casters. See [the Heroes section](Heroes) for more information.
 
+
+<!-- -->
+
+-   [BattleArenas](https://www.spigotmc.org/threads/battlearena.37552/)
+    : Magic spells will respect teams
+
 <!-- -->
 
 -   [SkillAPI](https://www.spigotmc.org/resources/skillapi.4824/)
