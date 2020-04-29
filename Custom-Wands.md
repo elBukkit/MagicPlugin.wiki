@@ -50,7 +50,9 @@ This wand is now available via /mgive, and can be used in crafting and other Mag
 
 ## Wands from Configuration Files
 
-TODO: Links to other pages?
+To create new wand types, often you will want to make each wand have a unique progression, and keep its spells separate from other wands.
+
+See: [Wands, Classes and Paths](Wands, Classes and Paths) for more info
 
 ### Custom Lore
 
