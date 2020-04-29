@@ -1,0 +1,1 @@
+If creating an entirely new wand from scratch, you may also want to make a separate progression path.
