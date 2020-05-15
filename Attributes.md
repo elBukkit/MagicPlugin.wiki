@@ -18,6 +18,22 @@ If using Magic attributes, the `/mage attribute` command can be used to view and
 
 TODO: A GUI and spell actions for attribute manipulation.
 
+## Built-in Attributes
+
+By default, there are the following attributes:
+* bowpull - How far back a player has pulled their bow
+* health - Caster's current health (hearts x 2)
+* health_max - Caster's maximum health
+* time - Time of day in ticks, from 0 to 23999
+* moon - Phase of the moon.  0 = Full Moon, 1 = Waning Gibbous, 4 = New Moon, 7 = Waxing Gibbous
+* location_x - x-coordinates of the caster
+* location_y - y-coordinates of the caster
+* location_z - z-coordinates of the caster
+* level - The player's experience level
+* xp - The player's total experience points
+* mana - The player's current mana
+* mana_max - The player's maximum mana
+
 ## Using Attributes in Mage properties
 
 TODO: Ability to specify protection, strength, weakness, health and other properties in terms of attributes.
