@@ -53,8 +53,8 @@ Triggers can have requirements, some of these only apply to specific trigger typ
 * **min_health** : Will not fire if the player has less health than this
 * **max_damage** : Will not fire if more than this amount of damage was dealt
 * **min_damage** : Will not fire if less than this amount of damage was dealt
-* **max_bow_pull** : Will not fire if the player pulled the bow back farther than this (0 - 1)
-* **min_bow_pull** : Will not fire if the player did not pull the bow back far enough (0 - 1)
+* **max_bowpull** : Will not fire if the player pulled the bow back farther than this (0 - 1)
+* **min_bowpull** : Will not fire if the player did not pull the bow back far enough (0 - 1)
 * **damage_type** : Only fires for specific damage types
 
 Additionally, the `launch` trigger can specify whether or not it should cancel the projectile launch (for instance if you want to swap out an arrow for a magic spell)
