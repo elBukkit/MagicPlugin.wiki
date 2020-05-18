@@ -119,6 +119,32 @@ Valid parameters for commands include:
 * default_drops : Set to false to avoid dropping vanilla loot on death
 * drops : A list of custom items to drop on death
 
+## Magic Mob Triggers
+
+Mobs can cast spells, perform commands or run effects based on some triggers. For example:
+
+```
+  interval: 1000
+  triggers:
+    interval:
+      cast:
+        missile: 20
+        poison: 30
+        pull: 100
+```
+
+This will automatically cast one spell, chosen with a weighted random pick, every second (1000 ms).
+
+Other available triggers include:
+
+* **spawn** : When the mob spawns
+* **interval** : Every `interval` milliseconds
+* **death** : When the mob dies
+* **damage** : When the mob is damaged
+* **launch** : When the mob launches a projectile
+* **deal_damage** : When the mob deals damage
+* **kill** : When the mob kills another mob or player
+
 ## Mob Spawner Blocks
 
 * NOTE: Due to a vanilla feature, you must be opped to place mob spawners.
