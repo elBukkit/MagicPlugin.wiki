@@ -57,8 +57,8 @@ Variables can have different "scopes". A scope defines how long a variable lasts
 
 Available scopes include:
 
-* **cast** : This variable will only last for one spell cast and can not be seen by other casts.
-* **spell** : (The default) This variable can only be seen by this specific spell, but survives across multiple casts
+* **cast** : (The default) This variable will only last for one spell cast and can not be seen by other casts.
+* **spell** : This variable can only be seen by this specific spell, but survives across multiple casts
 * **mage** : This variable can be seen by any spell casts from this player. These work very similarly to attributes.
 
 ## Full Examples
