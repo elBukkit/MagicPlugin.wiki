@@ -51,8 +51,17 @@ Here is an example of punishing a player after having cast a spell too many time
             damage: "count / 4"
 ```
 
-## Full Example
+## Scope
 
-See the [testvariable.yml](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/examples/elworld/spells/testvariable.yml) spell for a full working example.
+Variables can have different "scopes". A scope defines how long a variable lasts and what can see and modify that variable. This is set via the `scope` parameter of the ModifyVariable action.
 
+Available scopes include:
+
+* **cast** : This variable will only last for one spell cast and can not be seen by other casts.
+* **spell** : (The default) This variable can only be seen by this specific spell, but survives across multiple casts
+* **mage** : This variable can be seen by any spell casts from this player. These work very similarly to attributes.
+
+## Full Examples
+
+See the [variables](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/examples/elworld/spells/variables) folder for several working examples.
 
