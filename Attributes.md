@@ -50,3 +50,10 @@ missile:
 ```
 
 This would make the Magic missile spell increase damage depending on a player's intelligence or wisdom attribute.
+
+## Commands and Messages
+
+The Command and Message actions can also use attributes inside of their `command` and `message` parameters. In this case you have two options for how to use them:
+
+* **$attribute** : This will use the full attribute value including any decimals
+* **@attribute** : This will use only the integer (whole number) portion of the attribute value
