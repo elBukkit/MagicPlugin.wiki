@@ -57,6 +57,8 @@ Triggers can have requirements, some of these only apply to specific trigger typ
 * **min_bowpull** : Will not fire if the player did not pull the bow back far enough (0 - 1)
 * **damage_type** : Only fires for one specific damage type
 * **damage_types** : Only fires for a set of damage types
+* **projectile_type** : Only fires for one specific projectile type
+* **projectile_types** : Only fires for a set of projectile types
 
 Additionally, the `launch` trigger can specify whether or not it should cancel the projectile launch (for instance if you want to swap out an arrow for a magic spell)
 
@@ -69,6 +71,12 @@ Launch is canceled by default, but you can trigger a spell and still fire the ar
 A list of vanilla damage types can be found here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html
 
 Custom damage types can also be dealt via the Damage action.
+
+## Projectile Types
+
+Projectile types use the EntityType identifier from Bukkit:
+
+https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
 
 # Mob Triggers
 
