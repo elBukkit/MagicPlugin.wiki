@@ -64,6 +64,12 @@ Launch is canceled by default, but you can trigger a spell and still fire the ar
 
 `cancel_launch: false`
 
+## Damage Types
+
+A list of vanilla damage types can be found here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html
+
+Custom damage types can also be dealt via the Damage action.
+
 # Mob Triggers
 
 Magic mobs work with a similar set of triggers, but using a slightly different format since the triggers are attached to the mob rather than attached to spells. 
