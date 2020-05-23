@@ -3,13 +3,18 @@
 * **sandbox.elmakers.com** : [elMakers Sandbox](http://sandbox.elmakers.com) : The official Magic sandbox. Use the [corresponding website](http://sandbox.elmakers.com) to try out making your own spells!
 * **mine.elmakers.com** : [elMakers Survival+](http://mine.elmakers.com) : The official Magic survival dev server. Come to preview the plugin, all builtin example configs are shown here, except for the RPG configs.
 * **rpg.elmakers.com** : [elMakers RPG](http://mine.elmakers.com/?example=rpg) : The official Magic RPG dev server. Come to preview an example D&D-style RPG setup.
-* **ascendio.net** : [Ascendio](https://www.ascendio.net/) : Ascendio is an upcoming Minecraft server featuring Magical England, Scotland and Wales set in the year 1700. Ascendio will feature Magic as its core plugin using the potter configuration as a basis.
 * **play.potterworldmc.com** : [Potterworld](http://potterworldmc.tk/) : A complete overhaul of Magic for a Harry Potter server. Wands, brooms, magic items, and more! This server has a custom texture pack with custom spell and wand icons.
+* **play.rsmv.net** : [RSMV](http://www.rsmv.net) : Everything magic! Wands, Spells, Mobs, Recipes, Collectibles, Rituals! + more!!
+
+## These Servers Haven't Been Checked Recently
+
+Please let me know if you notice they're down!
+
+* **ascendio.net** : [Ascendio](https://www.ascendio.net/) : Ascendio is an upcoming Minecraft server featuring Magical England, Scotland and Wales set in the year 1700. Ascendio will feature Magic as its core plugin using the potter configuration as a basis.
 * **play.flamenetwork.net** : [Flame Network](https://flamenetwork.net)
 * **butterbeermc.enjin.com** : [ButterbeerMC](http://butterbeermc.enjin.com) : A Magical Harry Potter server where you can start your Wizarding World adventures, join one of the multiple schools offered, attend classes, make friends and fight mobs.
 * **bdserver.fun** : [Information](bdserver.enjin.com) A multiple world server with SMP, CMP, SkyBlock, and more.
 * **play.navalclash.net** : [NavalClash](http://navalclash.net/) : A custom coded WW2 server featuring tanks, battleships, submarines, aircraft, helicopters and more. Also uses the new magic "War" default.
-* **play.rsmv.net** : [RSMV](http://www.rsmv.net) : Everything magic! Wands, Spells, Mobs, Recipes, Collectibles, Rituals! + more!!
 * **Mine.4Creation.pro** : [4Creation](http://MC.4Creation.pro) [Trailer](https://www.youtube.com/watch?v=H1DSKdw35Q8&feature=youtu.be) : Faction/Magic: "Take a wand and your enemy is gone."
 * **play.mc-magicstore.ru** : MagicStore : Magic, translated into Russian - dungeons, magic bosses, magic games and more!
 * **play.kubos.ga** : Kubos : Kubos is a server that incorporates new amazing plugins like magic! They have armour stand vehicles and also a unique play style where PVP is only enabled at night!
