@@ -1,6 +1,8 @@
 # Servers Using Magic
 
-* **mine.elmakers.com** : [elMakers](http://mine.elmakers.com) : The official Magic dev server. Come to preview the plugin, all builtin example configs are shown here.
+* **sandbox.elmakers.com** : [elMakers Sandbox](http://sandbox.elmakers.com) : The official Magic sandbox. Use the [corresponding website](http://sandbox.elmakers.com) to try out making your own spells!
+* **mine.elmakers.com** : [elMakers Survival+](http://mine.elmakers.com) : The official Magic survival dev server. Come to preview the plugin, all builtin example configs are shown here, except for the RPG configs.
+* **rpg.elmakers.com** : [elMakers RPG](http://mine.elmakers.com/?example=rpg) : The official Magic RPG dev server. Come to preview an example D&D-style RPG setup.
 * **ascendio.net** : [Ascendio](https://www.ascendio.net/) : Ascendio is an upcoming Minecraft server featuring Magical England, Scotland and Wales set in the year 1700. Ascendio will feature Magic as its core plugin using the potter configuration as a basis.
 * **play.potterworldmc.com** : [Potterworld](http://potterworldmc.tk/) : A complete overhaul of Magic for a Harry Potter server. Wands, brooms, magic items, and more! This server has a custom texture pack with custom spell and wand icons.
 * **play.flamenetwork.net** : [Flame Network](https://flamenetwork.net)
