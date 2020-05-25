@@ -21,6 +21,8 @@ This will activate the "potter" example configs, turning Magic into a Harry Pott
 ## Built-in Examples
 | Example       | Description   | % Completion  | 
 | ------------- |:-------------:| -------------:|
+| [survival](Survival)        | Default survival| 100%          |
+| [rpg](RPG)        | RPG Style| 100%          |
 | [painterly](Painterly)        | Painterly Icons | 100%          |
 | [potter](Potter)        | Harry Potter  | 100%          |
 | [bending](Bending)       | Avatar        |   10%         |
