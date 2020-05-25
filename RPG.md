@@ -78,6 +78,26 @@ Must meditate (use a bed?) to choose up to 3 sets of effects that will activate 
 
 Takes spells from a spellbook to cast on demand. Uses cooldowns, not mana.
 
+### Barbarian
+
+? 
+
+### Paladin
+
+? 
+
+### Warlock
+
+? 
+
+### Bard
+
+? 
+
+### Druid
+
+? 
+
 ## Progression
 
 Progression will be based on vanilla XP and levels ?
