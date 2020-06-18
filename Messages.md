@@ -12,4 +12,14 @@ If you'd like to change a lot or all of the text, you may copy that entire file-
 
 If you wish to localize the entire plugin, you may copy plugins/Magic/defaults/messages.defaults.yml to plugins/Magic/messages.yml and start editing.
 
-There are a few [user-submitted localization files here](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/examples/localizations) that are somewhat out of date, but may be a good place to start if your desired language is there.
+# Built-in Localizations
+
+There are several different languages built into the plugin that can be activated by putting a line like this in config.yml:
+
+`language: ES`
+
+See here for the available languages:
+
+https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/examples/localizations
+
+This mostly only applies to the survival configs.
