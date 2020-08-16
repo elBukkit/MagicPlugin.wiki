@@ -4,6 +4,10 @@ Magic NPCs can be used to cast spells on players, allow them to check spell upgr
 
 They can also run commands on right-click, as well as have any of the triggered events that [Magic Mobs](MagicMobs) can have.
 
+## Citizens NPCs
+
+If you are already using [Citizens NPCs](Citizens) you can also attach the "magic" or "command" trait for similar features to Magic NPCs.
+
 ## Getting Started
 
 Use the command `/mnpc add Spell Shop` to create a new Spell Shop NPC. By default it will be a villager. You can change that with `/mnpc type witch`.
