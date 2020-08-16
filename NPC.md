@@ -2,31 +2,26 @@
 
 Magic NPCs can be used to cast spells on players, allow them to check spell upgrade progress, purchase wands, items, spells, and much more.
 
-[![Citizens Integration Video](http://img.youtube.com/vi/grpc-ti9j_Q/0.jpg)](http://www.youtube.com/watch?v=grpc-ti9j_Q)]
+They can also run commands on right-click, as well as have any of the triggered events that [Magic Mobs](MagicMobs) can have.
 
 ## Getting Started
 
-First you will need [Citizens NPCs](http://wiki.citizensnpcs.co/Citizens_Wiki). Create and select an NPC, then perform the following command:
+Use the command `/mnpc add Spell Shop` to create a new Spell Shop NPC. By default it will be a villager. You can change that with `/mnpc type witch`.
 
-`/trait magic`
+Magic mobs can be used as NPC templates, so disguises can be used if you have LibsDisguises, allowing you to make fake-player NPCs.
 
-To add the Magic trait. The Magic trait only casts spells- and it can only cast one spell. It may be appropriate in most cases to [create a custom spell](Customization) for your NPC to use, though several spells are provided that are intended for NPC use.
+## Casting Spells
 
-### The mtrait command
+You can make an NPC cast a spell on right-click using the shortcut `/mnpc cast spellshop`.
 
-Use /mtrait to configure your NPCs. Magic traits have parameters, which can be configured using
+You can also provide parameters, such as `/mnpc cast blink cooldown 0 pdy 10`, which will cast Blink straight up in the air with no cooldown.
 
-`/mtrait <parameter> <value>`
+By default, the NPC will force the player clicking on the NPC to cast the spell. This works great for shops, but if you wanted to make a healing NPC you want the NPC to cast the spell on the player. This could be done as
 
-### Magic Trait Parameters
-* **spell** - The spell the NPC should cast, must match a spell key from spells.yml or the defaults.
-* **parameters** - Any parameters you want to provide to the spell, as if using /cast.
-* **caster** - If true, the NPC will cast the spell at the clicking player. By default, the player casts the spell.
-* **permission** - If set, a player will require the specified permission node to use this NPC
-* **invisible** - Set to true to make the NPC invisible
-* **cost** - An amount of money (via Vault integration) to require for use of this NPC
-* **requires** - An item (can be a Magic item) required to use this NPC. Currently does not support requiring multiple items.
-* **hat** - Put any item on an NPC's head, including spell icons. e.g. /mtrait hat tpshop
+```
+/mnpc cast heal
+/mnpc configure cast_source npc
+```
 
 ### Built-in Spells for NPC Use
 
@@ -53,7 +48,7 @@ The following spells are intended for NPC use:
 * **enchantwand** - Can be used as a replacement for the enchantment table
 * **tpshop** - Allow a random tp for $1
 
-#### NPC spell parameters
+#### NPC shop parameters
 
 You can use /cast in-game with tab-completion to get an idea for available parameters. In particular, all of the shops support a common set of useful parameters:
 
@@ -67,47 +62,31 @@ You can use /cast in-game with tab-completion to get an idea for available param
 ### Examples
 
 Some simple examples:
+
 ```
-/trait magic
-
 # Set up an upgrades NPC
-/mtrait spell upgrades
-# In most cases the "spell" part is optional
-/mtrait upgrades
+/mnpc cast upgrades
 
-# Set up an NPC to sell the Blink spell directly for $100
-/mtrait addspell
-/mtrait parameters spell blink
-/mtrait cost 100
+# Set up an NPC to give the player the blink spell
+/mnpc cast addspell spell blink
 
 # Set up a spell shop
-/mtrait spellshop
+/mnpc cast spellshop
 
 # Set up a random TP NPC
-/mtrait tpshop
-/mtrait hat randomtp
+/mnpc cast tpshop
+/mnpc configure helmet randomtp
 ```
 
 As with any spell, these spells can be customized or used as the basis for new spells via spells.yml.
 
-## Command Traits
+## Running Commands
 
-Magic also provides a "command" trait- to use it, perform
+An NPC can also be set to run a set of commands, such as
 
-`/trait command`
+`/mnpc configure commands time set day;weather clear`
 
 Command traits are similar to "magic" traits, but instead of a "spell" parameter they take a "command" parameter. 
-
-The NPC will then run the command when right-clicked.
-
-### Command Trait Parameters
-* **command** - The command to run
-* **console** - If true, run the command as console rather than as the player clicking
-* **op** - If true, temp-op the player when running the command
-* **permission** - If set, a player will require the specified permission node to use this NPC
-* **invisible** - Set to true to make the NPC invisible
-* **cost** - An amount of money (via Vault integration) to require for use of this NPC
-* **requires** - An item (can be a Magic item) required to use this NPC. Currently does not support requiring multiple items.
 
 ### Command Trait Selectors
 
@@ -125,6 +104,5 @@ The following selectors can be used in a command:
 ### Examples
 
 ```
-/trait command
-/mtrait command broadcast @p has clicked on an NPC at @world,@x,@y,@z
+/mnpc configure command broadcast @p has clicked on an NPC at @world,@x,@y,@z
 ```
