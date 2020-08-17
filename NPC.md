@@ -8,6 +8,8 @@ They can also run commands on right-click, as well as have any of the triggered 
 
 If you are already using [Citizens NPCs](Citizens) you can also attach the "magic" or "command" trait for similar features to Magic NPCs.
 
+If you have been using Citizens NPCs with Magic traits, and would like to switch to using pure Magic NPCs, simply use the command `/mnpc import`. After you've verified it worked (there should be duplicates of all NPCs afterward) you should be able to shut down the server and remove Citizens.
+
 ## Getting Started
 
 Use the command `/mnpc add Spell Shop` to create a new Spell Shop NPC. By default it will be a villager. You can change that with `/mnpc type witch`.
@@ -71,8 +73,9 @@ Some simple examples:
 # Set up an upgrades NPC
 /mnpc cast upgrades
 
-# Set up an NPC to give the player the blink spell
+# Set up an NPC to give the player the blink spell in exchange for 30 dollars
 /mnpc cast addspell spell blink
+/mnpc costs 30
 
 # Set up a spell shop
 /mnpc cast spellshop
@@ -110,3 +113,7 @@ The following selectors can be used in a command:
 ```
 /mnpc configure command broadcast @p has clicked on an NPC at @world,@x,@y,@z
 ```
+
+### Player NPCs
+
+Magic uses vanilla mobs for NPCs, as such it can not make players. However, if you have LibsDisguises you can make an NPC *look* like a player with the command `/mnpc player NathanWolf`
