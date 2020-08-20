@@ -2,13 +2,13 @@
 
 Built-in effect keys that can be found in spells:
 
-# Teleport actions
+## Teleport actions
 teleport
 teleport_failed
-# BlockBreak action
+## BlockBreak action
 break
 
-# CustomProjectile action
+## CustomProjectile action
 blockmiss
 prehit
 step
@@ -18,23 +18,23 @@ hit_entity
 projectile
 hit
 
-# EntitySelect
+## EntitySelect
 entity_selected
 
-# Line
+## Line
 iterate
 
-# PlayerSelect
+## PlayerSelect
 player_selected
 
-# Recurse
+## Recurse
 recurse
 
-# RideEntity
+## RideEntity
 crash_entity
 crash
 
-# Any
+## Any
 undo
 undo_finished
 undo_block
@@ -46,5 +46,5 @@ earn_scaled_sp
 upgrade
 progress
 
-# FallProtection
+## FallProtection
 land
