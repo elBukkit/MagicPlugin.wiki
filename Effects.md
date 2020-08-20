@@ -45,6 +45,7 @@ earn_sp
 earn_scaled_sp
 upgrade
 progress
+deactivate
 
 ## FallProtection
 land
