@@ -81,6 +81,12 @@ be turned off in config.yml:
 
 <!-- -->
 
+-   [RedProtect](https://www.spigotmc.org/resources/redprotect-anti-grief-server-protection-region-management-1-7-1-16.15841/) : Magic
+    will respect build/break/pvp permissions
+
+-   [Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-16.11480/) : Magic
+    will respect build/break/pvp/mob targeting permissions
+
 -   [Factions](http://dev.bukkit.org/bukkit-plugins/factions/) : Magic
     will respect build permissions for Factions.
 
