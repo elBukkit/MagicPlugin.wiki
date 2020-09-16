@@ -30,6 +30,7 @@ This will activate the "potter" example configs, turning Magic into a Harry Pott
 | [bending](Bending)       | Avatar        |   10%         |
 | [stars](Stars)         | Star Wars     |   10%         |
 | [war](War)         | FPS     |   40%         |
+| [arenas](MobArena)         | Wands meant for use in a mob arena     |   80%         |
 
 ![Stars](http://i.imgur.com/3TM8yEy.png)
 ![Potter](http://i.imgur.com/XSz073S.png)
