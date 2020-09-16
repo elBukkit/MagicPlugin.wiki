@@ -22,6 +22,8 @@ This will activate the "potter" example configs, turning Magic into a Harry Pott
 | Example       | Description   | % Completion  | 
 | ------------- |:-------------:| -------------:|
 | [survival](Survival)        | Default survival| 100%          |
+| [engineering](Engineering)        | WorldEdit on a wand| 100%          |
+| [automata](Automata)        | Dangerous block monsters| 100%          |
 | [rpg](RPG)        | RPG Style| 5%          |
 | [painterly](Painterly)        | Painterly Icons | 100%          |
 | [potter](Potter)        | Harry Potter  | 100%          |
