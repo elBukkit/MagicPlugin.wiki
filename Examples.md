@@ -24,6 +24,9 @@ This will activate the "potter" example configs, turning Magic into a Harry Pott
 | [survival](Survival)        | Default survival| 100%          |
 | [engineering](Engineering)        | WorldEdit on a wand| 100%          |
 | [automata](Automata)        | Dangerous block monsters| 100%          |
+| robes        | Bring back robe textures and recipes| 100%          |
+| norp        | Turn off the resource pack| 100%          |
+| skulls        | Use player skull icons instead of RP| 100%          |
 | [rpg](RPG)        | RPG Style| 5%          |
 | [painterly](Painterly)        | Painterly Icons | 100%          |
 | [potter](Potter)        | Harry Potter  | 100%          |
@@ -31,6 +34,8 @@ This will activate the "potter" example configs, turning Magic into a Harry Pott
 | [stars](Stars)         | Star Wars     |   10%         |
 | [war](War)         | FPS     |   40%         |
 | [arenas](MobArena)         | Wands meant for use in a mob arena     |   80%         |
+| sandbox         | For setting up your own [sandbox](http://sandbox.elmakers.com) server     |   100%         |
+| ranks | Includes a collection of static wands for use in a "rank" type server | 100% |
 
 ![Stars](http://i.imgur.com/3TM8yEy.png)
 ![Potter](http://i.imgur.com/XSz073S.png)
