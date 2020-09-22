@@ -12,31 +12,34 @@ Magic is a plugin that adds powerful magic wands and items to your server! Magic
 
 **Customizing?** Check out [the reference manual](http://mine.elmakers.com/reference/)!
 
-# **For Players**
+***
+## ![PLAYER INFO](https://i.imgur.com/S5g9u69.png)
 
-This may not always be the case if the Server has customized the plugin. Please also refer/ask your server staff to clarify more on the plugin and how they are using it.
+_This may not always be the case if the Server has customized the plugin. Please also refer/ask your server staff to clarify more on the plugin and how they are using it._
 
+## Using Magic
 Most spellcasting in Magic is done using a magic wand item. While holding a
 wand, left-click to cast the active spell. Wands that have more than one
 spell will have a "wand inventory" that you can use to quick-change
 spells and manage any number of spells in a single wand.
 
-Once you have a wand, you upgrade it by interacting with an enchanting table. For more information, see [Progression](Progression).
+## Progression
+Once you have a wand, you upgrade it by interacting with an enchanting table. 
+For more information, see [Progression](Progression).
 
+## Mechanics
 Wand mechanics, progression, available wands and other features are all up to your server admins, so your experience may vary.
 
 You are welcome to come and play and try out the various aspects of
 wands and spells on any of the [example
 servers](Servers).
 
-For more details, including how to use the various wand inventory modes,
-please see the [Magic Web Site](http://magic.elmakers.com)
+## More Information
+For more details, including how to use the various wand inventory modes, all crafting recipes, wands and spells on the website, with
+descriptions of each. [Magic Web Site](http://magic.elmakers.com)
 
-There is also a list of all crafting recipes, wands and spells on the website, with
-descriptions of each. Admins, see below for how to set up your own
-version of this website if you'd like.
-
-# For Developers
+***
+## ![DEVELOPER INFO](https://i.imgur.com/BGQCZ6F.png)
 
 [![API](https://lh5.googleusercontent.com/-lLqzsLCtMtw/U1Gove_SzjI/AAAAAAAAAL8/pjisSqwrpnU/w150-h47-no/API.png)](http://jenkins.elmakers.com/job/MagicPlugin/doxygen/)
 [![MagicLib](https://lh5.googleusercontent.com/-L-oWWjJoUC4/U1qJIF0GXpI/AAAAAAAAAS4/p4ClQZJfE4A/w150-h47-no/MagicLib.png)](/elBukkit/MagicLib)[![EffectLib](https://lh5.googleusercontent.com/-y91AM9Kf6Yw/U3b04JgCJpI/AAAAAAAAAYQ/f1izehbweuw/w150-h47-no/EffectLib.png)](http://dev.bukkit.org/EffectLib/)
@@ -50,7 +53,10 @@ requiring Magic as a dependency.
 Magic also uses EffectLib (embedded, no download required) for particle
 effects- and you can, too! Check it out, it's pretty great.
 
-# For Admins
+***
+
+## ![ADMIN INFO](https://i.imgur.com/8Ua4YKm.png)
+
 [![Plugin
 Demo](https://lh4.googleusercontent.com/-IjEM_tFCbEw/U1Goz4OFelI/AAAAAAAAANY/kTo9ina8nNg/w150-h47-no/PluginDemo.png)](Servers)
 [![Resource
