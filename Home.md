@@ -4,17 +4,17 @@
 
 [![Survival](https://lh3.googleusercontent.com/-8bA4yzflXr8/U1Go0tubT_I/AAAAAAAAANs/REMKOtvYlxA/w150-h47-no/Survival.png)](http://magic.elmakers.com/#books)[![Spells](https://lh4.googleusercontent.com/-qs6o6WfbK7Q/U1GzMnagfAI/AAAAAAAAAQg/My642tKzu7c/w150-h47-no/Spells.png)](http://magic.elmakers.com/#spells)[![Automata](https://lh6.googleusercontent.com/-Y4NaHIlYWA4/U1qJHwA-krI/AAAAAAAAASs/i005SO1DDbA/w150-h47-no/Automata.png)](Automata)[![Wands](https://lh5.googleusercontent.com/-Dzh-TsiCngA/U1GzMut3fsI/AAAAAAAAAQk/cuCZlszzqw4/w150-h47-no/Wands.png)](http://magic.elmakers.com/#wands)
 
-Overview
----------
+# Overview
 
 Magic is a plugin that adds powerful magic wands and items to your server! Magic also offers a growing progression system, custom mobs, crafting, image maps, and a host of other features.
 
-**Questions? START HERE:** [FAQ](FAQ)
+**READ THE** [FAQ](FAQ) **BEFORE ASKING QUESTIONS IN ITS ENTIRETY**
 
 **Customizing?** Check out [the reference manual](http://mine.elmakers.com/reference/)!
 
-**For Players**
----------------
+# **For Players**
+
+This may not always be the case if the Server has customized the plugin. Please also refer/ask your server staff to clarify more on the plugin and how they are using it.
 
 Most spellcasting in Magic is done using a magic wand item. While holding a
 wand, left-click to cast the active spell. Wands that have more than one
@@ -36,8 +36,7 @@ There is also a list of all crafting recipes, wands and spells on the website, w
 descriptions of each. Admins, see below for how to set up your own
 version of this website if you'd like.
 
-For Developers
---------------
+# For Developers
 
 [![API](https://lh5.googleusercontent.com/-lLqzsLCtMtw/U1Gove_SzjI/AAAAAAAAAL8/pjisSqwrpnU/w150-h47-no/API.png)](http://jenkins.elmakers.com/job/MagicPlugin/doxygen/)
 [![MagicLib](https://lh5.googleusercontent.com/-L-oWWjJoUC4/U1qJIF0GXpI/AAAAAAAAAS4/p4ClQZJfE4A/w150-h47-no/MagicLib.png)](/elBukkit/MagicLib)[![EffectLib](https://lh5.googleusercontent.com/-y91AM9Kf6Yw/U3b04JgCJpI/AAAAAAAAAYQ/f1izehbweuw/w150-h47-no/EffectLib.png)](http://dev.bukkit.org/EffectLib/)
@@ -51,9 +50,7 @@ requiring Magic as a dependency.
 Magic also uses EffectLib (embedded, no download required) for particle
 effects- and you can, too! Check it out, it's pretty great.
 
-For Admins
-----------
-
+# For Admins
 [![Plugin
 Demo](https://lh4.googleusercontent.com/-IjEM_tFCbEw/U1Goz4OFelI/AAAAAAAAANY/kTo9ina8nNg/w150-h47-no/PluginDemo.png)](Servers)
 [![Resource
@@ -61,6 +58,8 @@ Pack](https://lh5.googleusercontent.com/-zeuRligCEy0/U1qJI9dZc7I/AAAAAAAAATM/NIz
 
 [![Build
 Server](https://lh4.googleusercontent.com/-I4ICQZRhc_4/U1GowGewmjI/AAAAAAAAAMI/HEIiWXX7e38/w150-h47-no/BuildServer.png)](http://jenkins.elmakers.com)[![JIRA](https://lh3.googleusercontent.com/-AQi3Haczs60/U1GoygcD3uI/AAAAAAAAANE/VtmDPwrZS2c/w150-h47-no/Issues.png)](/elBukkit/MagicPlugin/issues)[![Scripting](https://lh4.googleusercontent.com/-wPNKFik7Lks/U1qJJL7vlgI/AAAAAAAAATI/g_7HunktKrA/w150-h47-no/Scripting.png)](Scripting)[![Admins](https://lh6.googleusercontent.com/-4W0I9E3JEWs/U1GoveWVf5I/AAAAAAAAAME/ZbL5vR-WAU8/w150-h47-no/Admins.png)](Admins)
+
+# Additional Information
 
 ### Version Compatibility
 * **1.9.1 and up: Latest Version**
