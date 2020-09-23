@@ -43,6 +43,11 @@ The following triggers will fire automatically:
 * **launch** : When the player launches a projectile
 * **deal_damage** : When the player deals damage
 * **kill** : When the player kills a player or mob
+* **glide** : A player starts gliding with an elytra
+* **stop_glide** : A player stops gliding with an elytra
+* **interact** : A player interacts with an entity or NPC
+* **left_click** : A player left-clicks (swings)
+* **right_click** : A player right-clicks (interacts with a block or air)
 
 ## Trigger Requirements
 
