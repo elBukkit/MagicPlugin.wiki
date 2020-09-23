@@ -48,6 +48,10 @@ The following triggers will fire automatically:
 * **interact** : A player interacts with an entity or NPC
 * **left_click** : A player left-clicks (swings)
 * **right_click** : A player right-clicks (interacts with a block or air)
+* **sneak** : A player starts sneaking
+* **stop_sneak** : A player stops sneaking
+* **sprint** : A player starts sprinting
+* **stop_sprint** : A player stops sprinting
 
 ## Trigger Requirements
 
