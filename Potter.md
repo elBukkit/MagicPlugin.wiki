@@ -24,7 +24,7 @@ Changes to the customized configs in plugins/Magic will affect example configura
 
 ## Progression
 
-The potter configuration relies heavily on Citizens NPCs.
+The potter configuration relies heavily on [NPCs](NPC).
 
 * Players start with a "Ticket from Ollivander"
 * The ticket can be redeemed for a Wand Box, which opens into a random wand
@@ -49,9 +49,8 @@ You won't be able to find them on your server, they are built into the plugin an
 ### Ollivander NPC
 
 ```
-/npc Ollivander
-/trait magic
-/mtrait ollivander
+/mnpc Ollivander
+/cast cast ollivander
 ```
 
 You should be able to right-click Ollivander to get a wand, if you have a ticket from Ollivander. Use this command to give yourself a ticket for testing:
@@ -61,9 +60,8 @@ You should be able to right-click Ollivander to get a wand, if you have a ticket
 ### Spell Teacher NPC
 
 ```
-/npc Professor
-/trait magic
-/mtrait spellshop
+/mnpc Professor
+/mnpc cast spellshop
 ```
 
 You can now right-click this Professor to learn new spells by spending Spell Points.
@@ -73,10 +71,8 @@ You can now right-click this Professor to learn new spells by spending Spell Poi
 Should you want to set up an NPC to allow players to graduate to the 2nd year:
 
 ```
-/npc First Year Finals
-/trait magic
-/mtrait addspell
-/mtrait parameters spell alohomora path_end year1
+/mnpc First Year Finals
+/mnpc cast addspell spell alohomora path_end year1
 ```
 
 Once you reach the end of year 1 and there are no more spells available, you can right-click this NPC to learn Alohomora and advance to Year 2.
