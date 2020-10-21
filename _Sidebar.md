@@ -8,24 +8,24 @@
 * [Customization](Customization)
 * [Resource Pack](ResourcePack)
 * [Examples](Examples)
-* [Vanity Items](Vanity Items)
+* [Vanity Items](Vanity-Items)
 
 # Advanced Setup
 
 * [NPCs](NPC}
-* [Automatic Blocks](Automatic Blocks)
+* [Automatic Blocks](Automatic-Blocks)
 * [Magic Mobs](MagicMobs)
-* [ImageMaps](Putting Images on Maps)
-* [Using MySQL or SQLite](Player Data Storage)
+* [Putting Images on Maps](ImageMaps)
+* [Using MySQL or SQLite](Player-Data-Storage)
 * [Placeholders](Placeholders)
 * [Skript](Skript)
 * [Regions](Regions)
 
 # Advanced Spell Creation
 
-* [Custom Spells](Custom Spells)
+* [Custom Spells](Custom-Spells)
 * [EffectLib for Fancy Effects](EffectLib)
-* [Passives and Triggered Spells](Passives and Triggered Spells)
+* [Passives and Triggered Spells](Passives-and-Triggered-Spells)
 * [Variables](Variables)
 * [Attributes](Attributes)
 * [Custom Shops](Shops)
