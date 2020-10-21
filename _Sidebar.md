@@ -12,7 +12,7 @@
 
 # Advanced Setup
 
-* [NPCs](NPC}
+* [NPCs](NPC)
 * [Automatic Blocks](Automatic-Blocks)
 * [Magic Mobs](MagicMobs)
 * [Putting Images on Maps](ImageMaps)
@@ -21,7 +21,7 @@
 * [Skript](Skript)
 * [Regions](Regions)
 
-# Advanced Spell Creation
+# Spell Creation
 
 * [Custom Spells](Custom-Spells)
 * [EffectLib for Fancy Effects](EffectLib)
@@ -30,12 +30,13 @@
 * [Attributes](Attributes)
 * [Custom Shops](Shops)
 
-# Resource Pack Editing
+# Resource Pack
 
+* [Resource Pack](ResourcePack)
 * [Custom Icons](Icons)
 * [Using Skulls for Icons](CustomSkulls)
 
-# Demos and Warnings
+# Servers and Plugins
 
 * [Incompatible Plugins](Incompatible)
 * [Servers Using Magic](Servers)
