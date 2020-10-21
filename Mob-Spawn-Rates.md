@@ -1,1 +1,0 @@
-Editing the probability is a bit confusing, What is the probability out of? For example, Original spawn rates are .5? If i change this to 2, How common will they be?
