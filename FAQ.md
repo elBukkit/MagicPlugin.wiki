@@ -95,7 +95,7 @@ The "restore" command can be used to restore a player's bound wands. This only w
 Will restore a player's wands. Only one wand of each type is saved, so this may not work well for players that keep multiple different wands.
 </p></details>
 
-**How do I allow spells to target NCPs?** <details><summary>Answer</summary><p>
+**How do I allow spells to target NPCs?** <details><summary>Answer</summary><p>
 Spells won't target NPCs by default. You can turn this on by adding "target_npc: true" to a spell's parameters. To turn this on for all spells, use the "default" entry in spells.yml, like so:
 ```
 default:
