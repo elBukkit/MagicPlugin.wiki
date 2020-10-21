@@ -1,21 +1,41 @@
-* [Home](https://github.com/elBukkit/MagicPlugin/wiki)
-* Features
-* Basic Setup
-  * Test
-  * Compatibility
-* Advanced Setup
-
 # Basics
 
+* [Home](https://github.com/elBukkit/MagicPlugin/wiki)
+* [FAQ](FAQ)
+* [Progression](Progression)
+* [Crafting](Crafting)
+* [Basic Setup](Admins)
+* [Customization](Customization)
+* [Resource Pack](ResourcePack)
+* [Examples](Examples)
+* [Vanity Items](Vanity Items)
 
+# Advanced Setup
 
-# Advanced
+* [NPCs](NPC}
+* [Automatic Blocks](Automatic Blocks)
+* [Magic Mobs](MagicMobs)
+* [ImageMaps](Putting Images on Maps)
+* [Using MySQL or SQLite](Player Data Storage)
+* [Placeholders](Placeholders)
+* [Skript](Skript)
+* [Regions](Regions)
 
-# Setup
+# Advanced Spell Creation
 
+* [Custom Spells](Custom Spells)
+* [EffectLib for Fancy Effects](EffectLib)
+* [Passives and Triggered Spells](Passives and Triggered Spells)
+* [Variables](Variables)
+* [Attributes](Attributes)
+* [Custom Shops](Shops)
 
+# Resource Pack Editing
 
-# Additional Info
-* FAQ
-* Other
-  * Servers
+* [Custom Icons](Icons)
+* [Using Skulls for Icons](CustomSkulls)
+
+# Demos and Warnings
+
+* [Incompatible Plugins](Incompatible)
+* [Servers Using Magic](Servers)
