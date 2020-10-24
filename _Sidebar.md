@@ -32,7 +32,7 @@
 
 # Resource Pack
 
-* [Resource Pack](ResourcePack)
+* [Customizing](ResourcePack#customizing)
 * [Custom Icons](Icons)
 * [Using Skulls for Icons](CustomSkulls)
 
