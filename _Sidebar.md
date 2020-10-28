@@ -33,6 +33,7 @@
 # Resource Pack
 
 * [Customizing](ResourcePack#customizing)
+* [Merging](ResourcePack#merging)
 * [Custom Icons](Icons)
 * [Using Skulls for Icons](CustomSkulls)
 
