@@ -89,11 +89,15 @@ https://www.spigotmc.org/wiki/custom-item-models-in-1-9-and-up/
 
 Most of the models in this RP were created using BDCraft Cubik. Beyond this, we can't really support or help with making custom resource packs, there are tutorials available elsewhere for that.
 
-### Merging With Other Resource Packs
+### Merging
 
 Sometimes you may want to combine Magic's RP with another RP. This could be a custom RP for your server, or one required by another plugin.
 
-The simplest way to do this is:
+We have a utility for that: [Resource Pack Merger](https://merge.elmakers.com)
+
+It is recommended to use this utility as it will properly merge models if there are conflicts. In most cases this should let you use Magic's RP combined with other plugin RPs, even if they use custom model data or damage predicates.
+
+The manual way to do this is:
 
 1. Unzip your RP
 2. Unzip Magic's RP
