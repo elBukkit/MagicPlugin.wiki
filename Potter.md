@@ -48,8 +48,11 @@ You won't be able to find them on your server, they are built into the plugin an
 
 ### Ollivander NPC
 
+`mpnc add ollivander`
+
+or prior to version 8:
 ```
-/mnpc Ollivander
+/mnpc add Ollivander
 /cast cast ollivander
 ```
 
@@ -59,8 +62,11 @@ You should be able to right-click Ollivander to get a wand, if you have a ticket
 
 ### Spell Teacher NPC
 
+`/mnpc add spellshop`
+
+or prior to version 8:
 ```
-/mnpc Professor
+/mnpc add Professor
 /mnpc cast spellshop
 ```
 
@@ -70,8 +76,12 @@ You can now right-click this Professor to learn new spells by spending Spell Poi
 
 Should you want to set up an NPC to allow players to graduate to the 2nd year:
 
+`mnpc add year1`
+
+or prior to version 8:
+
 ```
-/mnpc First Year Finals
+/mnpc add First Year Finals
 /mnpc cast addspell spell alohomora path_end year1
 ```
 
@@ -86,6 +96,8 @@ You would need to set up 6 more of these NPCs for each of the following graduati
 * Reducto
 * Apparate
 * Piertotem
+
+Note that this is taken care of for you in version 8 and above by using the right NPC, `year1` through `year6`.
 
 ## Spells
 
