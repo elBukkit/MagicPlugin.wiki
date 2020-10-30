@@ -13,7 +13,7 @@ Simply add the following to your plugins/Magic/config.yml on a new line to enabl
 To combine the war configs with the default (or other configs), use this instead:
 
 ```
-add_examples:
+examples:
 - potter
 - .. more configs if desired
 ```
