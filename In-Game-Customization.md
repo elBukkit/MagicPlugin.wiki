@@ -27,7 +27,7 @@ To bring it back.
 
 Spell, wand and other configuration properties and parameters can be adjusted with this command. For example, to increase the cooldown on nuke you can use
 
-`/mconfig configure spell blink parameters.cooldown 360000`
+`/mconfig configure spell blink.parameters.cooldown 360000`
 
 Configuration keys here use a dotted format, so this would apply the following:
 
