@@ -3,6 +3,12 @@
 Magic is completely customizable. Plugin behavior, available spells and
 wands, and all in-game text can be customized.
 
+## In-Game Editing
+
+See [In-Game Customization](In-Game-Customization), you can make most types of edits in-game using commands or via a web editor.
+
+## Common Problems
+
 **My edits are not working!**
 
 Please read the files you're editing. There are comments at the top of the files that explain how things work.
