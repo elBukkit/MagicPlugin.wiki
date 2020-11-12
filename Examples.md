@@ -54,3 +54,16 @@ add_examples:
 ```
 
 Note that the "war" configs currently will not work very well when combined due to using a different resource pack. I may add a combined RP in the future.
+
+## External Examples
+
+You can load examples made by other people hosted on sites like Github.
+
+The file must be a zip file containing a set of Magic configuration files. Then you can use `/mconfig fetch`, for example to load the [Better Potter](https://github.com/grisstyl/BetterPotter) configs by T0xicTyler, you can use:
+
+```
+mconfig example fetch betterpotter https://github.com/grisstyl/BetterPotter/archive/master.zip
+mconfig example set betterpotter
+```
+
+To switch your server to use those configs.
