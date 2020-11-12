@@ -36,6 +36,8 @@ This will activate the "potter" example configs, turning Magic into a Harry Pott
 | [arenas](MobArena)         | Wands meant for use in a mob arena     |   80%         |
 | sandbox         | For setting up your own [sandbox](http://sandbox.elmakers.com) server     |   100%         |
 | ranks | Includes a collection of static wands for use in a "rank" type server | 100% |
+| safe | Turns off all block damage | 100% |
+| slimefun | Use a merged [Slimefun resource pack](Slimefun) | 100% |
 
 ![Stars](http://i.imgur.com/3TM8yEy.png)
 ![Potter](http://i.imgur.com/XSz073S.png)
