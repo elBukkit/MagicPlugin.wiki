@@ -61,11 +61,11 @@ Note that the "war" configs currently will not work very well when combined due 
 
 You can load examples made by other people hosted on sites like Github.
 
-The file must be a zip file containing a set of Magic configuration files. Then you can use `/mconfig fetch`, for example to load the [Better Potter](https://github.com/grisstyl/BetterPotter) configs by T0xicTyler, you can use:
+The file must be a zip file containing a set of Magic configuration files. Then you can use `/mconfig fetch`, for example to load the [PotterPlus](https://github.com/grisstyl/PotterPlus) configs by T0xicTyler, you can use:
 
 ```
-mconfig example fetch betterpotter https://github.com/grisstyl/BetterPotter/archive/master.zip
-mconfig example set betterpotter
+mconfig example fetch potterplus https://github.com/grisstyl/PotterPlus/archive/master.zip
+mconfig example set potterplus
 ```
 
 To switch your server to use those configs.
