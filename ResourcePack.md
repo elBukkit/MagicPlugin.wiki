@@ -28,20 +28,9 @@ Please keep in mind that if you're not using the resource pack or a customized v
 
 ## Downloading
 
-The current version of the resource pack is subject to change, it's best to look at the default configs:
+The current version of the resource pack is subject to change, it's best to use the `/getrp url` command to get the current URL if you need to download the pack for some reason.
 
-https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/config/rp.yml
-
-You can also simply look on your server in plugins/Magic/defaults/config.defaults.yml
-
-## Changed Items
-* Several wand items:
-  * The wooden hoe (unbreakable only), for all wands and hats
-  * The golden sword, (unbreakable only) for the Master Sword, lightsabers and other sword-like items
-* The player skull item (not the block model, the inventory item) for spell icons
-* Chainmail armor- wizard robes and scarf
-
-[![Resource Pack](http://img.youtube.com/vi/lVZfKzUvwuo/0.jpg)](http://www.youtube.com/watch?v= lVZfKzUvwuo)
+You can also simply look on your server in plugins/Magic/defaults/config.defaults.yml to find the url under `resource_pack`.
 
 ### Using on Your Server
 
@@ -50,7 +39,7 @@ If you wish to use the Magic RP on your server, simply clear the resource pack f
 RP's are available for the example customized configurations as well, they will be used automatically when using an example config.
 
 ### Older versions
-Older versions of the resource pack occupy more items:
+Older versions of the resource pack occupy some vanilla items:
 
 * Several wand items:
   * The wooden hoe, the default wand
