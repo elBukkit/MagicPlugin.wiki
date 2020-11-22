@@ -55,6 +55,10 @@ be turned off in config.yml:
 
 
 <!-- -->
+-   [Dead Souls](https://www.spigotmc.org/resources/dead-souls.69409/
+    : Lost souls will show up in the Recall menu at level 2 and beyond 
+
+<!-- -->
 
 -   [BattleArenas](https://www.spigotmc.org/threads/battlearena.37552/)
     : Magic spells will respect teams
