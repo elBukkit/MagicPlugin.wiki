@@ -4,11 +4,15 @@ Magic has some integration with MobArena so you can set up magic-based classes, 
 
 ## Example Configs
 
-Put this in your plugins/Magic/config.yml to enable several ready-to-use arena wands:
+Use `/mconfig example add arenas` if you want to use all of the built-in arena classes. Note that this will import the stars, war and bending configs!
 
-`example: arena`
+Alternately, you can put this in your plugins/Magic/config.yml if you don't want to use the `mconfig` command:
+
+`example: arenas`
 
 The wands made available are used in the example MobArena class configs shown below.
+
+You can use your own wands and mobs in MobArea configs without importing the arenas example.
 
 ## Magic Wands and Items
 
