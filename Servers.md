@@ -6,6 +6,7 @@
 * **play.potterworldmc.com** : [Potterworld](http://potterworldmc.tk/) : A complete overhaul of Magic for a Harry Potter server. Wands, brooms, magic items, and more! This server has a custom texture pack with custom spell and wand icons.
 * **play.rsmv.net** : [RSMV](http://www.rsmv.net) : Everything magic! Wands, Spells, Mobs, Recipes, Collectibles, Rituals! + more!!
 * **magicvalor.live** : MagicValor : Magic elements: Aqua, Air, Blood, Electric, Flame, Terra. Civs: mineries, government types, automation, custom made world, and much more.
+* **play.peaceandcube.fr:10098** : [PeaceAndCube](https://peaceandcube.fr/) A French survival server proposing custom wands from Magic via dungeons and quests.
 
 ## These Servers Haven't Been Checked Recently
 
@@ -25,7 +26,6 @@ Please let me know if you notice they're down!
 * **play.pixelmine.org** : A Russian Minecraft network. Magic plugin translated in Russian. Only latest version of Minecraft, you can join from the unofficial client.
 * **mc.stonix.net** : A Russian Minecraft network. Magic plugin translated in Russian. Only latest version of Minecraft, you can join from the unofficial client.
 * **magicmech.nitrous.it** : Survival World running Magic.
-* **play.peaceandcube.fr:10098** : A French survival server proposing custom wands from Magic via dungeons and quests.
 
 ## Possibly Inactive
 
