@@ -25,7 +25,7 @@
 
 * [Custom Spells](Custom-Spells)
 * [EffectLib for Fancy Effects](EffectLib)
-* [Passives and Triggered Spells](Passives-and-Triggered-Spells)
+* [Passives and Triggered Spells](Passive-and-Triggered-Spells)
 * [Variables](Variables)
 * [Attributes](Attributes)
 * [Custom Shops](Shops)
