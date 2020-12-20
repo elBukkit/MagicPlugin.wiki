@@ -1,5 +1,48 @@
 If you have the [LibsDisguises](https://www.spigotmc.org/resources/libs-disguises-free.81/) plugin installed, magic can use disguises in mob configs and spells using the Disguise action.
 
+# Common Parameters
+
+* **type** : Required, the type of disguise to use. Can be "player" or any mob or other entity.
+
+These are all true/false parameters.
+
+* **invisible**
+* **burning**
+* **glowing**
+* **flying**
+* **sneaking**
+* **animations**
+* **sprinting**
+* **swimming**
+* **right_clicking**
+* **custom_name_visible**
+
+* **custom_name** : A name to give to the disguise
+
+# Equipment Parameters
+
+For types that can hold or wear items. These should reference an item or wand.
+
+* **helmet**
+* **boots**
+* **leggings**
+* **chestplate**
+* **mainhand**
+* **offhand**
+
+# Type-specific parameters
+
+* **profession** : Villagers
+* **baby**
+* **material** : Dropped_item
+* **data** : Dropp_item (deprecated)
+* **marker** : Armor stand
+* **baseplate** : Armor stand
+* **small** : Armor stand
+* **arms** : Armor stand
+* **name** : Player
+* **skin** : Player
+
 # Player disguises
 
 Player disguises can be done with `type: player`. You must provide a `name` for the player to use. By default the disguise will use that player's skin.
