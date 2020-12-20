@@ -7,6 +7,7 @@
 * **play.rsmv.net** : [RSMV](http://www.rsmv.net) : Everything magic! Wands, Spells, Mobs, Recipes, Collectibles, Rituals! + more!!
 * **magicvalor.live** : MagicValor : Magic elements: Aqua, Air, Blood, Electric, Flame, Terra. Civs: mineries, government types, automation, custom made world, and much more.
 * **play.peaceandcube.fr:10098** : [PeaceAndCube](https://peaceandcube.fr/) : A French survival server proposing custom wands from Magic via dungeons and quests.
+* **play.badwolfmc.com** : [BadWolfMC Gamma](https://www.badwolfmc.com) : An 18+ server network with a Whovian twist: any sufficiently advanced technology is indistinguishable from magic! Our Gamma server features Magic with custom wands, disguises, brewing, dungeons, and quests!
 
 ## These Servers Haven't Been Checked Recently
 
