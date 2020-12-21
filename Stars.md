@@ -6,25 +6,17 @@ These configs provide lightsabers, force powers, blasters and more.
 
 ## Using
 
-Simply add the following to your plugins/Magic/config.yml on a new line to enable these configs:
+Simply use the following command to enable these configs:
 
-`example: stars`
+`/mconfig example set stars`
 
 ## Choosing a Side
 
-Use `/cast starshop` to choose between Jedi or Sith, and get the components needed to craft a saber. This spell is meant to be put on an NPC so players can easily access it, but you can use `/cast` to test. 
+Use `/mnpc add starshop` to create an NPC "master". You can interact with this NPC to choose between Jedi or Sith, and get the components needed to craft a saber.
+
+You can also use `/cast starshop` to quickly test out the shop.
 
 You can only choose once, and will have to `/mage reset` yourself or others if you want to switch sides.
-
-## Combining
-
-To combine the war configs with the default (or other configs), use this instead:
-
-```
-add_examples:
-- stars
-- .. more configs if desired
-```
 
 ## Customizing
 
