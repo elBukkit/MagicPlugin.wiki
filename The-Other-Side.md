@@ -1,5 +1,17 @@
 The "Other Side" will give players a strange, alternate dimension to travel
-to. Using the same seed for both the normal and "other" world creates a
+to. 
+
+## Enabling
+
+Use the following command to enable the nether side configs:
+
+`/mconfig example add otherside`
+
+Players can then use the Phase spell (available at the Student rank) to travel to the alternate dimension.
+
+## Screenshots
+
+Using the same seed for both the normal and "other" world creates a
 cool effect when traveling back and forth:
 
 ![Normal
