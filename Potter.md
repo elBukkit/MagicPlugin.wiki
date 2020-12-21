@@ -6,17 +6,7 @@
 
 Simply add the following to your plugins/Magic/config.yml on a new line to enable these configs:
 
-`example: potter`
-
-## Combining
-
-To combine the war configs with the default (or other configs), use this instead:
-
-```
-examples:
-- potter
-- .. more configs if desired
-```
+`mconfig example set potter`
 
 ## Customizing
 
@@ -105,6 +95,6 @@ Potter spells and wands can be seen here:
 
 http://mine.elmakers.com/?example=potter#spells
 
-## BetterPotter 
+## PotterPlus 
 
-[BetterPotter](https://github.com/MineStein/BetterPotter) is an expansion to the example Potter configs built into Magic. they are adaptable, largely modular by design, and more lore-accurate to Harry Potter. 
+[PotterPlus](https://github.com/grisstyl/PotterPlus) is an expansion to the example Potter configs built into Magic. they are adaptable, largely modular by design, and more lore-accurate to Harry Potter. 
