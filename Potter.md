@@ -4,9 +4,9 @@
 
 ## Using
 
-Simply add the following to your plugins/Magic/config.yml on a new line to enable these configs:
+Simply use the following command to enable these configs:
 
-`mconfig example set potter`
+`/mconfig example set potter`
 
 ## Customizing
 
