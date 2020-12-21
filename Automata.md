@@ -8,6 +8,23 @@ new challenge and form of gameplay to Minecraft.
 
 Magic has a more generic superset of Automata, ["automatic blocks"](AutomaticBlocks) which can be used to spawn mobs, add effects to the world, or other special behaviors.
 
+## Enabling
+
+Automata are not available by default, you can add the to your server with
+
+`/mconfig example add automata`
+
+This will not spawn them by default. (See the [Other Side](The-Other-Side) example if you want that). You can test out an automata (be careful!!) using the the `/cast command`:
+
+```
+/cast birth_hunter
+/cast birth_snake
+/cast birth_worm
+/cast birth_virus
+```
+
+Those go in order of danger. Use great caution spawning these anywhere near civilization!
+
 ### Destroying Automata
 
 To destroy an automata, you must use block-destroying spells such as Blast. Once enough of their blocks have been destroyed, the automata will die.
@@ -88,27 +105,18 @@ different set of blocks.
 
 ### Naturally Spawning
 
-You can configure the
-[MagicWorlds](http://dev.bukkit.org/plugins/magicworlds) plugin to have
-Automata spawn naturally in your world. I definitely suggest doing this
-in a secondary world!
+You can configure a world to spawn automata naturally. I definitely suggest doing this
+in a secondary world! This is what the [Other Side](The-Other-Side) example is all about.
 
 This is done by using a "cast" entity spawn rule - giving the plugin a
 percent chance of casting an Automata spell whenever a certain entity
-type spawns. The AnimateSpell takes an optional "seed\_radius"
-parameter, which is used by MagicWorlds to seed a cube of blocks in
-before creating the Automata. This allows you to configure automata that
-will spawn naturally with a specific block type.
+type spawns.
 
 Take care which entity types you choose for replacement, vanilla
 light-level rules will apply. There is also an optional "allow\_indoors"
 parameter I use to make sure they never spawn indoors (underneath a
 non-air block), regardless of light level. This would need to be
 disabled in the nether.
-
-See [the "otherside" example MagicWorlds
-config](https://raw.githubusercontent.com/elBukkit/MagicWorlds/master/src/main/resources/examples/otherside/config.yml)
-for details.
 
 Warnings
 --------
