@@ -48,8 +48,8 @@ These examples add extra features to the base survival configuration. These are 
 | Example       | Description   | 
 | ------------- |:-------------:|
 | [engineering](Engineering)        | Players can learn building magic, leveling up to WorldEdit-like powers |
-| [netherside](The Nether Side)        | Create an alternate reality players can travel to with the Phase spell. |
-| [otherside](The Other Side)        | The original alternate reality, comes with dangerous automata. |
+| [netherside](The-Nether-Side)        | Create an alternate reality players can travel to with the Phase spell. |
+| [otherside](The-Other-Side)        | The original alternate reality, comes with dangerous automata. |
 | [automata](Automata)        | Dangerous block monsters. Used by the otherside example. |
 | robes        | Bring back robe textures and recipes|
 | norp         | Turn off the resource pack|   |
