@@ -10,6 +10,10 @@ Simply use the following command to enable these configs:
 
 Use `/mnpc add bendingshop` to add an NPC that will teach you one of four bending styles.
 
+You can also use `/cast bendingshop ` to quickly test out the shop.
+
+You can only choose an element once, and will have to `/mage reset` yourself or others if you want to switch.
+
 ## Customizing
 
 Changes to the customized configs in plugins/Magic will affect example configurations as normal. Example configs are fully customizable.
