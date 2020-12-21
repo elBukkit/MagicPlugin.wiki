@@ -4,21 +4,11 @@
 
 ## Using
 
-Simply add the following to your plugins/Magic/config.yml on a new line to enable these configs:
+Simply use the following command to enable these configs:
 
-`example: bending`
+`/mconfig example set bending`
 
-Use `/cast bendingshop` to see the four bending focus items.
-
-## Combining
-
-To combine the bending configs with the default (or other configs), use this instead:
-
-```
-add_examples:
-- bending
-- .. more configs if desired
-```
+Use `/mnpc add bendingshop` to add an NPC that will teach you one of four bending styles.
 
 ## Customizing
 
