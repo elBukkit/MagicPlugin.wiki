@@ -8,54 +8,72 @@ If you'd like to try them out, it's easy! It is recommended to do this on a test
 
 ## Using Examples
 
-Simply add a line like the following to your plugins/Magic/config.yml:
-
-`example: potter`
+To activate an example, use `/mconfig example set potter`
 
 This will activate the "potter" example configs, turning Magic into a Harry Potter themed plugin.
+
+If you want to *add* an example on top of your existing set up, use `/mconfig example add potter`. 
+This is mostly intended for the survival add-on examples, but can also be used to create a mash-up server.
+
+You can also add a line like the following to your plugins/Magic/config.yml, if you prefer file editing to commands:
+
+`example: potter`
 
 ## Customizing Examples
 
 [Customization](Customization) is done in the same way as when using the default configs. The spells.yml, wands.yml and other files in plugins/Magic will override the example configurations.
 
+Some examples will offer suggestions about how to customize when loaded.
+
 ## Built-in Examples
-| Example       | Description   | % Completion  | 
-| ------------- |:-------------:| -------------:|
-| [survival](Survival)        | Default survival| 100%          |
-| [engineering](Engineering)        | WorldEdit on a wand| 100%          |
-| [automata](Automata)        | Dangerous block monsters| 100%          |
-| robes        | Bring back robe textures and recipes| 100%          |
-| norp        | Turn off the resource pack| 100%          |
-| skulls        | Use player skull icons instead of RP| 100%          |
-| [rpg](RPG)        | RPG Style| 5%          |
-| [painterly](Painterly)        | Painterly Icons | 100%          |
-| [potter](Potter)        | Harry Potter  | 100%          |
-| [bending](Bending)       | Avatar        |   10%         |
-| [stars](Stars)         | Star Wars     |   10%         |
-| [war](War)         | FPS     |   40%         |
-| [arenas](MobArena)         | Wands meant for use in a mob arena     |   80%         |
-| sandbox         | For setting up your own [sandbox](http://sandbox.elmakers.com) server     |   100%         |
-| ranks | Includes a collection of static wands for use in a "rank" type server | 100% |
-| safe | Turns off all block damage | 100% |
-| [slimefun](Slimefun) | Use a merged [Slimefun resource pack](Slimefun) | 100% |
+
+### Stand-Alone Configurations
+
+These examples will completely change the way Magic works, if used with `/mconfig example set <example>`. 
+They can also be mixed together using `/mconfig example add <example>`
+
+| Example       | Description   | 
+| ------------- |:-------------:|
+| [survival](Survival)        | Default survival. This is the configuration you get when you first install the plugin.|
+| [potter](Potter)        | Harry Potter  |
+| [bending](Bending)       | Avatar        |
+| [stars](Stars)         | Star Wars     |
+| [war](War)         | FPS     |
+| sandbox         | For setting up your own [sandbox](http://sandbox.elmakers.com) server     |
+
+### Survival Add-Ons
+
+These examples add extra features to the base survival configuration. These are added using `/mconfig example add <example>`
+
+| Example       | Description   | 
+| ------------- |:-------------:|
+| [engineering](Engineering)        | Players can learn building magic, leveling up to WorldEdit-like powers |
+| [netherside](The Nether Side)        | Create an alternate reality players can travel to with the Phase spell. |
+| [otherside](The Other Side)        | The original alternate reality, comes with dangerous automata. |
+| [automata](Automata)        | Dangerous block monsters. Used by the otherside example. |
+| robes        | Bring back robe textures and recipes|
+| norp         | Turn off the resource pack|   |
+| skulls       | Use player skull icons instead of RP|
+| [painterly](Painterly)        | Painterly Icons |
+| [arenas](MobArena)         | Wands meant for use in a mob arena     |
+| ranks | Includes a collection of static wands for use in a "rank" type server |
+| safe | Turns off all block damage |
+| [slimefun](Slimefun) | Use a merged [Slimefun resource pack](Slimefun) |
+
+### Incomplete Examples
+
+While many of the examples are extremely bare-bones, these are not ready to be used at all.
+
+| Example       | Description   | 
+| ------------- |:-------------:|
+| [rpg](RPG)        | RPG Style|
+
+## Screenshots
 
 ![Stars](http://i.imgur.com/3TM8yEy.png)
 ![Potter](http://i.imgur.com/XSz073S.png)
 ![Bending](http://i.imgur.com/nXVOV3Q.png)
 ![War](http://i.imgur.com/d6ch1kd.png)
-
-## Combining Examples
-
-The elMakers free-for-all server combines all of the configs for demo purposes. I can't imagine why you'd want to do this on a real server, but if you are interested, the "add_examples" configuration can be used like so:
-
-```
-add_examples:
-- potter
-- bending
-- stars
-```
-
-Note that the "war" configs currently will not work very well when combined due to using a different resource pack. I may add a combined RP in the future.
 
 ## External Examples
 
