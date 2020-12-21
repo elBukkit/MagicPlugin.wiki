@@ -1,0 +1,15 @@
+The "Other Side" will give players a strange, alternate dimension to travel
+to. Using the same seed for both the normal and "other" world creates a
+cool effect when traveling back and forth:
+
+![Normal
+World](https://lh5.googleusercontent.com/-KRF6tNNedWc/U0d6A2fVWvI/AAAAAAAAAKk/eUcj8bgic3Y/w935-h553-no/2014-04-10_22.12.47.png)
+![Other
+World](https://lh4.googleusercontent.com/-12_CzJ_Lsww/U0d5-_6yBSI/AAAAAAAAAKU/2ug-HVEAm_0/w935-h553-no/2014-04-10_22.12.29.png)
+
+![Normal
+World](https://lh4.googleusercontent.com/-QeSWTPs944I/U0d5_RuK04I/AAAAAAAAAKY/iGkK332-HII/w935-h553-no/2014-04-10_22.11.28.png)
+![Other
+World](https://lh5.googleusercontent.com/-qcl2Ij_MWQU/U0d5_fwNGTI/AAAAAAAAAKc/GvdVpzDuseY/w935-h553-no/2014-04-10_22.11.39.png)
+
+This world will have [Automata](Automata) spawning naturally in it, as well as dangerous magic mobs.
