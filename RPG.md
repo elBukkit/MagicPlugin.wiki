@@ -8,9 +8,9 @@ The "example" configs provide a rich framework of character classes and attribut
 
 ## Using
 
-Simply add the following to your plugins/Magic/config.yml on a new line to enable these configs:
+Simply use the following command to enable these configs:
 
-`example: rpg`
+/mconfig example add rpg`
 
 ## Combining
 
