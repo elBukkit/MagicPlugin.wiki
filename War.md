@@ -7,19 +7,15 @@ The "war" configs switch out wands and spells for guns and bullets. Magic block 
 
 ## Using
 
-Simply add the following to your plugins/Magic/config.yml on a new line to enable these configs:
+Simply use the following commadn to enable these configs:
 
-`example: war`
+`/mconfig example set war`
 
 ## Combining
 
 To combine the war configs with the default (or other configs), use this instead:
 
-```
-add_examples:
-- war
-- .. more configs if desired
-```
+`/mconfig example add war`
 
 Note that if you mix the war configs with other configs, a different resource pack will be used.
 This will not include custom armor, mob textures and sounds, but will include all weapons and vehicles.
