@@ -1,5 +1,12 @@
 # Heroes Integration
 
+**Magic is no longer compatible with current versions of Heroes.**
+
+Sorry for any inconvience!
+
+
+## Old Information
+
 Use the "/mskills" command for a graphical skills menu. You may take items out of the skills menu and place them in your hotbar for use as quick-select skills.
 
 `/mskills`
