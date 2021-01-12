@@ -4,6 +4,10 @@ Magic NPCs can be used to cast spells on players, allow them to check spell upgr
 
 They can also run commands on right-click, as well as have any of the triggered events that [Magic Mobs](MagicMobs) can have.
 
+## WorldGuard
+
+NOTE: If you want to use NPCs inside of WorldGuard regions, you will need to set `mobs.block-plugin-spawning: false` inside WorldGuard's config.yml
+
 ## Citizens NPCs
 
 If you are already using [Citizens NPCs](Citizens) you can also attach the "magic" or "command" trait for similar features to Magic NPCs.
