@@ -95,15 +95,13 @@ Magic also comes with [built-in "example" defaults](Examples) that can be used.
 The default Magic experience entails:
 
 -   Players have access to no Magic commands
--   Players may craft wands of various strengths (blaze rod and nether
-    star being the default recipe)
--   Players may find spell points in naturally-spawned chests (if using
-    [MagicWorlds](/elBukkit/MagicWorlds/wiki))
--   Wands start out low-level, but can be upgraded with SP on an
-    enchanting table
+-   Players may craft wands and other magic items
+-   Players earn Spell Points (SP) by using their spells
+-   Players learn new spells by using SP at an enchanting table
+-   A player will rank up once they've collected all spells at their current rank
 -   Wands can be bought in Magic or Essentials shops and included in Essentials kits.
--   Wands can be used in other plugins such as ShopKeepers.
 -   Wands are bound to the player, and no other player may wield it.
+-   Players keep wands when they die
 -   Admins can set up quests or other rewards to upgrade or create
     wands.
 -   Wands are indestructible. They will show up on dynmap (if installed)
@@ -120,8 +118,7 @@ Any of the above may be disabled or modified. Some different options:
     inventory (the default), click-to-cycle, and a powerful
     hotbar-enabled inventory mode.
 -   Permission-based wands, spells and commands (ranking, VIPs, etc)
--   Different wand types, crafting recipes, and enchanting paths
--   Players keep wands on death (all players, or per-wand)
+-   Different wand types, crafting recipes, and progression paths
 -   Wands come pre-filled with all spells the player has permission to
     use
 -   Reagents instead of mana
