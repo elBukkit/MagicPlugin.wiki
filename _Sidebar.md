@@ -8,6 +8,7 @@
 * [Customization](Customization)
 * [Resource Pack](ResourcePack)
 * [Examples](Examples)
+* [Customizing Messages, Localization and Languages](Messages)
 * [Vanity Items](Vanity-Items)
 
 # Advanced Setup
