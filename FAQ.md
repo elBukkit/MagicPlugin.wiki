@@ -8,6 +8,10 @@ Keep in mind that whatever you add to your customized files gets _added_ to the 
 See [the Customization Section](Customization) for more information.
 </p></details>
 
+**My broomstick won't move!** <details><summary><Answer></summary><p>
+You're using Paper and have set `armor_stand_tick` to false. Set it back to true.
+Broomsticks (and other things) in Magic use armor stands, so turning off their ability to move will break them.
+
 **I'm getting errors from my configs!** <details><summary>Answer</summary><p>
 First, check to make sure you are using spaces in your yaml configs, and not tabs.
 
