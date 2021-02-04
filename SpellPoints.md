@@ -82,6 +82,11 @@ This value is in milliseconds, so you might need to pull out your calculator!
 
 You can also modify this value per-spell, should you wish to have some spells earn SP more frequently than others.
 
+To change the default to 1 minute, you can use this command:
+```
+/mconfig configure spell default earns_cooldown 60000
+```
+
 ## Disabling Earning SP
 
 If you want to give out SP via shops or some other method and don't want players to earn spell points for casting spells, put this in config.yml:
