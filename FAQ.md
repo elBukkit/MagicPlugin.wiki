@@ -12,6 +12,9 @@ See [the Customization Section](Customization) for more information.
 You're using Paper and have set `armor_stand_tick` to false. Set it back to true.
 Broomsticks (and other things) in Magic use armor stands, so turning off their ability to move will break them.
 
+**How do I change the Spell Point Cooldown?** <details><summary>Answer</summary><p>
+You can change the spell point cooldown globally or per-spell by editing the spell config. See [SP Balancing](SpellPoints#balancing-sp) for more information.
+
 **I'm getting errors from my configs!** <details><summary>Answer</summary><p>
 First, check to make sure you are using spaces in your yaml configs, and not tabs.
 
@@ -20,6 +23,8 @@ It's a good idea to get an editor that understands Yaml, rather than using somet
 Also make sure you do not have any leading spaces at the top level, `example: potter` is good, ` example potter` is not.
 
 Try to use a [Yaml validation tool](http://yaml-online-parser.appspot.com) to see where your errors are before asking for help.
+
+The in-game editor (`/mconfig editor`) will also help spot these kind of errors.
 </p></details>
 
 **My wand is acting weird in creative mode** <details><summary>Answer</summary><p>
