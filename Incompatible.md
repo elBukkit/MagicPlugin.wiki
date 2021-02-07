@@ -10,6 +10,7 @@ The following plugins may interfere with Magic items, causing them to lose data,
 - Bags2
 - [FurnitureLib](https://github.com/elBukkit/MagicPlugin/issues/653)
 - Power Ranks (does not seem to work with Magic permissions)
+- UltraPermissions (also does not work, don't know why??)
 
 This plugin will break many of Magic's GUIS
 - Itemjoin
