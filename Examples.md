@@ -81,11 +81,13 @@ While many of the examples are extremely bare-bones, these are not ready to be u
 
 You can load examples made by other people hosted on sites like Github.
 
-The file must be a zip file containing a set of Magic configuration files. Then you can use `/mconfig fetch`, for example to load the [PotterPlus](https://github.com/grisstyl/PotterPlus) configs by T0xicTyler, you can use:
+The file must be a zip file containing a set of Magic configuration files. Then you can use `/mconfig fetch`, for example to load the [PotterPlus](https://github.com/PotterPlus/PotterPlus) configs by T0xicTyler, you can use:
 
 ```
-mconfig example fetch potterplus https://github.com/grisstyl/PotterPlus/archive/master.zip
+mconfig example fetch potterplus https://github.com/PotterPlus/PotterPlus/archive/master.zip
 mconfig example set potterplus
 ```
 
 To switch your server to use those configs.
+
+See [here](Publishing) for information on creating your own external example if you'd like to share your Magic creations with the world!
