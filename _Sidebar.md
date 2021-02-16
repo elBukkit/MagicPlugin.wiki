@@ -3,6 +3,7 @@
 * [Home](https://github.com/elBukkit/MagicPlugin/wiki)
 * [FAQ](FAQ)
 * [Progression](Progression)
+* [Spell Points](SpellPoints)
 * [Crafting](Crafting)
 * [Basic Setup](Admins)
 * [Customization](Customization)
