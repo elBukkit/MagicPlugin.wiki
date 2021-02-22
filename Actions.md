@@ -22,7 +22,31 @@ If you can't seem to get the effect you want, and have a bit of Java/Bukkit expe
 
 This will let you mix your custom actions in with the builtin actions!
 
-All you need to do is to implement the [SpellAction](http://jenkins.elmakers.com/job/MagicAPI/doxygen/interfacecom_1_1elmakers_1_1mine_1_1bukkit_1_1api_1_1action_1_1_spell_action.html) interface found in MagicAPI. Alternately, you can extend [BaseSpellAction](http://jenkins.elmakers.com/job/MagicLib/doxygen/classcom_1_1elmakers_1_1mine_1_1bukkit_1_1action_1_1_base_spell_action.html) in MagicLib, which takes care of some of the boilerplate code for you.
+All you need to do is to implement the [SpellAction](https://github.com/elBukkit/MagicPlugin/blob/master/MagicAPI/src/main/java/com/elmakers/mine/bukkit/api/action/SpellAction.java) interface found in MagicAPI. Alternately, you can extend [BaseSpellAction](http://jenkins.elmakers.com/job/MagicLib/doxygen/classcom_1_1elmakers_1_1mine_1_1bukkit_1_1action_1_1_base_spell_action.html) in MagicLib, which takes care of some of the boilerplate code for you.
+
+If using BaseSpellAction (which I would recommend), you will need to build against the Magic plugin itself, not the API. The plugin is not available in the Central Maven repo, so you will have to add the elMakers repo:
+
+```
+    <repositories>
+        <repository>
+            <id>elMakers</id>
+            <url>http://maven.elmakers.com/repository/</url>
+        </repository>
+    </repositories>
+```
+
+Then you would add Magic as a dependency like this:
+```
+
+    <dependencies>
+        <dependency>
+            <groupId>com.elmakers.mine.bukkit.plugins</groupId>
+            <artifactId>Magic</artifactId>
+            <version>8.3</version>
+            <scope>provided</scope>
+        </dependency>
+   </dependencies>
+```
 
 ### Action anatomy
 
