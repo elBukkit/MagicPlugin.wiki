@@ -41,6 +41,14 @@ You can use magic mobs directly in MobArena configs. For example:
           monster: darkwizard
 ```
 
+## War Items
+
+Some of the example classes use items from the war configs. If you want to use these classes, you will also need to add the war configs via
+
+`/mconfig example add war`
+
+This will add a variety of guns and vehicles, but none of it will be available to players by default.
+
 ## Working Examples
 
 See here for some class, mob and reward examples. I'm using these on my dev server:
