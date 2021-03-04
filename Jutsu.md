@@ -1,0 +1,3 @@
+# Naruto Jutsu Example
+
+This example is currently incomplete. It contains a selection of jutsu spells, but no paths, wands or any way to use the skills.
