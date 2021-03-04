@@ -45,7 +45,7 @@ Appearances obtained via rankup (student, apprentice, master, engineer, architec
 
 ## Unlocking Wand Effects
 
-`mage setdata <player> wand_effects.bubble`
+`mage setdata <player> wand_effects.bubble true`
 
 Effects included in the survival configs:
 * bubble
@@ -54,7 +54,7 @@ Effects included in the survival configs:
 
 ## Unlocking Wand Colors
 
-`mage setdata <player> wand_colors.red`
+`mage setdata <player> wand_colors.red true`
 
 Colors included in the survival configs:
 * red
