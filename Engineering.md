@@ -14,6 +14,12 @@ Use this command to add engineering magic to your base survival configs:
 
 Player swill be able to advance to engineer rank after master("Wizard"), and then architect after that.
 
+## Engineering Spells
+
+Engineering magic generally consists of spells that make permanent changes to the world. The spell start off simple, such as placing blocks from a distance, but at the Architect rank you will have WorldEdit-like powers to create giant constructions.
+
+You _will_ need to have the blocks in order to build, the magic is meant to be non-exploitable and still fit within a survival ecosystem without throwing the economy out of whack.
+
 ## Conduit Rank
 
 There is a final rank available, "Conduit". At this rank players can use their engineering spells without having to spend blocks. This gives them WorldEdit-like power with unlimited resources.
@@ -22,6 +28,18 @@ Since this will hugely unbalance a server, this rank is not attainable by defaul
 
 `/mnpc add conduitshop`
  
+## Material Brushes
+
+A "brush" is a block type used for building. Players can collect different brushes that they can use to build with.
+
+There are also some special brushes that players can earn while ranking up:
+
+* **erase** : Build with air
+* **copy** : Build with the same material as your target
+* **clone** : Select a source location and clone blocks from source to target
+* **replicate** : Similar to clone, but moves the source location as you cast so you can copy large structures across multiple spell casts
+* **map** : Build pixel art by using an [image map](ImageMaps)
+
 ## Brush Selection
 
 With an engineering spell equipped, a player may press shift+Q (sneak+drop) to open the brush selector. Here a player may choose what material will be used when building. Players must acquire new brushes by enchanting their wands in order to build with new materials.
