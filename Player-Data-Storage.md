@@ -6,8 +6,13 @@ Player data contains the classes and spells players have unlocked, SP earned, va
 
 If you would prefer to store your player data in a database, Magic will easily let you do this!
 
-See the [default configs](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/config/data_storage.yml) here for examples:
+Magic can also migrate existing player data from the flatfile format, or from any store type to any other.
 
+See the [default configs](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/config/data_storage.yml) here for examples.
+
+## Using the editor
+
+Use `/mconfig editor config player_data_store` to edit the player data store configs, and add the following:
 
 ## SQLite
 ```
@@ -18,12 +23,14 @@ player_data_store:
 
 ## MySQL
 
+MySQL can also be used, this can be useful if you have servers on a Bungee (or other proxy) network and you want their magic data to stay in sync across all servers. Note you will probably also want to set up inventory syncing, which is not something Magic will do for you.
+
 All parameters are optional, though you will hopefully need to at least specify user and password.
 ```
 player_data_store:
   class: MySQL
   database: magic
-  host: localhost
+  host: yourdatabaseserver
   port: 3306
   user: minecraft
   password: somethingsecure
@@ -49,7 +56,7 @@ It is _recommended_ to turn on a server whitelist during this process, though it
 
 It is _**strongly** recommended_ to backup your existing player data before migrating!
 
-In config.yml you would change your existing `player_data_store` block to `migrate_data_store`, like this:
+In config.yml (or the editor) you would change your existing `player_data_store` block to `migrate_data_store`, like this:
 
 ```
 migrate_data_store:
@@ -59,4 +66,6 @@ migrate_data_store:
 
 This block has the configuration of where your player data currently resides. The `player_data_store` block should contain your new player data configuration.
 
-Once this is set up, you should run the `/magic migrate` command to push the migration process through.
+Once this is set up, you should run the `/magic migrate` command to push the migration process through (or it will happen at next boot).
+
+After migration is complete you can remove the `migrate_data_store` config, using the same editor command as before.
