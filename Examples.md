@@ -91,4 +91,8 @@ mconfig example set potterplus
 
 To switch your server to use those configs.
 
+See [the default configs](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/defaults/config/external_examples.yml) for all of the builtin external examples. These can be fetched by name without specifying the url, e.g.
+
+`/mconfig example fetch extramobs`
+
 See [here](Publishing) for information on creating your own external example if you'd like to share your Magic creations with the world!
