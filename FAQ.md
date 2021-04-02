@@ -77,7 +77,6 @@ You will need to use the [Resource Pack](ResourcePack) for the spell and wand ic
 **What is the rank progression?** <details><summary>Answer</summary><p>
 Wands progress from Beginner, to Student, Apprentice, Master, Engineer, Architect. The Engineer and Architect ranks are locked by default (see below). I use a [customized enchanting.yml](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/examples/elworld/enchanting.yml) on my survival server to tie the wand rank to player rank, but otherwise it is entirely a property of the wand. 
 
-If a player loses their wand, they lose all of their progress.
 </p></details>
 
 **How can I enable the Engineering magic?** <details><summary>Answer</summary><p>
