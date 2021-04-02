@@ -75,16 +75,8 @@ You will need to use the [Resource Pack](ResourcePack) for the spell and wand ic
 </p></details>
 
 **What is the rank progression?** <details><summary>Answer</summary><p>
-Wands progress from Beginner, to Student, Apprentice, Master, Engineer, Architect. The Engineer and Architect ranks are locked by default (see below). I use a [customized enchanting.yml](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/examples/elworld/enchanting.yml) on my survival server to tie the wand rank to player rank, but otherwise it is entirely a property of the wand. 
+Wands progress from Beginner, to Student, Apprentice, Master, Engineer, Architect and Conduit. The Engineer and Architect ranks are not available by default, you have to add the engineering examples with `/mconfig example add engineering`. Conduit is further locked, you will get instructions on how to allow that if you want, when adding the engineering example.
 
-</p></details>
-
-**How can I enable the Engineering magic?** <details><summary>Answer</summary><p>
-Because it can unbalance a server economy, be used for mega-griefing, and generally allows player a level of power not normally given to anyone but head architects or other staff with WorldEdit permissions- Engineering magic is off-limits in the default configurations. 
-
-When players reach the end of the Master path, they will be prompted to learn Rollback (the "undo" spell). If you wish, you can provide them with this spell via a spell shop- there is an "engineershop" spell built into Magic for this purpose, to be used in a [Citizens NPC](NPC) trait.
-
-Likewise, Architect is locked on the "Absorb" spell, and there is an "architectshop" NPC spell to allow players to unlock the final rank.
 </p></details>
 
 **A player has lost their wand, what can I do?** <details><summary>Answer</summary><p>
@@ -101,17 +93,6 @@ Spells won't target NPCs by default. You can turn this on by adding "target_npc:
 default:
  parameters:
    target_npc: true
-```
-</p></details>
-
-**The resource pack does not load right away, how can I change that?** <details><summary>Answer</summary><p>
-See this config option from config.yml:
-```
-# This will delay sending resource packs to players. This can mitigate issues with the vanilla
-# client timing out on connect due to RP processing on potato computers.
-# This value is in milliseconds.
-# Set this to 0 to set resource packs immediately on join.
-resource_pack_delay: 2000
 ```
 </p></details>
 
