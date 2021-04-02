@@ -42,10 +42,6 @@ See [the Messages Section](Messages) for more information.
 See the [Examples](Examples) section.
 </p></details>
 
-**How does Potterworld do X?** <details><summary>Answer</summary><p>
-Potterworld has their own private custom configs loosly based on the potter configs, as well as a host of private, custom plugins. I am not directly affiliated with this server and can't provide any details of what they do there.
-</p></details>
-
 **How do I change shop prices?** <details><summary>Answer</summary><p>
 
 See here for information on customizing shops: [Shops](https://github.com/elBukkit/MagicPlugin/wiki/Shops#changing-prices)
@@ -66,10 +62,6 @@ You can also visit the [elMakers sandbox server](http://sandbox.elmakers.com) fo
 All of the survival crafting recipes can be seen here: [crafting configs](https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/main/resources/examples/survival/crafting)
 
 They are also viewable on your server, in plugins/Magic/defaults/crafting.defaults.yml
-</p></details>
-
-**Why are all the crafting recipes full of nether stars?** <details><summary>Answer</summary><p>
-I chose nether stars because I consider it an "end game" sort of item, and I want wands to be something players progress to, something they earn. This is configurable, of course!
 </p></details>
 
 **Sometimes my wands randomly stop working!** <details><summary>Answer</summary><p>
