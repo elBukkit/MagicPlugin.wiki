@@ -10,4 +10,27 @@ Note that this resource pack does not get automatically updated, but I will do m
 
 Also note that there are some items in the `item-models.yml` that do not actually have an appearance in the Slimefun RP. These will need to be removed from the yml file or they will show up incorrectly in Slimefun. 
 
-These items seem to be the multi-tool items, but you may have to experiment and see.
+These items seem to be the multi-tool items, but you may have to experiment and see. This may or may not be a complete list (Thanks, Renzotom!)
+
+```
+ENDER_HELMET: 0
+SLIME_HELMET: 0
+MAGICAL_BOOK_COVER: 0
+GLOWSTONE_HELMET: 0
+CACTUS_HELMET: 0
+DURALUMIN_MULTI_TOOL: 0
+SOLDER_MULTI_TOOL: 0
+BILLON_MULTI_TOOL: 0
+STEEL_MULTI_TOOL: 0
+DAMASCUS_STEEL_MULTI_TOOL: 0
+REINFORCED_ALLOY_MULTI_TOOL: 0
+CARBONADO_MULTI_TOOL: 0
+SCUBA_HELMET: 0
+NIGHT_VISION_GOGGLES: 0
+SOLAR_GENERATOR: 0
+SOLAR_GENERATOR_2: 0
+SOLAR_GENERATOR_3: 0
+SOLAR_GENERATOR_4: 0
+GPS_MARKER_TOOL: 0
+SOLAR_PANEL: 0
+```
