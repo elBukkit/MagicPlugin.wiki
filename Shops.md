@@ -6,6 +6,15 @@ See [itemshop](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/mai
 
 Under the hood, the Shop action re-works its parameters into expanded Selector parameters.
 
+## Adding a Shop NPC
+
+NPCs can cast any spell, including shops. You can set one up with these commands:
+
+```
+/mnpc add Magic Items!
+/mnpc cast magicitemshop
+```
+
 ## Creating a Custom Shop
 
 Making a custom shop is pretty easy if you inherit from the[buyshop](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/survival/spells/buyshop.yml) or [sellshop](https://github.com/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/survival/spells/sellshop.yml) spells. 
