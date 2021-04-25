@@ -3,7 +3,8 @@
 * **sandbox.elmakers.com** : [elMakers Sandbox](http://sandbox.elmakers.com) : The official Magic sandbox. Use the [corresponding website](http://sandbox.elmakers.com) to try out making your own spells!
 * **mine.elmakers.com** : [elMakers Survival+](http://mine.elmakers.com) : The official Magic survival dev server. Come to preview the plugin, all builtin example configs are shown here, except for the RPG configs.
 * **rpg.elmakers.com** : [elMakers RPG](http://mine.elmakers.com/?example=rpg) : The official Magic RPG dev server. Come to preview an example D&D-style RPG setup.
-* **McPrime.sapce** : [PrimeSpace](https://mc-primespace.ru) : Russian Minecraft server, many interesting modes, including magic, with its own training and many interesting things! (Русский)
+
+* **McPrime.sapce** : [PrimeSpace](https://mc-primespace.ru) : Russian Minecraft server, many interesting modes, including magic, with its own training and many interesting things! ([Русский](https://vk.com/prime_space))
 * **play.potterworldmc.com** : [Potterworld](http://potterworldmc.tk/) : A complete overhaul of Magic for a Harry Potter server. Wands, brooms, magic items, and more! This server has a custom texture pack with custom spell and wand icons.
 * **play.rsmv.net** : [RSMV](http://www.rsmv.net) : Everything magic! Wands, Spells, Mobs, Recipes, Collectibles, Rituals! + more!!
 * **magicvalor.live** : MagicValor : Magic elements: Aqua, Air, Blood, Electric, Flame, Terra. Civs: mineries, government types, automation, custom made world, and much more.
