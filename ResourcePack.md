@@ -89,7 +89,11 @@ The linking between configs and models in the resource pack is done with custom 
 
 Each model in the "overrides" list corresponds to a specific custom model data number. You can configure or spawn in these items with
 
-`/mgive stick{CustomModelData:180001}`
+`/mgive stick{18001}`
+
+On older versions of Magic you may need to use a slightly longer format:
+
+`/mgive stick{CustomModelData:18001}`
 
 #### Pre-1.14 (Damage predicates rather than custom model data)
 
