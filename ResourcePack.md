@@ -53,14 +53,14 @@ Older versions of the resource pack occupy some vanilla items:
   * The architect wand
 
 If you are using a version of Magic prior to 6 (for 1.8 servers), you may need the following RPs instead:
-* <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-RP-5.zip>
-* <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-potter-RP-5.zip>
-* <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-bending-RP-5.zip>
+* <http://rp.elmakers.com/Magic-RP-5.zip>
+* <http://rp.elmakers.com/Magic-potter-RP-5.zip>
+* <http://rp.elmakers.com/Magic-bending-RP-5.zip>
 
 If you are using a version of Magic prior to 5 (for 1.7 servers), you may need the following RPs instead:
-* <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-RP-4.zip>
-* <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-potter-RP-4.zip>
-* <https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-bending-RP-4.zip>
+* <http://rp.elmakers.com/Magic-RP-4.zip>
+* <http://rp.elmakers.com/Magic-potter-RP-4.zip>
+* <http://rp.elmakers.com/Magic-bending-RP-4.zip>
 
 These RPs should be identical to the current versions, except that they include an override for the zombie horse texture, used for the 2D broom texture while riding.
 
@@ -145,4 +145,4 @@ I made a "painterly" RP before realizing the free/open icons I found were alread
 
 Just put "example: painterly" in your config.yml to turn them on, or use the RP directly:
 
-https://s3-us-west-2.amazonaws.com/elmakers/Magic/Magic-painterly-RP-6-1.zip
+http://rp.elmakers.com/Magic-painterly-RP-6-1.zip
