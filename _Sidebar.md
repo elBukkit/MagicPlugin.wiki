@@ -42,5 +42,6 @@
 
 # Servers and Plugins
 
+* [Friendly Plugins](Integration)
 * [Incompatible Plugins](Incompatible)
 * [Servers Using Magic](Servers)
