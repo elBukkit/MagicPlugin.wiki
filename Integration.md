@@ -11,6 +11,8 @@ casting spells, creating wands, and other functionality.
 
 [DeluxeCombat](https://www.spigotmc.org/resources/✦-deluxecombat-✦-ultimate-powerful-combat-resource-for-every-server.63970/) Disables Magic damage when a player has PvP disabled or is protected
 
+[FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/) Recent versions of FUUID integrate with Magic directly, supporting PvP, Team and Build permissions
+
 Integration With Other Plugins
 ------------------------------
 
