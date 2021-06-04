@@ -12,6 +12,8 @@ Magic comes with a few preset automata, such as `spawner`, and you can add more 
 
 Automata can spawn mobs via the "spawn.mobs" property, which can be a single mob, a list of mobs, or a probability table.
 
+Example: `/mauto add spawner spawn.mobs warlock`
+
 ## Effects
 
 Automata can have an "effects" property, which is an effects list (or reference to a global effects list defined in effects.yml)
