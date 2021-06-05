@@ -39,6 +39,7 @@ They can also be mixed together using `/mconfig example add <example>`
 | [bending](Bending)       | Avatar        |
 | [stars](Stars)         | Star Wars     |
 | [war](War)         | FPS     |
+| [banners](Banners) | Just some custom banners |
 | [jutsu](Jutsu)         | Naruto (incomplete)     |
 | sandbox         | For setting up your own [sandbox](http://sandbox.elmakers.com) server     |
 
