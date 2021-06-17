@@ -41,7 +41,7 @@ The following triggers will fire automatically:
 * **death** : When the player dies
 * **damage** : When the player is damaged
 * **launch** : When the player launches a projectile
-* **deal_damage** : When the player deals damage
+* **damage_dealt** : When the player deals damage
 * **kill** : When the player kills a player or mob
 * **glide** : A player starts gliding with an elytra
 * **stop_glide** : A player stops gliding with an elytra
@@ -52,6 +52,13 @@ The following triggers will fire automatically:
 * **stop_sneak** : A player stops sneaking
 * **sprint** : A player starts sprinting
 * **stop_sprint** : A player stops sprinting
+* **land** : The player lands on the ground after flying or falling
+* **block** : The player starts blocking with a shield (has it raised)
+* **stop_block** : The player stops blocking with a shield
+* **respawn** : The player has respawned after death
+* **swap** : The player uses the swap item button
+* **drop** : The player uses the drop item button
+* **consume** : A player consumes some food or drink
 
 ## Trigger Requirements
 
