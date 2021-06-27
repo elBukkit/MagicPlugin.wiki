@@ -144,6 +144,8 @@ Other available triggers include:
 * **launch** : When the mob launches a projectile
 * **deal_damage** : When the mob deals damage
 * **kill** : When the mob kills another mob or player
+* **spawn** : When the mob is first spawned
+* **respawn** : When the mob is respawned due to spell undo or chunk reload (for persistent mobs)
 
 ## Mob Spawner Blocks
 
