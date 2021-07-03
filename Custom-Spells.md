@@ -258,3 +258,6 @@ Here is an example requirement block, which might appear in a spell, Selector or
 
 **type** specifies the type of requirement
 **skill** further specifies that a skill from skillAPI is required, and what that skill is
+
+**Additional Editor Wiki**
+[Sophia's Editor and Command Wiki](https://minecraft-magic-editor.fandom.com/wiki/Minecraft_Magic_Editor_Wiki)
