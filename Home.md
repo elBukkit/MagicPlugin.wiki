@@ -178,6 +178,7 @@ Additional Information
     Events](Scripts)
 -   [Magic Web Site](WebSite)
 -   [Plugin Integration](Integration)
+-   [Sophia's Magi Wiki (Commands and Editor)](https://minecraft-magic-editor.fandom.com/wiki/Minecraft_Magic_Editor_Wiki)
 
 Thanks To
 ---------
