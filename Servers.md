@@ -10,6 +10,7 @@
 * **magicvalor.live** : MagicValor : Magic elements: Aqua, Air, Blood, Electric, Flame, Terra. Civs: mineries, government types, automation, custom made world, and much more.
 * **play.peaceandcube.fr:10098** : [PeaceAndCube](https://peaceandcube.fr/) : A French survival server proposing custom wands from Magic via dungeons and quests.
 * **play.badwolfmc.com** : [BadWolfMC Gamma](https://www.badwolfmc.com) : An 18+ server network with a Whovian twist: any sufficiently advanced technology is indistinguishable from magic! Our Gamma server features Magic with custom wands, disguises, brewing, dungeons, and quests!
+* **176.9.34.108:25570** : [Magi-Ka] : A Magic Factions Server with many features and Op Stats. Become a Op powerful Mage/Wizard and do friendly fights in the arena or take it to the real world and fight faction to faction but beware of loosing your stuff. We also host manhunts with or without magic, or other types of manhunt twists. Magic & Custom Spells, Epic World, Factions, Advanced Enchantments, Custom Ore Gen, Ore Crops, Player Market & Shops, Bosses & LeveledMobs
 
 ## These Servers Haven't Been Checked Recently
 
