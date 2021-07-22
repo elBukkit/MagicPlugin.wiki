@@ -2,5 +2,5 @@ Magic can create customized worlds. The magic editor can make this process easy,
 
 There are a few builtin examples that demonstrate how these custom worlds can change block generation or mob spawning:
 
-[The Nether Side](The-Nether-Side)
-[The Other Side](The-Other-Side)
+* [The Nether Side](The-Nether-Side)
+* [The Other Side](The-Other-Side)
