@@ -16,7 +16,7 @@
 # Advanced Setup
 
 * [NPCs](NPC)
-* [Magic Blocks](MagicBlocks)
+* [Magic Blocks](Magic-Blocks)
 * [Magic Mobs](MagicMobs)
 * [Putting Images on Maps](ImageMaps)
 * [Using MySQL or SQLite](Player-Data-Storage)
