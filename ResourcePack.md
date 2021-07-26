@@ -133,6 +133,13 @@ So for instance if you need to change the item used for spell icons, you can do 
 
 This will switch all spell icons to use the iron axe.
 
+### Hosting
+
+If you make a custom or merged resource pack, you will need to host it somewhere to be able to use it on your server. You may try:
+
+https://mc-packs.net/
+
+
 ### Source
 
 The resource pack source and assets are available here:
