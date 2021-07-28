@@ -16,7 +16,7 @@ For instance, to add a new warp you can do:
 
 It will immediately show up in all players' Recall menus.
 
-If you would prefer players to have to discover these warps or otherwise unlock them, you can use `/mwarp configure airtemple locked true`.
+If you would prefer players to have to discover these warps or otherwise unlock them, you can use `/mwarp configure airtemple locked true`
 
 ## Unlocking Warps
 
