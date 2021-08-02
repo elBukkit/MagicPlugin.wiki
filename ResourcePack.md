@@ -153,3 +153,15 @@ I made a "painterly" RP before realizing the free/open icons I found were alread
 Just put "example: painterly" in your config.yml to turn them on, or use the RP directly:
 
 http://rp.elmakers.com/Magic-painterly-RP-6-1.zip
+
+# Loading Issues
+
+There seems to be an issue in 1.17 where the RP will not be accepted by the client on first send. If this happens, use `/getrp` to get it again.
+
+If that doesn't work, then there are two other possibilities:
+
+1. You have a `resource-pack` set in your server.properties, you need to clear that for Magic to take over. The `/getrp` command should tell you if that's the case.
+
+2. You do not have your client set to accept resource packs. You will need to add your server and make sure to choose "Enabled" in the server's resource pack settings:
+
+![Minecraft resource pack menu](https://i.imgur.com/xnEmIdl.png)
