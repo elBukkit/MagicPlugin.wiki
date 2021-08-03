@@ -70,6 +70,8 @@ You are also welcome to download the zip and modify it as you wish, it
 is provided completely free as in everything. Just unzip, modify, re-zip
 and host somewhere public.
 
+Here is a detailed tutorial on adding some custom items to your own resource pack: https://youtu.be/I4Xp-Eu1BMA
+
 Bear in mind you may want to tweak the Magic configuration to match your changes. The easiest way to customize is to just replace the models in the RP. 
 
 The linking between configs and models in the resource pack is done with custom model data. This is pretty easy to set up, just open up any of the builtin models (like stick.json) to see how it works:
