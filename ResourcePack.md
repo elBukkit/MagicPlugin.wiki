@@ -146,7 +146,7 @@ https://mc-packs.net/
 
 The resource pack source and assets are available here:
 
-<https://github.com/elBukkit/MagicPlugin/tree/master/Magic/src/resource-pack>
+<https://github.com/elBukkit/Magic-RP/>
 
 ### Alternative RPs
 
