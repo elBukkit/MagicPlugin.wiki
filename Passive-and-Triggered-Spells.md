@@ -59,6 +59,7 @@ The following triggers will fire automatically:
 * **swap** : The player uses the swap item button
 * **drop** : The player uses the drop item button
 * **consume** : A player consumes some food or drink
+* **jump** : A player jumped
 
 ## Trigger Requirements
 
