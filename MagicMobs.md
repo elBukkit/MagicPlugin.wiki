@@ -159,15 +159,17 @@ See the "spawnershop" spell/shop or the "warlockspawner" item for examples.
 
 ## Natural Spawning
 
-You can use the [Magic Worlds](/elBukkit/MagicWorlds/wiki) plugin to have Magic Mobs spawn naturally in your worlds.
+You can use `/mconfig example add spawnmobs` to turn on the spawnmobs example, making Magic Mobs spawn naturally in your worlds.
 
-See the [Apocalypse Mix-in](/elBukkit/MagicWorlds/blob/master/src/main/resources/examples/mixins/apocalypse.yml) example for an idea of how to accomplish this. More documentation on MagicWorlds will be added in the future!
+You will get some instructions in chat showing you how to customize the spawn rules.
 
 ## Region-Based Spawning
 
-By adding tags to spawn rules in MagicWorlds and WorldGuard regions, you can provide custom spawning per-region.
+By adding tags to spawn rules you can provide custom spawning per-region.
 
-See the [Region Mix-in](/elBukkit/MagicWorlds/blob/master/src/main/resources/examples/mixins/regions.yml) for an example.
+TODO: Update example....
+
+See the [Region Mix-in](/elBukkit/MagicWorlds/blob/master/src/main/resources/examples/mixins/regions.yml) for an (outdated) example (that may still work)
 
 In-game you would use
 ```
@@ -176,6 +178,6 @@ In-game you would use
 
 To tag the region you want these spawn rules to apply in.
 
-This can be combined with vanilla spawners to add Magic Mob spawners to specific areas. See http://minecraft.tools/en/spawn.php for a good spawner creation tool.
+This can be combined with vanilla spawners (or [Magic Block spawners](Magic-Blocks) to add Magic Mob spawners to specific areas. See http://minecraft.tools/en/spawn.php for a good spawner creation tool.
 
 [User-Submitted Mobs](MagicMobs-Custom)
