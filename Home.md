@@ -70,6 +70,10 @@ Server](https://lh4.googleusercontent.com/-I4ICQZRhc_4/U1GowGewmjI/AAAAAAAAAMI/H
 * **1.8.1 - 1.8.8**: Magic 5.3.3
 * **1.7.9 and older**: Check [DevBukkit](http://dev.bukkit.org/bukkit-plugins/magic/)
 
+# For further support
+
+* Visit us on [Discord](https://discord.gg/m7UK4sBGDm)
+
 ### Downloads
 
 Magic can be downloaded from a few different places, but it is all the same build. Magic will work on CraftBukkit or Spigot 1.7 or 1.8.
