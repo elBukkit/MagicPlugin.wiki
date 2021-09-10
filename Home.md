@@ -72,7 +72,7 @@ Server](https://lh4.googleusercontent.com/-I4ICQZRhc_4/U1GowGewmjI/AAAAAAAAAMI/H
 
 # For further support
 
-* Visit us on [Discord](https://discord.gg/m7UK4sBGDm)
+* Visit us on [Discord](https://discord.elmakers.com)
 
 ### Downloads
 
