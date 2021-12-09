@@ -1,14 +1,39 @@
-# Equations
+Magic has a custom version of [exp4j](https://www.objecthunter.net/exp4j/) built in for equation processing.
 
-Magic uses [exp4j](https://www.objecthunter.net/exp4j/) in a few places to allow you to specify parameters in terms of equations. 
+Equations can be used in any numeric configuration value. They are generally only evaluated at the start of a spell, though the `UpdateParameters` action can be used to re-process them on-demand during a spell.
 
-See here for a list of builtin functions: https://www.objecthunter.net/exp4j/#Built-in_functions
+Any variables (such as those created by the `ModifyVariable` action), builtin or custom attributes can be used inside of an equation.
 
-In addition, Magic adds a rand(min,max) function for randomizing values.
+Additionally, some actions and effects provide their own variables, such as the `Modified` effect providing `t` (the number of ticks passed) and `i` (the total number of ticks the effect will last).
 
-Equations can be used in the EquationEffect for custom effects, CustomProjectile to control projectile paths, ArmorStandProjectile to control armor stand limbs, and spell parameters.
+Unfortunately the exp4j site is not actively maintained, so you may get a certificate warning when visiting. I will paste below the most relevant bits for reference:
 
-Attributes can be used in equations.
+## Function Reference
 
+* abs: absolute value
+* acos: arc cosine
+* asin: arc sine
+* atan: arc tangent
+* cbrt: cubic root
+* ceil: nearest upper integer
+* cos: cosine
+* cosh: hyperbolic cosine
+* exp: euler's number raised to the power (e^x)
+* floor: nearest lower integer
+* log: logarithmus naturalis (base e)
+* log10: logarithm (base 10)
+* log2: logarithm (base 2)
+* sin: sine
+* sinh: hyperbolic sine
+* sqrt: square root
+* tan: tangent
+* tanh: hyperbolic tangent
+* signum: signum function
 
-TODO: Examples!
+## Custom Functions Added by Magic
+
+* rand(x,y): Generate a random number from x to y
+* prob(p,x,y): A random (p%) chance to return x, else return y
+* min(x,y): Return the minimum of x or y
+* max(x,y): Return the maximum of x or y
+* select(v,x,y,z): If v < -1, return x, if v = 0 return y, if v > 0 return z
