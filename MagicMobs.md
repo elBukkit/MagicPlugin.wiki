@@ -137,7 +137,6 @@ This will automatically cast one spell, chosen with a weighted random pick, ever
 
 Other available triggers include:
 
-* **spawn** : When the mob spawns
 * **interval** : Every `interval` milliseconds
 * **death** : When the mob dies
 * **damage** : When the mob is damaged
