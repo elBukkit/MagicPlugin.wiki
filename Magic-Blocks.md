@@ -12,7 +12,7 @@ Magic comes with a few preset automata, such as `spawner`, and you can add more 
 
 ## Spawning Mobs
 
-Automata can spawn mobs via the "spawn.mobs" property, which can be a single mob, a list of mobs, or a probability table.
+Magic blocks can spawn mobs via the "spawn.mobs" property, which can be a single mob, a list of mobs, or a probability table.
 
 Example: `/mblock add spawner spawn.mobs warlock`
 
