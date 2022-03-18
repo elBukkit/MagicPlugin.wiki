@@ -55,9 +55,9 @@ Similar to setting up a PvP arena, start by layout out lobby and player spawn lo
 # do this in as many places as you want players to spawn
 /marena configure mobarena add spawn
 # do this in the lobby, where players wait to join or respawn
-/marena configure spleef lobby
+/marena configure mobarena lobby
 # This this where players will go when they leave or finish the arena
-/marena configure spleef exit
+/marena configure mobarena exit
 ```
 
 Next we want to add some mob spawns. These are done to "stages", an arena can have any number of stages. Players progress to the next stage after killing all of the mobs in the current stage.
