@@ -158,9 +158,7 @@ http://rp.elmakers.com/Magic-painterly-RP-6-1.zip
 
 # Loading Issues
 
-There seems to be an issue in 1.17 where the RP will not be accepted by the client on first send. If this happens, use `/getrp` to get it again.
-
-If that doesn't work, then there are two other possibilities:
+If the RP isn't working, there are two main possibilities:
 
 1. You have a `resource-pack` set in your server.properties, you need to clear that for Magic to take over. The `/getrp` command should tell you if that's the case.
 
