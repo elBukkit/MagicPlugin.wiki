@@ -32,6 +32,7 @@
 * [Variables](Variables)
 * [Attributes](Attributes)
 * [Custom Shops](Shops)
+* [Check Actions](Check-Actions)
 
 # Resource Pack
 
