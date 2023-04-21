@@ -60,6 +60,7 @@ The following triggers will fire automatically:
 * **drop** : The player uses the drop item button
 * **consume** : A player consumes some food or drink
 * **jump** : A player jumped
+* **catch_fish** : When player catch fish
 
 ## Trigger Requirements
 
