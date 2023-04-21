@@ -35,6 +35,7 @@ There are some additional text-base placeholders as well:
 * **class** The name of the player's active class
 * **path** The name of the player's current progression path
 * **spell_count** How many spells a player knows in total# Placeholder API Support
+* **last_spell** The name of last used spell player's use
 
 ## Placeholder API
 
@@ -48,6 +49,7 @@ Magic placeholders can be used in [PlaceholderAPI](https://www.spigotmc.org/reso
 * magic_mana_max
 * magic_sp
 * magic_spell_count
+* magic_last_spell
 
 ## Imported Placeholders
 
