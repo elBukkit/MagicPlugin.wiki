@@ -54,3 +54,17 @@ Magic placeholders can be used in [PlaceholderAPI](https://www.spigotmc.org/reso
 ## Imported Placeholders
 
 Numeric placeholders can be used in spell parameters as normal, for example `%player_health%`
+
+## Custom placeholder or/and currency
+
+You can create new custom currency/placeholder. Just go to config.yml and write new currency
+
+Note: Only numbers will show in custom placeholder/currency. You can create custom display in placeholder
+
+```
+custom_currency:
+ luckycoin:
+  max: 10
+  default: 0
+```
+Now you can use placeholder by write ``%magic_luckycoin%``. you can modify value by use class ``ModifyCurrency``.
