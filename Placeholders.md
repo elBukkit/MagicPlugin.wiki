@@ -59,7 +59,7 @@ Numeric placeholders can be used in spell parameters as normal, for example `%pl
 
 You can create new custom currency/placeholder. Just go to config.yml and write new currency
 
-Note: Only numbers will show in custom placeholder/currency. You can create custom display in placeholder
+Note: Only numbers will show in custom placeholder/currency.
 
 ```
 custom_currency:
