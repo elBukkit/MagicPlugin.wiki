@@ -36,4 +36,4 @@ Unfortunately the exp4j site is not actively maintained, so you may get a certif
 * prob(p,x,y): A random (p%) chance to return x, else return y
 * min(x,y): Return the minimum of x or y
 * max(x,y): Return the maximum of x or y
-* select(v,x,y,z): If v < -1, return x, if v = 0 return y, if v > 0 return z
+* select(v,x,y,z): If v < 0, return x, if v = 0 return y, if v > 0 return z
