@@ -2,7 +2,7 @@
 
 Magic lets you create custom mobs that you can spawn into the world. There are several built-in default mobs that you can look at in the [survival mobs](/elBukkit/MagicPlugin/blob/master/Magic/src/main/resources/examples/survival/mobs/).
 
-Magic Mobs can have custom equipment, health, names, loot drops and health. They can also randomly cast spells.
+Magic Mobs can have custom equipment, health, names and loot drops. They can also randomly cast spells.
 
 Magic mob loot can include magic items and Skill Points.
 
