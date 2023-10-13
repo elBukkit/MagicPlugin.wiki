@@ -8,6 +8,18 @@ Copy that one line to plugins/Magic/messages.yml and modify it how you wish. Mak
 
 If you'd like to change a lot or all of the text, you may copy that entire file- but keep in mind that anything you have copied will override any future changes that may be made to the internal plugin defaults.
 
+## Messages GUI Locations
+
+If you wish to change locations of the messages in the GUI for example changing the "Not enough mana" message from the actionbar to the chat,
+just change the prefix of the message in the configuration file:
+
+`[message_id]: [prefix][message]`
+
+where prefix is:
+* empty - for normal chat
+* a: - for actionbar
+* t: - for title
+
 # Localization
 
 If you wish to localize the entire plugin, you may copy plugins/Magic/defaults/messages.defaults.yml to plugins/Magic/messages.yml and start editing.
