@@ -188,6 +188,12 @@ item: (string)
 
 This field specifies what item the check is looking for. It will continue to its sub actions if it finds the item specified in this section (and if it matches the other fields) otherwise it will fail.
 
+### - material_only:
+
+material_only: (true/false)
+
+This field specifies whether the item needs to meet specific NBT requirements or not. If set to true, the spell will successfully check for any item disregarding its unique NBT. This is particularly useful for checking items with durability, as having this set to false/unset will fail if the item has lost any durability.
+
 ### - slot:
 
 slot: (string)
