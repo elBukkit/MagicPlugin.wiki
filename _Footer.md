@@ -1,2 +1,2 @@
-What is the best way to earn SP?
+What is the best way to earn SP?<br>
 attack
