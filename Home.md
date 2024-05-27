@@ -2,6 +2,35 @@
 
 [![Introduction Video](https://i.imgur.com/jf2vpKB.png)](http://www.youtube.com/watch?v=2k3Zy9TFUKw)
 
+# Note from the Author:
+
+Hello, everyone!
+I have some not-great news, I am not sure when or if Magic is going to support 1.20.5
+
+Development of this plugin has been slowed for a while now, basically reduced to maintenance and updates for new MC versions. I haven't had the time nor energy to do much else with it.
+
+Unfortunately, 1.20.5 has several major internal changes, most particularly the treatment of NBT data, which has caused major issues for updating Magic. I've spent quite a few hours on it already but there's no real clean end or fix in sight.
+
+So for now I am afraid I will have to say the plugin will not be updated.
+
+This may change in the future, but I can't make any guarantees. If Magic does get updated, it will be via one of two methods:
+
+1. I patch up all the uses of NBT and let the plugin hobble forward full of band-aids.
+
+2. I re-work Magic internally to make a version that doesn't rely on MC internals, and only uses the Spigot API.
+
+Approach #2 is one I've considered doing and even started work on several times in the past. It would be an ideal solution for me since it would make the plugin future-proof, no longer requiring updates for each new version of Spigot/Minecraft.
+
+However, it is a lot of work and would come with several trade-offs. Probably many systems would not make the cut, such as custom mob AI and schematic loading.
+
+Additionally, it's very unlikely that such a plugin would be backwards-compatible with existing Magic items. I would make sure that configs work and are forward-compatible (minus missing systems like mob AI), but the plugin would be unable to read NBT data saved by previous versions of the plugin. Meaning any server that wanted to move to this new version would basically have to reset all Magic items.
+
+I know none of this is good news, but I'm hoping you understand where I am at and that I just don't have time to dedicate to the now-monumental task of keeping this plugin updated.
+
+It's been a joy working for and with many of you over the years, and I hope you all continue to thrive, with or without Magic.
+
+- NathanWolf
+
 # Overview
 
 Magic is a plugin that adds powerful magic wands and items to your server! Magic also offers a progression system, custom mobs, NPCs, crafting, image maps, and a host of other features.
