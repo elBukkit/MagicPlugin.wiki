@@ -33,6 +33,7 @@
 * [Attributes](Attributes)
 * [Custom Shops](Shops)
 * [Check Actions](Check-Actions)
+* [Tips](Tips)
 
 # Resource Pack
 
