@@ -1,6 +1,6 @@
 # Tips for beginners
 
-First if you some reason skip to Tips, i recomend to read everything aboutspell creation. But moving to tips.
+First if you some reason skip to Tips, i recomend to read everything about spell creation. But moving to tips.
 
 # Use reference manual, when sandbox editor is down
 
