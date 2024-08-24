@@ -7,9 +7,12 @@ The following plugins may interfere with Magic items, causing them to lose data,
 - dtlTraders
 - Bags2
 - [FurnitureLib](https://github.com/elBukkit/MagicPlugin/issues/653)
+- Chairs (Messes up with brooms)
 
 This plugin will break many of Magic's GUIS
 - Itemjoin
+
+Notice that if you have problems with the default configuration of the broom spell, it may be caused by an incompatible sitting plugin you use.
 
 ## Incompatible Server Settings
 
