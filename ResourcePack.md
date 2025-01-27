@@ -165,3 +165,9 @@ If the RP isn't working, there are two main possibilities:
 2. You do not have your client set to accept resource packs. You will need to add your server and make sure to choose "Enabled" in the server's resource pack settings:
 
 ![Minecraft resource pack menu](https://i.imgur.com/xnEmIdl.png)
+
+# List of available resource packs
+
+Generally you should use the plugin's `/getrp url` command to get a url to the latest RP, the RP url is specific to your plugin and server version.
+
+If, for some reason, you would like to browse the available RPs instead you can [see a list here](https://rp.elmakers.com/list.php).
