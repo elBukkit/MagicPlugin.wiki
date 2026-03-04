@@ -1,4 +1,4 @@
-Magic supports a variety of placeholders that can be used in the Command and Message actions, and are also exposed to [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) with a `magic_` prefix.
+Magic supports a variety of placeholders that can be used in the Command and Message actions, and are also exposed to [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) with a `magic_` prefix. For example %magic_health%
 
 Any variable/attribute can be used as a placeholder, Magic will log these on startup, look for "Registered attributes" in your server logs. Here's a list that may not be up to date:
 
