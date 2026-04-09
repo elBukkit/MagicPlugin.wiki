@@ -31,6 +31,9 @@ Magic provides the following custom flags:
 * **spell-overrides** Used like the "/wand override" command, can be a powerful tool for making certain spells behave differently in a particular region.
 * **destructible** Can be used to modify which blocks may be destroyed by spells in a specific region.
 * **reflective** Can be used to make specific blocks reflective in a region (spells will bounce off of them)
+* **magic-tags** Set tags on a region which can be used in spawn rules and other places to match to specific regions
+* **portal-spell** Cast a spell when a player enters a nether portal
+* **portal-warp** Teleport a player when they enter a nether portal
 
 ## Wildcards
 
