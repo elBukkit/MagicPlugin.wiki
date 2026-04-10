@@ -47,6 +47,11 @@ be turned off in config.yml:
 
 <!-- -->
 
+-  [ValhallaMMO](https://www.spigotmc.org/resources/valhallammo-1-19-26-1-1.94921/)
+   : Magic exposes Valhalla levels and XP as attributes, and adds a magic profile and skill, allowing for detailed integration. See [the Valhalla section](Valhalla) for more information.
+
+<!-- -->
+
 -   [Heroes](http://dev.bukkit.org/bukkit-plugins/heroes/)
     : Magic adds a graphical skills menu and hotbar items, as well as a skill-based wand for casters. See [the Heroes section](Heroes) for more information.
 
