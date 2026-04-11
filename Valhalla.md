@@ -62,6 +62,18 @@ valhalla:
     target: "self"
 ```
 
+## Profile and skill
+
+The `magic` profile and skill can be disabled. 
+
+In `plugins/Magic/config/valhalla.yml` put:
+
+```
+valhalla:
+  profile:
+    enabled: false
+```
+
 ## TODO
 
 * Add a builtin `magic` profile and skill
