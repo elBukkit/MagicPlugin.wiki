@@ -2,6 +2,14 @@ Magic integrates with [ValhallaMMO](https://www.spigotmc.org/resources/valhallam
 
 Valhalla profile levels are exposed as Magic attributes. Skill and Level XP is exposed as a Magic currency.
 
+## Builtin Example Config
+
+Simply run `/mexample add valhalla` to load a set of example configs that will switch Magic to work as a Valhalla profile, as integrated into the MMO experience as possible.
+
+The following instructions can be used to make your own integration or further tweak the examples.
+
+## Customization
+
 NOTE: All of the examples in here will go in new files that you create. Eventually there will be a `valhalla` example to do all of this for you.
 
 ## Disable path-based progression
@@ -44,6 +52,32 @@ In `plugins/Magic/config/currency.yml` put:
 builtin_currency:
   sp:
     replacement: valhalla_xp_alchemy
+```
+
+### Alternately
+
+You can also override spell earn values, which may be a little cleaner.
+
+In `plugins/Magic/config/spells/override.yml` put:
+
+```
+override:
+  earns_type: valhalla_xp_magic
+```
+
+## Switch the spell shop to use the Valhall skill tree
+
+If you'd like magic players to still be able to use the enchantment table, you can change the spellshop to open the skill tree.
+
+In `plugins/Magic/configs/spells/spellshop.yml` put:
+
+```
+spellshop:
+  actions:
+    cast:
+      - class: com.elmakers.mine.bukkit.integration.valhalla.OpenValhallaSkillTreeAction
+  parameters:
+    target: self
 ```
 
 ## Test that variables are working
