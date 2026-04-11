@@ -8,6 +8,14 @@ Simply run `/mexample add valhalla` to load a set of example configs that will s
 
 The following instructions can be used to make your own integration or further tweak the examples.
 
+## Profile and Skill
+
+Magic will add a new skill and profile, `magic`, used as a spellcasting class that represents the Magic experience.
+
+Config and progression files for this skill will appear in the normal place in the ValhallaMMO skill config folder.
+
+These can be disabled if they are causing problems, use `/mconfig configure config valhalla.profile.enabled false`
+
 ## Customization
 
 NOTE: All of the examples in here will go in new files that you create. Eventually there will be a `valhalla` example to do all of this for you.
@@ -110,6 +118,4 @@ valhalla:
 
 ## TODO
 
-* Add a builtin `magic` profile and skill
 * Add spell perks and other buffs
-* Add a `valhalla` example that turns the above on.
