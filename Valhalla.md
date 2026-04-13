@@ -16,6 +16,45 @@ Config and progression files for this skill will appear in the normal place in t
 
 These can be disabled if they are causing problems, use `/mconfig configure config valhalla.profile.enabled false`
 
+## Skill Perk Rewards
+
+You can add perk rewards for learning a spell, discovering a recipe or following a path:
+
+Example config for a path skill perk:
+```
+  beginner:
+    custom_model_data_unlockable: 18001
+    custom_model_data_unlocked: 18001
+    custom_model_data_visible: 18001
+    icon: STICK
+    name: §7Beginner
+    description: Just starting out with magic
+    cost: 0
+    coords: 2,1
+    required_lv: 0
+    perk_rewards:
+      path_upgrade: beginner
+      discover_recipe: wand,spellbook
+```
+
+Config for a spell skill perk:
+
+```
+  blind:
+    custom_model_data_unlockable: 18001
+    custom_model_data_unlocked: 18001
+    custom_model_data_visible: 18002
+    icon: INK_SAC
+    name: Blind
+    description: Blind your target
+    cost: 1
+    coords: -3,0
+    perk_rewards:
+      learn_spell: blind
+    requireperk_all:
+    - beginner
+```
+
 ## Customization
 
 NOTE: All of the examples in here will go in new files that you create. Eventually there will be a `valhalla` example to do all of this for you.
